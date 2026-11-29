@@ -3,7 +3,7 @@ title: 'Todo espacio $\mathcal{L}^{p, \infty}$ es un espacio vectorial'
 filename: 'lem-esp-lp-debil-esp-vectorial'
 created: '2026-11-10T17:16:16.123928515+00:00'
 last_edit_date: '2026-11-25T02:42:17.958555429+00:00'
-last_build_date_pdf: '2026-11-25T04:00:11.876058841+00:00'
+last_build_date_pdf: '2026-11-25T17:50:42.272961999+00:00'
 labels:
   - lem:esp-lp-debil-esp-vectorial
 references:

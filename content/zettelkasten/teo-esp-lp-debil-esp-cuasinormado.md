@@ -3,7 +3,7 @@ title: 'Teo esp lp debil esp cuasinormado'
 filename: 'teo-esp-lp-debil-esp-cuasinormado'
 created: '2026-11-10T18:19:46.531189229+00:00'
 last_edit_date: '2026-11-25T03:07:41.044057266+00:00'
-last_build_date_pdf: '2026-11-25T03:07:49.007128135+00:00'
+last_build_date_pdf: '2026-11-25T17:50:37.354400307+00:00'
 labels:
   - dem:esp-lp-debil-esp-cuasinormado:i
   - dem:esp-lp-debil-esp-cuasinormado:ii

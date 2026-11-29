@@ -2,8 +2,8 @@
 title: 'Procesos estocásticos'
 name: 'm.1-procesos-estocasticos'
 created: '2026-08-31T09:38:58.706542990+00:00'
-last_edit_date: '2026-11-25T01:57:36.687442255+00:00'
-last_build_date_pdf: '2026-11-25T04:00:29.756126241+00:00'
+last_edit_date: '2026-11-29T03:37:40.334656798+00:00'
+last_build_date_pdf: '2026-11-29T04:11:18.159085277+00:00'
 inclusions:
   - cadena-markov
   - cadena-markov-homogenea
@@ -39,6 +39,7 @@ inclusions:
   - m.1-pe-e3
   - m.1-pe-e4
   - m.1-pe-e5
+  - m.1-pe-e6
   - martingala
   - medida-completa
   - medida-interiormente-regular
@@ -70,6 +71,7 @@ tags:
 - [m.1-pe-e3](./m.1-pe-e3.md)
 - [m.1-pe-e4](./m.1-pe-e4.md)
 - [m.1-pe-e5](./m.1-pe-e5.md)
+- [m.1-pe-e6](./m.1-pe-e6.md)
 
 ### tema0
 - [desigualdad-jensen-condicional](./desigualdad-jensen-condicional.md)

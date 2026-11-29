@@ -3,7 +3,7 @@ title: 'Todo espacio $\mathcal{L}^p$ es un espacio vectorial'
 filename: 'lem-esp-lp-vectorial'
 created: '2025-03-14 00:00:00'
 last_edit_date: '2026-11-25T02:42:16.826597163+00:00'
-last_build_date_pdf: '2026-11-25T04:00:05.043869968+00:00'
+last_build_date_pdf: '2026-11-25T17:50:42.294362982+00:00'
 labels:
   - lem:esp-lp-vectorial
 references:

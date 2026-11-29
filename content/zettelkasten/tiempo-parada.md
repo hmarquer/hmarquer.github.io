@@ -2,8 +2,8 @@
 title: 'Tiempo parada'
 filename: 'tiempo-parada'
 created: '2025-06-15 00:00:00'
-last_edit_date: '2026-09-24T09:07:25.588179206+00:00'
-last_build_date_pdf: '2026-09-24T13:25:03.440256155+00:00'
+last_edit_date: '2026-11-28T15:55:38.408698493+00:00'
+last_build_date_pdf: '2026-11-29T04:10:47.592643703+00:00'
 labels:
   - defn:tiempo-parada
 references:

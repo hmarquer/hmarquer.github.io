@@ -2,8 +2,8 @@
 title: 'Martingala'
 filename: 'martingala'
 created: '2025-06-14 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.656372333+00:00'
-last_build_date_pdf: '2026-09-15T23:12:54.898156149+00:00'
+last_edit_date: '2026-11-28T15:55:37.821692754+00:00'
+last_build_date_pdf: '2026-11-29T04:10:53.958430997+00:00'
 labels:
   - defn:martingala
   - obs:martingala
