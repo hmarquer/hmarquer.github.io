@@ -10,6 +10,8 @@ references:
   - d-prisma-coordenado
   - medida-lebesgue
   - operador-maximal
+backlinks:
+  - teo-operador-maximal-fuerte-tipo-fuerte
 projects:
   - m-trabajo-de-fin-de-master
   - m.1-fundamentos-de-analisis-matematico

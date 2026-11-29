@@ -2,8 +2,8 @@
 title: 'Trabajo de fin de master'
 name: 'm-trabajo-de-fin-de-master'
 created: '2026-09-22T12:43:05.206548277+00:00'
-last_edit_date: '2026-11-27T23:48:43.543122698+00:00'
-last_build_date_pdf: '2026-11-29T04:11:10.192095475+00:00'
+last_edit_date: '2026-11-29T21:12:15.360009383+00:00'
+last_build_date_pdf: '2026-11-29T21:12:26.228446612+00:00'
 inclusions:
   - bola-abierta
   - cor-desigualdad-markov-general
@@ -23,6 +23,7 @@ inclusions:
   - lem-fn-orlicz-fn-young
   - lem-norma-lp-integral-fn-distribucion
   - lem-seleccion-cordoba-fefferman
+  - lem-seleccion-cordoba-fefferman-bilateral
   - norma-lp-debil
   - operador-maximal
   - operador-maximal-fuerte
@@ -37,6 +38,7 @@ inclusions:
   - teo-acotacion-operador-maximal-bolas
   - teo-desigualdad-young-generalizada
   - teo-inclusion-lp-lp-debil
+  - teo-operador-maximal-fuerte-tipo-fuerte
   - transformada-legendre
 tags:
   - trabajo-de-fin-de-master
@@ -46,6 +48,9 @@ tags:
 ![[m-trabajo-de-fin-de-master.pdf]]
 
 ## Notas incluidas
+
+### demostracion-geometrica-teo-maximal-fuerte
+- [lem-seleccion-cordoba-fefferman-bilateral](./lem-seleccion-cordoba-fefferman-bilateral.md)
 
 ### fn-young-transformada-legendre
 - [ejem-fn-young](./ejem-fn-young.md)
@@ -72,6 +77,7 @@ tags:
 - [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
 - [propiedad-escasez-bilateral-p2](./propiedad-escasez-bilateral-p2.md)
 - [propiedad-escasez-p1](./propiedad-escasez-p1.md)
+- [teo-operador-maximal-fuerte-tipo-fuerte](./teo-operador-maximal-fuerte-tipo-fuerte.md)
 
 ### operador-maximal-cubos-n-adicos-bolas
 - [bola-abierta](./bola-abierta.md)

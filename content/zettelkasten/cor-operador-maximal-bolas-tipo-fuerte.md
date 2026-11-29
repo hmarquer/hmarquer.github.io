@@ -17,6 +17,7 @@ references:
   - teo-operador-maximal-bolas-tipo-debil-1-1
 backlinks:
   - cor-acotacion-operador-maximal-centrado
+  - teo-operador-maximal-fuerte-tipo-fuerte
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:
