@@ -15,6 +15,7 @@ backlinks:
   - convolucion
   - cor-convolucion-regularidad
   - cor-desigualdad-chebyshev-varianza
+  - cor-norma-operador-maximal-fuerte-pp
   - cor-orden-normas-lp
   - cor-serie-fourier-convergencia-l2
   - desigualdad-holder-condicional
@@ -85,6 +86,7 @@ backlinks:
   - teo-interpolacion-marcinkiewicz
   - teo-inversion-transformada-fourier
   - teo-l2-unico-esp-hilbert
+  - teo-norma-operador-hardy-littlewood-pp
   - teo-radon-nikodym
   - transformada-fourier-l1
 projects:

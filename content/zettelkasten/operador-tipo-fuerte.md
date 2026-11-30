@@ -15,6 +15,7 @@ backlinks:
   - cor-acotacion-operador-maximal-centrado
   - cor-operador-maximal-bolas-tipo-fuerte
   - teo-interpolacion-marcinkiewicz
+  - teo-operador-maximal-fuerte-tipo-fuerte
 projects:
   - m-trabajo-de-fin-de-master
   - m.1-fundamentos-de-analisis-matematico

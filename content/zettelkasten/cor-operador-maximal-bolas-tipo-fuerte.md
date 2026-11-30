@@ -2,8 +2,8 @@
 title: 'Cor operador maximal bolas tipo fuerte'
 filename: 'cor-operador-maximal-bolas-tipo-fuerte'
 created: '2026-11-18T10:50:35.353294907+00:00'
-last_edit_date: '2026-11-18T10:51:39.883690686+00:00'
-last_build_date_pdf: '2026-11-20T18:56:33.798222191+00:00'
+last_edit_date: '2026-11-30T15:40:00.835044787+00:00'
+last_build_date_pdf: '2026-11-30T19:21:31.686231009+00:00'
 labels:
   - cor:operador-maximal-bolas-tipo-fuerte
 references:
@@ -17,6 +17,7 @@ references:
   - teo-operador-maximal-bolas-tipo-debil-1-1
 backlinks:
   - cor-acotacion-operador-maximal-centrado
+  - teo-operador-maximal-fuerte-tipo-fuerte
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

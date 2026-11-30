@@ -26,6 +26,7 @@ backlinks:
   - lem-esp-lp-normado
   - lem-norma-lp-esperanza-condicionada
   - lem-norma-lp-integral-fn-distribucion
+  - lem-propiedad-p1-imp-cota-norma-lp-solapamiento
   - m.1-fda-e2
   - norma-lp-debil
   - operador-tipo-debil

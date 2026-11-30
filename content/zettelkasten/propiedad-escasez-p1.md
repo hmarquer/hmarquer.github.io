@@ -10,6 +10,8 @@ labels:
 references:
   - esp-medida
 backlinks:
+  - lem-propiedad-p1-imp-cota-medida-con-nivel-exp
+  - lem-propiedad-p1-imp-cota-norma-lp-solapamiento
   - lem-seleccion-cordoba-fefferman
   - lem-seleccion-cordoba-fefferman-bilateral
 projects:

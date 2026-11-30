@@ -19,6 +19,7 @@ backlinks:
   - ley-fuerte-grandes-numeros
   - teo-aproximacion-identidad-convolucion
   - teo-inversion-transformada-fourier
+  - teo-operador-maximal-fuerte-tipo-fuerte
 ---
 
 [[teo-fubini.pdf]]

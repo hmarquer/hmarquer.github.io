@@ -2,14 +2,13 @@
 title: 'Trabajo de fin de master'
 name: 'm-trabajo-de-fin-de-master'
 created: '2026-09-22T12:43:05.206548277+00:00'
-last_edit_date: '2026-11-25T11:51:21.973618200+00:00'
-last_build_date_pdf: '2026-11-25T17:50:59.262494271+00:00'
+last_edit_date: '2026-11-30T19:22:02.638049113+00:00'
+last_build_date_pdf: '2026-11-30T19:22:19.887057952+00:00'
 inclusions:
   - bola-abierta
   - cor-desigualdad-markov-general
   - cubo-n-adico
   - cubo-n-adico-grado-k
-  - d-prisma-coordenado
   - ejem-fn-young
   - ejem-fn-young-conjugadas
   - ejem-propiedad-vq-bolas
@@ -22,7 +21,11 @@ inclusions:
   - lem-desigualdad-integral-norma-lp-debil
   - lem-fn-orlicz-fn-young
   - lem-norma-lp-integral-fn-distribucion
+  - lem-propiedad-p1-imp-cota-integral-exp-solapamiento-grado-d
+  - lem-propiedad-p1-imp-cota-medida-con-nivel-exp
+  - lem-propiedad-p1-imp-cota-norma-lp-solapamiento
   - lem-seleccion-cordoba-fefferman
+  - lem-seleccion-cordoba-fefferman-bilateral
   - norma-lp-debil
   - operador-maximal
   - operador-maximal-fuerte
@@ -34,9 +37,11 @@ inclusions:
   - propiedad-cubridora-vq
   - propiedad-escasez-bilateral-p2
   - propiedad-escasez-p1
+  - rectangulo-coordenado
   - teo-acotacion-operador-maximal-bolas
   - teo-desigualdad-young-generalizada
   - teo-inclusion-lp-lp-debil
+  - teo-operador-maximal-fuerte-tipo-fuerte
   - transformada-legendre
 tags:
   - trabajo-de-fin-de-master
@@ -47,6 +52,12 @@ tags:
 
 ## Notas incluidas
 
+### demostracion-geometrica-teo-maximal-fuerte
+- [lem-propiedad-p1-imp-cota-integral-exp-solapamiento-grado-d](./lem-propiedad-p1-imp-cota-integral-exp-solapamiento-grado-d.md)
+- [lem-propiedad-p1-imp-cota-medida-con-nivel-exp](./lem-propiedad-p1-imp-cota-medida-con-nivel-exp.md)
+- [lem-propiedad-p1-imp-cota-norma-lp-solapamiento](./lem-propiedad-p1-imp-cota-norma-lp-solapamiento.md)
+- [lem-seleccion-cordoba-fefferman-bilateral](./lem-seleccion-cordoba-fefferman-bilateral.md)
+
 ### fn-young-transformada-legendre
 - [ejem-fn-young](./ejem-fn-young.md)
 - [ejem-fn-young-conjugadas](./ejem-fn-young-conjugadas.md)
@@ -56,7 +67,6 @@ tags:
 
 ### m-trabajo-de-fin-de-master
 - [cor-desigualdad-markov-general](./cor-desigualdad-markov-general.md)
-- [d-prisma-coordenado](./d-prisma-coordenado.md)
 - [ejem-propiedad-vq-bolas](./ejem-propiedad-vq-bolas.md)
 - [ejem-propiedad-vq-cubos-n-adicos](./ejem-propiedad-vq-cubos-n-adicos.md)
 - [fn-orlicz](./fn-orlicz.md)
@@ -72,6 +82,8 @@ tags:
 - [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
 - [propiedad-escasez-bilateral-p2](./propiedad-escasez-bilateral-p2.md)
 - [propiedad-escasez-p1](./propiedad-escasez-p1.md)
+- [rectangulo-coordenado](./rectangulo-coordenado.md)
+- [teo-operador-maximal-fuerte-tipo-fuerte](./teo-operador-maximal-fuerte-tipo-fuerte.md)
 
 ### operador-maximal-cubos-n-adicos-bolas
 - [bola-abierta](./bola-abierta.md)
