@@ -12,7 +12,7 @@ references:
   - integral
   - norma-lp
 backlinks:
-  - lem-propiedad-p1-imp-cota-medida-con-nivel-exp
+  - lem-sparseness-imp-cota-medida-con-nivel-exp
   - m.1-fda-e2
   - teo-inclusion-lp-lp-debil
 projects:

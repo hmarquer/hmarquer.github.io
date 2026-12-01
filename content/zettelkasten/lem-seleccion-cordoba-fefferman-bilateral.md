@@ -2,8 +2,8 @@
 title: 'Lem seleccion cordoba fefferman bilateral'
 filename: 'lem-seleccion-cordoba-fefferman-bilateral'
 created: '2026-11-06T12:21:18.064700264+00:00'
-last_edit_date: '2026-11-30T11:18:36.653866494+00:00'
-last_build_date_pdf: '2026-11-30T19:21:20.772119012+00:00'
+last_edit_date: '2026-12-01T10:37:16.217280799+00:00'
+last_build_date_pdf: '2026-12-01T11:56:23.542620379+00:00'
 labels:
   - dem:seleccion-bilateral-medida:paso1
   - dem:seleccion-bilateral-medida:paso1:1

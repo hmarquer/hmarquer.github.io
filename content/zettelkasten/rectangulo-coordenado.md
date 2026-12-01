@@ -7,8 +7,8 @@ last_build_date_pdf: '2026-11-30T19:21:13.629377819+00:00'
 labels:
   - defn:rectangulo-coordenado
 backlinks:
-  - lem-propiedad-p1-imp-cota-medida-con-nivel-exp
-  - lem-propiedad-p1-imp-cota-norma-lp-solapamiento
+  - lem-sparseness-imp-cota-medida-con-nivel-exp
+  - lem-sparseness-imp-cota-norma-lp-solapamiento
   - operador-maximal-fuerte
 projects:
   - m-trabajo-de-fin-de-master

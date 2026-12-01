@@ -14,7 +14,7 @@ references:
 backlinks:
   - desigualdad-minkowski
   - lem-operador-maximal-bolas-medible
-  - lem-propiedad-p1-imp-cota-norma-lp-solapamiento
+  - lem-sparseness-imp-cota-norma-lp-solapamiento
   - m.1-fda-e2
   - prop-convolucion-exp-conjugados
   - prop-inclusion-lp-esp-finito

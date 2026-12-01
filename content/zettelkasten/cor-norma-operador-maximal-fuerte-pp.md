@@ -10,7 +10,7 @@ references:
   - esp-lp
   - operador-maximal-fuerte
 backlinks:
-  - lem-propiedad-p1-imp-cota-norma-lp-solapamiento
+  - lem-sparseness-imp-cota-norma-lp-solapamiento
 citations:
   - grafakosBestConstantsUncentered1994
 ---

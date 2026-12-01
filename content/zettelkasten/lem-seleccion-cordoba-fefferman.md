@@ -2,8 +2,8 @@
 title: 'Algoritmo de selección de Córdoba--Fefferman'
 filename: 'lem-seleccion-cordoba-fefferman'
 created: '2026-11-05T14:45:45.809018932+00:00'
-last_edit_date: '2026-11-10T11:35:37.546079190+00:00'
-last_build_date_pdf: '2026-11-10T19:08:48.760809578+00:00'
+last_edit_date: '2026-12-01T10:32:45.154431020+00:00'
+last_build_date_pdf: '2026-12-01T11:56:28.084369744+00:00'
 labels:
   - lem:seleccion-cordoba-fefferman
 references:

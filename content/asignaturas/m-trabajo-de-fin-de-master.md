@@ -2,8 +2,8 @@
 title: 'Trabajo de fin de master'
 name: 'm-trabajo-de-fin-de-master'
 created: '2026-09-22T12:43:05.206548277+00:00'
-last_edit_date: '2026-11-30T19:22:02.638049113+00:00'
-last_build_date_pdf: '2026-11-30T19:22:19.887057952+00:00'
+last_edit_date: '2026-12-01T11:55:47.685721341+00:00'
+last_build_date_pdf: '2026-12-01T11:56:33.661484069+00:00'
 inclusions:
   - bola-abierta
   - cor-desigualdad-markov-general
@@ -21,11 +21,11 @@ inclusions:
   - lem-desigualdad-integral-norma-lp-debil
   - lem-fn-orlicz-fn-young
   - lem-norma-lp-integral-fn-distribucion
-  - lem-propiedad-p1-imp-cota-integral-exp-solapamiento-grado-d
-  - lem-propiedad-p1-imp-cota-medida-con-nivel-exp
-  - lem-propiedad-p1-imp-cota-norma-lp-solapamiento
   - lem-seleccion-cordoba-fefferman
   - lem-seleccion-cordoba-fefferman-bilateral
+  - lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d
+  - lem-sparseness-imp-cota-medida-con-nivel-exp
+  - lem-sparseness-imp-cota-norma-lp-solapamiento
   - norma-lp-debil
   - operador-maximal
   - operador-maximal-fuerte
@@ -33,11 +33,13 @@ inclusions:
   - operador-tipo-fuerte
   - prop-desigualdad-chebyshev-general
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
+  - prop-propiedad-p1-imp-sparseness
   - prop-tranformada-legendre-fn-orlicz-cota-exponencial
   - propiedad-cubridora-vq
   - propiedad-escasez-bilateral-p2
   - propiedad-escasez-p1
   - rectangulo-coordenado
+  - sparseness
   - teo-acotacion-operador-maximal-bolas
   - teo-desigualdad-young-generalizada
   - teo-inclusion-lp-lp-debil
@@ -53,10 +55,12 @@ tags:
 ## Notas incluidas
 
 ### demostracion-geometrica-teo-maximal-fuerte
-- [lem-propiedad-p1-imp-cota-integral-exp-solapamiento-grado-d](./lem-propiedad-p1-imp-cota-integral-exp-solapamiento-grado-d.md)
-- [lem-propiedad-p1-imp-cota-medida-con-nivel-exp](./lem-propiedad-p1-imp-cota-medida-con-nivel-exp.md)
-- [lem-propiedad-p1-imp-cota-norma-lp-solapamiento](./lem-propiedad-p1-imp-cota-norma-lp-solapamiento.md)
 - [lem-seleccion-cordoba-fefferman-bilateral](./lem-seleccion-cordoba-fefferman-bilateral.md)
+- [lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d](./lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d.md)
+- [lem-sparseness-imp-cota-medida-con-nivel-exp](./lem-sparseness-imp-cota-medida-con-nivel-exp.md)
+- [lem-sparseness-imp-cota-norma-lp-solapamiento](./lem-sparseness-imp-cota-norma-lp-solapamiento.md)
+- [prop-propiedad-p1-imp-sparseness](./prop-propiedad-p1-imp-sparseness.md)
+- [sparseness](./sparseness.md)
 
 ### fn-young-transformada-legendre
 - [ejem-fn-young](./ejem-fn-young.md)
