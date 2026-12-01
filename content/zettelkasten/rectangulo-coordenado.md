@@ -2,11 +2,13 @@
 title: '$d$-prisma coordenado'
 filename: 'rectangulo-coordenado'
 created: '2026-10-27T17:29:01.682963301+00:00'
-last_edit_date: '2026-11-30T19:04:04.608678522+00:00'
-last_build_date_pdf: '2026-11-30T19:21:13.629377819+00:00'
+last_edit_date: '2026-12-01T22:46:24.053926111+00:00'
+last_build_date_pdf: '2026-12-01T22:47:27.532189993+00:00'
 labels:
   - defn:rectangulo-coordenado
 backlinks:
+  - cor-truco-tercio-rectangulo-diadico
+  - lem-propiedad-p2-imp-secciones-sparseness
   - lem-sparseness-imp-cota-medida-con-nivel-exp
   - lem-sparseness-imp-cota-norma-lp-solapamiento
   - operador-maximal-fuerte

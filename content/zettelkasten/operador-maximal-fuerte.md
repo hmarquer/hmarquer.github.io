@@ -3,7 +3,7 @@ title: 'Operador maximal fuerte'
 filename: 'operador-maximal-fuerte'
 created: '2026-10-27T17:30:14.757734903+00:00'
 last_edit_date: '2026-11-30T19:04:04.610678521+00:00'
-last_build_date_pdf: '2026-11-30T19:21:13.704710546+00:00'
+last_build_date_pdf: '2026-12-01T22:45:00.429359196+00:00'
 labels:
   - defn:operador-maximal-fuerte
 references:

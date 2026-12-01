@@ -3,7 +3,7 @@ title: 'Lem propiedad p1 imp cota medida con nivel exp'
 filename: 'lem-sparseness-imp-cota-medida-con-nivel-exp'
 created: '2026-11-30T19:18:37.968902085+00:00'
 last_edit_date: '2026-12-01T10:44:59.235595559+00:00'
-last_build_date_pdf: '2026-12-01T11:56:23.387100593+00:00'
+last_build_date_pdf: '2026-12-01T22:45:06.876222062+00:00'
 labels:
   - lem:sparseness-imp-cota-medida-con-nivel-exp
 references:

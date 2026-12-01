@@ -10,6 +10,7 @@ references:
   - cubo-n-adico-grado-k
 backlinks:
   - ejem-propiedad-vq-cubos-n-adicos
+  - lem-arbol-diadico
 projects:
   - m-trabajo-de-fin-de-master
 tags:

@@ -3,7 +3,7 @@ title: 'Lem propiedad p1 imp cota norma lp solapamiento'
 filename: 'lem-sparseness-imp-cota-norma-lp-solapamiento'
 created: '2026-11-30T19:08:14.135460144+00:00'
 last_edit_date: '2026-12-01T10:44:52.537627778+00:00'
-last_build_date_pdf: '2026-12-01T11:56:23.387119918+00:00'
+last_build_date_pdf: '2026-12-01T22:45:06.590049108+00:00'
 labels:
   - lem:sparseness-imp-cota-norma-lp-solapamiento
 references:

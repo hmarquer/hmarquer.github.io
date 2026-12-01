@@ -3,7 +3,7 @@ title: 'Propiedad escasez p1'
 filename: 'propiedad-escasez-p1'
 created: '2026-11-05T14:45:22.835851222+00:00'
 last_edit_date: '2026-12-01T10:32:21.075128825+00:00'
-last_build_date_pdf: '2026-12-01T11:56:16.886671585+00:00'
+last_build_date_pdf: '2026-12-01T22:44:53.456894270+00:00'
 labels:
   - defn:propiedad-escasez-p1
   - defn:propiedad-escasez-p1:eq
