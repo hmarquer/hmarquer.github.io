@@ -64,9 +64,11 @@ backlinks:
   - prop-desigualdad-chebyshev-general
   - prop-fn-distribucion
   - prop-fn-simples-denso-lp
+  - prop-propiedad-p1-imp-sparseness
   - propiedad-cubridora-vq
   - propiedad-escasez-bilateral-p2
   - propiedad-escasez-p1
+  - sparseness
   - supremo-esencial
   - teo-convergencia-dominada
   - teo-convergencia-monotona

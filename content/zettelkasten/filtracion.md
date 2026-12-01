@@ -3,7 +3,7 @@ title: 'Filtración'
 filename: 'filtracion'
 created: '2025-04-03 00:00:00'
 last_edit_date: '2026-11-28T15:55:33.662651918+00:00'
-last_build_date_pdf: '2026-11-29T04:11:00.823829510+00:00'
+last_build_date_pdf: '2026-11-30T19:21:29.657796405+00:00'
 labels:
   - defn:filtracion
   - obs:filtracion

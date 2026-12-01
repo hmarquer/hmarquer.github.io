@@ -3,7 +3,7 @@ title: 'Proceso estocástico adaptado'
 filename: 'proceso-estocastico-adaptado'
 created: '2025-04-07 00:00:00'
 last_edit_date: '2026-11-28T15:55:35.644671416+00:00'
-last_build_date_pdf: '2026-11-29T04:10:47.542833760+00:00'
+last_build_date_pdf: '2026-11-30T19:21:13.497140267+00:00'
 labels:
   - defn:proceso-estocastico-adaptado
 references:

@@ -11,6 +11,7 @@ references:
 backlinks:
   - ejem-operador-hardy-littlewood-no-acotado-l1-l1
   - teo-hardy-littlewood
+  - teo-norma-operador-hardy-littlewood-pp
 projects:
   - 4.1-variable-real
 tags:

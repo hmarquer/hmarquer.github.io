@@ -2,14 +2,13 @@
 title: 'Trabajo de fin de master'
 name: 'm-trabajo-de-fin-de-master'
 created: '2026-09-22T12:43:05.206548277+00:00'
-last_edit_date: '2026-11-29T21:12:15.360009383+00:00'
-last_build_date_pdf: '2026-11-29T21:12:26.228446612+00:00'
+last_edit_date: '2026-12-01T19:03:45.519685024+00:00'
+last_build_date_pdf: '2026-12-01T19:08:34.615128533+00:00'
 inclusions:
   - bola-abierta
   - cor-desigualdad-markov-general
   - cubo-n-adico
   - cubo-n-adico-grado-k
-  - d-prisma-coordenado
   - ejem-fn-young
   - ejem-fn-young-conjugadas
   - ejem-propiedad-vq-bolas
@@ -24,6 +23,9 @@ inclusions:
   - lem-norma-lp-integral-fn-distribucion
   - lem-seleccion-cordoba-fefferman
   - lem-seleccion-cordoba-fefferman-bilateral
+  - lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d
+  - lem-sparseness-imp-cota-medida-con-nivel-exp
+  - lem-sparseness-imp-cota-norma-lp-solapamiento
   - norma-lp-debil
   - operador-maximal
   - operador-maximal-fuerte
@@ -31,10 +33,13 @@ inclusions:
   - operador-tipo-fuerte
   - prop-desigualdad-chebyshev-general
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
+  - prop-propiedad-p1-imp-sparseness
   - prop-tranformada-legendre-fn-orlicz-cota-exponencial
   - propiedad-cubridora-vq
   - propiedad-escasez-bilateral-p2
   - propiedad-escasez-p1
+  - rectangulo-coordenado
+  - sparseness
   - teo-acotacion-operador-maximal-bolas
   - teo-desigualdad-young-generalizada
   - teo-inclusion-lp-lp-debil
@@ -51,6 +56,11 @@ tags:
 
 ### demostracion-geometrica-teo-maximal-fuerte
 - [lem-seleccion-cordoba-fefferman-bilateral](./lem-seleccion-cordoba-fefferman-bilateral.md)
+- [lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d](./lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d.md)
+- [lem-sparseness-imp-cota-medida-con-nivel-exp](./lem-sparseness-imp-cota-medida-con-nivel-exp.md)
+- [lem-sparseness-imp-cota-norma-lp-solapamiento](./lem-sparseness-imp-cota-norma-lp-solapamiento.md)
+- [prop-propiedad-p1-imp-sparseness](./prop-propiedad-p1-imp-sparseness.md)
+- [sparseness](./sparseness.md)
 
 ### fn-young-transformada-legendre
 - [ejem-fn-young](./ejem-fn-young.md)
@@ -61,7 +71,6 @@ tags:
 
 ### m-trabajo-de-fin-de-master
 - [cor-desigualdad-markov-general](./cor-desigualdad-markov-general.md)
-- [d-prisma-coordenado](./d-prisma-coordenado.md)
 - [ejem-propiedad-vq-bolas](./ejem-propiedad-vq-bolas.md)
 - [ejem-propiedad-vq-cubos-n-adicos](./ejem-propiedad-vq-cubos-n-adicos.md)
 - [fn-orlicz](./fn-orlicz.md)
@@ -77,6 +86,7 @@ tags:
 - [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
 - [propiedad-escasez-bilateral-p2](./propiedad-escasez-bilateral-p2.md)
 - [propiedad-escasez-p1](./propiedad-escasez-p1.md)
+- [rectangulo-coordenado](./rectangulo-coordenado.md)
 - [teo-operador-maximal-fuerte-tipo-fuerte](./teo-operador-maximal-fuerte-tipo-fuerte.md)
 
 ### operador-maximal-cubos-n-adicos-bolas
