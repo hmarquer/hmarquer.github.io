@@ -9,6 +9,7 @@ labels:
 references:
   - esp-medida
 backlinks:
+  - lem-propiedad-p2-imp-secciones-sparseness
   - prop-propiedad-p1-imp-sparseness
 projects:
   - m-trabajo-de-fin-de-master

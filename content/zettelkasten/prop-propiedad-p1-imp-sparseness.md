@@ -10,6 +10,8 @@ references:
   - esp-medida
   - propiedad-escasez-p1
   - sparseness
+backlinks:
+  - lem-propiedad-p2-imp-secciones-sparseness
 projects:
   - m-trabajo-de-fin-de-master
 tags:

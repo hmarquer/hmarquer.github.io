@@ -10,7 +10,9 @@ labels:
 references:
   - esp-medida
 backlinks:
+  - lem-propiedad-p2-imp-secciones-sparseness
   - lem-seleccion-cordoba-fefferman-bilateral
+  - teo-cubrimiento-cordoba-fefferman
 projects:
   - m-trabajo-de-fin-de-master
 tags:

@@ -8,6 +8,8 @@ labels:
   - lem:sparseness-imp-cota-integral-exp-solapamiento-grado-d
 references:
   - lem-sparseness-imp-cota-medida-con-nivel-exp
+backlinks:
+  - teo-cubrimiento-cordoba-fefferman
 projects:
   - m-trabajo-de-fin-de-master
 tags:

@@ -17,6 +17,8 @@ references:
   - lem-seleccion-cordoba-fefferman
   - propiedad-escasez-bilateral-p2
   - propiedad-escasez-p1
+backlinks:
+  - teo-cubrimiento-cordoba-fefferman
 projects:
   - m-trabajo-de-fin-de-master
 tags:
