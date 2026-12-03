@@ -2,8 +2,8 @@
 title: 'Teo cubrimiento cordoba fefferman'
 filename: 'teo-cubrimiento-cordoba-fefferman'
 created: '2026-12-02T20:44:06.776241080+00:00'
-last_edit_date: '2026-12-02T20:44:06.779551403+00:00'
-last_build_date_pdf: '2026-12-03T00:33:25.779409011+00:00'
+last_edit_date: '2026-12-03T00:36:25.577817702+00:00'
+last_build_date_pdf: '2026-12-03T00:36:45.954789975+00:00'
 labels:
   - teo:cubrimiento-cordoba-fefferman
   - teo:cubrimiento-cordoba-fefferman:1
