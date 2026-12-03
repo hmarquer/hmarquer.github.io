@@ -2,8 +2,8 @@
 title: 'Trabajo de fin de master'
 name: 'm-trabajo-de-fin-de-master'
 created: '2026-09-22T12:43:05.206548277+00:00'
-last_edit_date: '2026-12-01T22:46:24.056926728+00:00'
-last_build_date_pdf: '2026-12-01T22:47:41.824895272+00:00'
+last_edit_date: '2026-12-03T01:30:38.851106121+00:00'
+last_build_date_pdf: '2026-12-03T19:23:54.040088536+00:00'
 inclusions:
   - bola-abierta
   - cor-desigualdad-markov-general
@@ -21,6 +21,7 @@ inclusions:
   - lem-desigualdad-integral-norma-lp-debil
   - lem-fn-orlicz-fn-young
   - lem-norma-lp-integral-fn-distribucion
+  - lem-propiedad-p2-imp-secciones-sparseness
   - lem-seleccion-cordoba-fefferman
   - lem-seleccion-cordoba-fefferman-bilateral
   - lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d
@@ -41,8 +42,10 @@ inclusions:
   - rectangulo-coordenado
   - sparseness
   - teo-acotacion-operador-maximal-bolas
+  - teo-cubrimiento-cordoba-fefferman
   - teo-desigualdad-young-generalizada
   - teo-inclusion-lp-lp-debil
+  - teo-operador-maximal-fuerte-cota-orlicz
   - teo-operador-maximal-fuerte-tipo-fuerte
   - transformada-legendre
 tags:
@@ -55,12 +58,15 @@ tags:
 ## Notas incluidas
 
 ### demostracion-geometrica-teo-maximal-fuerte
+- [lem-propiedad-p2-imp-secciones-sparseness](./lem-propiedad-p2-imp-secciones-sparseness.md)
 - [lem-seleccion-cordoba-fefferman-bilateral](./lem-seleccion-cordoba-fefferman-bilateral.md)
 - [lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d](./lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d.md)
 - [lem-sparseness-imp-cota-medida-con-nivel-exp](./lem-sparseness-imp-cota-medida-con-nivel-exp.md)
 - [lem-sparseness-imp-cota-norma-lp-solapamiento](./lem-sparseness-imp-cota-norma-lp-solapamiento.md)
 - [prop-propiedad-p1-imp-sparseness](./prop-propiedad-p1-imp-sparseness.md)
 - [sparseness](./sparseness.md)
+- [teo-cubrimiento-cordoba-fefferman](./teo-cubrimiento-cordoba-fefferman.md)
+- [teo-operador-maximal-fuerte-cota-orlicz](./teo-operador-maximal-fuerte-cota-orlicz.md)
 
 ### fn-young-transformada-legendre
 - [ejem-fn-young](./ejem-fn-young.md)

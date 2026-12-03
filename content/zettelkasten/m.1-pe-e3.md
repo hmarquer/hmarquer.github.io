@@ -18,7 +18,7 @@ references:
 projects:
   - m.1-procesos-estocasticos
 tags:
-  - procesos-estocasticos/m.1-procesos-estocasticos
+  - procesos-estocasticos/entregas
 ---
 
 [[m.1-pe-e3.pdf]]

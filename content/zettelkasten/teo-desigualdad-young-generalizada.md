@@ -9,6 +9,8 @@ labels:
 references:
   - fn-young
   - transformada-legendre
+backlinks:
+  - teo-operador-maximal-fuerte-cota-orlicz
 projects:
   - m-trabajo-de-fin-de-master
 tags:

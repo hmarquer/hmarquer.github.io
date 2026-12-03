@@ -63,6 +63,7 @@ backlinks:
   - teo-convergencia-monotona
   - teo-hardy-littlewood
   - teo-medida-inducida-integral-fn-medible
+  - teo-operador-maximal-fuerte-cota-orlicz
   - var-aleatoria
   - vec-aleatorio
 projects:

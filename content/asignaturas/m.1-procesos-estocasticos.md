@@ -2,8 +2,8 @@
 title: 'Procesos estocásticos'
 name: 'm.1-procesos-estocasticos'
 created: '2026-08-31T09:38:58.706542990+00:00'
-last_edit_date: '2026-12-01T22:46:24.056926728+00:00'
-last_build_date_pdf: '2026-12-01T22:47:50.781224998+00:00'
+last_edit_date: '2026-12-03T17:29:47.604506109+00:00'
+last_build_date_pdf: '2026-12-03T17:30:00.548947074+00:00'
 inclusions:
   - cadena-markov
   - cadena-markov-homogenea
@@ -40,6 +40,7 @@ inclusions:
   - m.1-pe-e4
   - m.1-pe-e5
   - m.1-pe-e6
+  - m.1-pe-e7
   - martingala
   - medida-completa
   - medida-interiormente-regular
@@ -48,6 +49,7 @@ inclusions:
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - pi-sistema
   - proceso-estocastico-adaptado
+  - procesos-estocasticos-indistinguibles
   - prop-esperanza-condicionada-sigma-algebra-indep
   - sigma-algebra-tiempo-parada
   - submartingala
@@ -65,13 +67,14 @@ tags:
 
 ## Notas incluidas
 
-### m.1-procesos-estocasticos
+### entregas
 - [m.1-pe-e1](./m.1-pe-e1.md)
 - [m.1-pe-e2](./m.1-pe-e2.md)
 - [m.1-pe-e3](./m.1-pe-e3.md)
 - [m.1-pe-e4](./m.1-pe-e4.md)
 - [m.1-pe-e5](./m.1-pe-e5.md)
 - [m.1-pe-e6](./m.1-pe-e6.md)
+- [m.1-pe-e7](./m.1-pe-e7.md)
 
 ### tema0
 - [desigualdad-jensen-condicional](./desigualdad-jensen-condicional.md)
@@ -124,5 +127,6 @@ tags:
 
 ### tema3
 - [medida-completa](./medida-completa.md)
+- [procesos-estocasticos-indistinguibles](./procesos-estocasticos-indistinguibles.md)
 - [sigma-algebra-tiempo-parada](./sigma-algebra-tiempo-parada.md)
 
