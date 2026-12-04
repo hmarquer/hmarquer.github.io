@@ -10,7 +10,6 @@ references:
   - rectangulo-coordenado
   - teo-truco-tercio-intervalo-diadico
 backlinks:
-  - cor-truco-tercio-familia-rectangulos-diadicos
   - teo-cubrimiento-cordoba-fefferman
 ---
 

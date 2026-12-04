@@ -47,6 +47,8 @@ backlinks:
   - probabilidad-total
   - proceso-estocastico
   - proceso-estocastico-adaptado
+  - proceso-estocastico-medible
+  - procesos-estocasticos-indistinguibles
   - prop-fn-exists-var-aleatoria
   - quijote-infinito
   - sigma-algebra-cola

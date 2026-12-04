@@ -3,7 +3,7 @@ title: 'Teo operador maximal fuerte cota orlicz'
 filename: 'teo-operador-maximal-fuerte-cota-orlicz'
 created: '2026-12-03T00:23:03.664275749+00:00'
 last_edit_date: '2026-12-03T00:32:21.056260748+00:00'
-last_build_date_pdf: '2026-12-03T00:32:28.347405558+00:00'
+last_build_date_pdf: '2026-12-03T19:23:46.675302100+00:00'
 labels:
   - teo:operador-maximal-fuerte-cota-orlicz
 references:

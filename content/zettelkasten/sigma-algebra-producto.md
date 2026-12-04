@@ -10,6 +10,7 @@ references:
   - esp-medible
   - sigma-algebra
 backlinks:
+  - proceso-estocastico-medible
   - teo-esp-medible-producto-imp-secciones-medibles
 projects:
   - 3.1-teoria-de-la-integral-y-la-medida

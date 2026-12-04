@@ -15,6 +15,8 @@ backlinks:
   - martingala
   - proceso-estocastico
   - proceso-estocastico-adaptado
+  - proceso-estocastico-medible
+  - procesos-estocasticos-indistinguibles
   - submartingala
   - supermartingala
   - teo-parada-opcional
