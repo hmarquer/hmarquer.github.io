@@ -2,8 +2,8 @@
 title: 'Procesos estocásticos'
 name: 'm.1-procesos-estocasticos'
 created: '2026-08-31T09:38:58.706542990+00:00'
-last_edit_date: '2026-12-04T18:16:05.735543336+00:00'
-last_build_date_pdf: '2026-12-04T18:16:24.997570350+00:00'
+last_edit_date: '2026-12-04T18:35:13.317769691+00:00'
+last_build_date_pdf: '2026-12-04T18:35:32.968589029+00:00'
 inclusions:
   - cadena-markov
   - cadena-markov-homogenea
@@ -51,6 +51,7 @@ inclusions:
   - proceso-estocastico-adaptado
   - proceso-estocastico-medible
   - procesos-estocasticos-indistinguibles
+  - procesos-estocasticos-modificados
   - prop-esperanza-condicionada-sigma-algebra-indep
   - sigma-algebra-tiempo-parada
   - submartingala
@@ -130,5 +131,6 @@ tags:
 - [medida-completa](./medida-completa.md)
 - [proceso-estocastico-medible](./proceso-estocastico-medible.md)
 - [procesos-estocasticos-indistinguibles](./procesos-estocasticos-indistinguibles.md)
+- [procesos-estocasticos-modificados](./procesos-estocasticos-modificados.md)
 - [sigma-algebra-tiempo-parada](./sigma-algebra-tiempo-parada.md)
 
