@@ -16,9 +16,11 @@ backlinks:
   - esp-medible
   - esperanza-condicionada-sigma-algebra
   - filtracion
+  - filtracion-tiempo-continuo
   - independencia-sigma-algebras
   - lem-esperanza-condicionada
   - lem-esperanza-condicionada-mejor-aprox
+  - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable
   - lem-estabilidad-esperanza-condicional
   - lem-factores-medibles-esperanza-condicional
   - lem-lambda-sistema-cerrado-interseccion-imp-sigma-algebra
@@ -38,6 +40,7 @@ backlinks:
   - sigma-algebra-generada
   - sigma-algebra-producto
   - sigma-algebra-tiempo-parada
+  - sigma-algebra-tiempo-parada-continuo
   - teo-caratheodory-i
   - teo-caratheodory-ii
   - teo-esp-medible-producto-imp-secciones-medibles

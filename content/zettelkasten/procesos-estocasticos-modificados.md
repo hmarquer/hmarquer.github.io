@@ -9,6 +9,10 @@ labels:
 references:
   - esp-probabilidad
   - proceso-estocastico
+backlinks:
+  - lem-modificacion-adaptada-filtracion
+  - lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible
+  - lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles
 projects:
   - m.1-procesos-estocasticos
 tags:

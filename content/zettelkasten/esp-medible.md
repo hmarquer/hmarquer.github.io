@@ -14,6 +14,7 @@ backlinks:
   - ejem-nucleo-transcicion-esp-finito
   - esp-medida
   - esp-probabilidad
+  - filtracion-tiempo-continuo
   - fn-continua-soporte-compacto
   - fn-medible
   - fn-medible-acotada
@@ -28,6 +29,7 @@ backlinks:
   - medida-probabilidad
   - nucleo-transicion
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
+  - procesos-estocasticos-misma-distribucion-finitodimensional
   - prop-suma-fn-medibles
   - sigma-algebra-producto
   - singularidad-mutua

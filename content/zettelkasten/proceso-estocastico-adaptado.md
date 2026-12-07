@@ -16,8 +16,9 @@ backlinks:
   - lem-carac-cadena-markov
   - lem-sigma-algebra-parada-esperanza-condicionada
   - martingala
+  - proceso-estocastico-natural
+  - proceso-estocastico-predecible
   - submartingala
-  - supermartingala
 projects:
   - 3.2-probabilidad-ii
   - m.1-procesos-estocasticos

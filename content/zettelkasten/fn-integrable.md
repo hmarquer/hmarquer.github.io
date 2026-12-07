@@ -18,9 +18,11 @@ backlinks:
   - fn-localmente-integrable
   - lem-convergencia-monotona-esperanza-condicionada
   - lem-esperanza-condicionada-var-medible
+  - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable
   - lem-estabilidad-esperanza-condicional
   - lem-factores-medibles-esperanza-condicional
   - lem-fn-integrable-iff-lim-colas-0
+  - lem-integral-absolutamente-continua
   - lem-ley-esperanza-total
   - lem-linealidad-esperanza-condicional
   - lem-monotonia-esperanza-condicional
@@ -30,12 +32,18 @@ backlinks:
   - ley-debil-grandes-numeros
   - ley-fuerte-grandes-numeros
   - linealidad-integral
+  - martingala
+  - martingala-tiempo-continuo
   - media-integral
   - prop-esperanza-prod-var-aleatorias-indep
   - prop-formula-varianza
+  - submartingala
+  - submartingala-tiempo-continuo
   - teo-convergencia-dominada
+  - teo-convergencia-martingalas-tiempo-continuo
   - teo-fubini
   - teo-fundamental-calculo
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
   - teo-medida-inducida-integral-fn-medible
   - teo-operador-maximal-bolas-tipo-debil-1-1
   - varianza

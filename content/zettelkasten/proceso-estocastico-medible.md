@@ -10,6 +10,8 @@ references:
   - esp-probabilidad
   - proceso-estocastico
   - sigma-algebra-producto
+backlinks:
+  - lem-proceso-continuo-derecha-imp-modificacion-medible
 projects:
   - m.1-procesos-estocasticos
 tags:

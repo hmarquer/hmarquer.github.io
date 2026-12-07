@@ -2,13 +2,14 @@
 title: 'Submartingala'
 filename: 'submartingala'
 created: '2025-06-14 00:00:00'
-last_edit_date: '2026-11-28T16:00:00.128753610+00:00'
-last_build_date_pdf: '2026-11-30T19:21:05.503588370+00:00'
+last_edit_date: '2026-12-06T17:12:17.064516724+00:00'
+last_build_date_pdf: '2026-12-06T17:12:23.973026540+00:00'
 labels:
   - defn:submartingala
 references:
   - esperanza-condicionada-sigma-algebra
   - filtracion
+  - fn-integrable
   - proceso-estocastico
   - proceso-estocastico-adaptado
 backlinks:
@@ -33,6 +34,7 @@ tags:
 ## Referencias
 - [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
 - [filtracion](./filtracion.md)
+- [fn-integrable](./fn-integrable.md)
 - [proceso-estocastico](./proceso-estocastico.md)
 - [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
 

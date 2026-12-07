@@ -13,7 +13,13 @@ references:
   - integral
   - relacion-orden
 backlinks:
+  - clase-doob
+  - clase-doob-local
+  - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable
   - lem-integrabilidad-uniforme-imp-acotacion-l1
+  - m.1-pe-e7
+  - teo-convergencia-martingalas-tiempo-continuo
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - m.1-procesos-estocasticos
 tags:

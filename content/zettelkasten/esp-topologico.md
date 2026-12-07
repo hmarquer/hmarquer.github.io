@@ -56,6 +56,7 @@ backlinks:
   - esp-topologico-segundo-numerable
   - esp-topologico-separable
   - esp-topologicos-homotopicamente-equivalentes
+  - fn-continua-derecha
   - fn-semicontinua-inferior
   - frechet-topologia
   - frontera

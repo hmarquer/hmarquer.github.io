@@ -1,0 +1,39 @@
+---
+title: 'Tiempo parada continuo'
+filename: 'tiempo-parada-continuo'
+created: '2026-12-05T18:59:50.943997674+00:00'
+last_edit_date: '2026-12-06T11:16:23.822046124+00:00'
+last_build_date_pdf: '2026-12-07T06:59:10.608538879+00:00'
+labels:
+  - defn:tiempo-parada-continuo
+references:
+  - esp-probabilidad
+  - filtracion-tiempo-continuo
+  - var-aleatoria
+backlinks:
+  - clase-doob
+  - clase-doob-local
+  - lem-sigma-algebra-minimo-tiempos-parada
+  - lem-tiempo-parada-opcional-imp-traslacion-tiempo-parada
+  - lem-tiempo-parada-tiempo-opcional-filtracion-continua-derecha
+  - lem-tiempos-opcionales-positivos-imp-suma-tiempo-parada
+  - lem-tiempos-parada-imp-min-max-suma-tiempo-parada
+  - lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas
+  - m.1-pe-e7
+  - prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible
+  - sigma-algebra-tiempo-parada-continuo
+  - teo-parada-opcional-tiempo-continuo
+projects:
+  - m.1-procesos-estocasticos
+tags:
+  - procesos-estocasticos/tema3
+---
+
+[[tiempo-parada-continuo.pdf]]
+![[tiempo-parada-continuo.pdf]]
+
+## Referencias
+- [esp-probabilidad](./esp-probabilidad.md)
+- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
+- [var-aleatoria](./var-aleatoria.md)
+

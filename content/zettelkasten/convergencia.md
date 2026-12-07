@@ -39,6 +39,7 @@ backlinks:
   - teo-diferenciacion-lebesgue-continuas
   - teo-diferenciacion-lebesgue-l1
   - teo-esp-banach-uniformemente-convexo-convergencia-debil-norma-imp-convergencia-fuerte
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - 3.2-variable-compleja-i
   - 4.1-analisis-funcional

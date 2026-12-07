@@ -21,11 +21,13 @@ backlinks:
   - m.1-pe-e1
   - momento-p
   - obs-linealidad-esperanza
+  - proceso-estocastico-natural
   - prop-esperanza-condicionada-sigma-algebra-indep
   - prop-esperanza-fn
   - prop-esperanza-prod-var-aleatorias-indep
   - prop-formula-varianza
   - teo-central-limite
+  - teo-convergencia-martingalas-tiempo-continuo
   - var-aleatoria-centrada
   - varianza
 projects:

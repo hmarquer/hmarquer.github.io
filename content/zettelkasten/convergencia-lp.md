@@ -20,6 +20,8 @@ backlinks:
   - ley-debil-grandes-numeros
   - prop-convergencia-lp-imp-subsucesion-ctp
   - prop-convergencia-puntual-dominada-imp-lp
+  - teo-convergencia-martingalas-tiempo-continuo
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - 3.2-ecuaciones-en-derivadas-parciales
   - 3.2-probabilidad-ii

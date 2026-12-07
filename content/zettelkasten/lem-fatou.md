@@ -12,8 +12,10 @@ references:
   - teo-convergencia-monotona
 backlinks:
   - lem-fatou-probabilidades
+  - m.1-pe-e7
   - teo-convergencia-dominada
   - teo-esp-lp-banach
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - 3.2-probabilidad-ii
   - 4.1-variable-real

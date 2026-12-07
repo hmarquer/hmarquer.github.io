@@ -12,6 +12,7 @@ backlinks:
   - m.1-pe-e4
   - prop-sigma-algebra-generada
   - sigma-algebra-borel
+  - sigma-algebra-limite-izquierda
   - sigma-algebra-tiempo-parada
   - teo-esp-medible-producto-imp-secciones-medibles
   - teo-medibilidad-borel-medida-exterior-metrica

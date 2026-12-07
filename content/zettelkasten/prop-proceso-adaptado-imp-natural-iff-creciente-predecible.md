@@ -1,0 +1,28 @@
+---
+title: 'Prop proceso adaptado imp natural iff creciente predecible'
+filename: 'prop-proceso-adaptado-imp-natural-iff-creciente-predecible'
+created: '2026-12-06T12:47:44.261809364+00:00'
+last_edit_date: '2026-12-06T12:47:44.265567407+00:00'
+last_build_date_pdf: '2026-12-07T06:59:29.870341785+00:00'
+labels:
+  - prop:proceso-adaptado-imp-natural-iff-creciente-predecible
+references:
+  - filtracion
+  - proceso-estocastico
+  - proceso-estocastico-natural
+  - proceso-estocastico-predecible
+projects:
+  - m.1-procesos-estocasticos
+tags:
+  - procesos-estocasticos/tema3
+---
+
+[[prop-proceso-adaptado-imp-natural-iff-creciente-predecible.pdf]]
+![[prop-proceso-adaptado-imp-natural-iff-creciente-predecible.pdf]]
+
+## Referencias
+- [filtracion](./filtracion.md)
+- [proceso-estocastico](./proceso-estocastico.md)
+- [proceso-estocastico-natural](./proceso-estocastico-natural.md)
+- [proceso-estocastico-predecible](./proceso-estocastico-predecible.md)
+

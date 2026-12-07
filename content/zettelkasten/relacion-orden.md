@@ -19,6 +19,7 @@ backlinks:
   - distancia-pnt-con
   - ejem-propiedad-vq-cubos-n-adicos
   - estructura-diferenciable
+  - fn-continua-derecha
   - integrabilidad-uniforme
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-operador-hutchinson-lipschitz
