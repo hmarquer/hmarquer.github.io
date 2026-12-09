@@ -19,12 +19,14 @@ backlinks:
   - distancia-pnt-con
   - ejem-propiedad-vq-cubos-n-adicos
   - estructura-diferenciable
+  - fn-continua-derecha
   - integrabilidad-uniforme
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-operador-hutchinson-lipschitz
   - lem-zorn
   - medida-interiormente-regular
   - norma-lp-debil
+  - norma-schwartz
   - obs-consecuencia-semantica-orden-parcial
   - operador-maximal
   - operador-maximal-centrado

@@ -17,6 +17,9 @@ backlinks:
   - lem-sigma-algebra-parada-esperanza-condicionada
   - martingala
   - proceso-estocastico-adaptado
+  - proceso-estocastico-natural
+  - proceso-estocastico-predecible
+  - prop-proceso-adaptado-imp-natural-iff-creciente-predecible
   - sigma-algebra-tiempo-parada
   - submartingala
   - supermartingala

@@ -19,12 +19,14 @@ backlinks:
   - cor-modulo-maximo
   - cor-submersion-sobreyectiva-imp-cociente
   - cor-universal-submersion-sobreyectiva
+  - cuerpo-topologico
   - curva-topologica
   - dual-topologico
   - ejer-fn-continuas-no-gamma-holder
   - ejer-gamma-holder-imp-continuidad
   - equivalencia-homotopica
   - esp-apl-lineales-continuas
+  - esp-vectorial-topologico
   - fn-clase-ck
   - fn-continua-soporte-compacto
   - fn-cubrimiento-landau

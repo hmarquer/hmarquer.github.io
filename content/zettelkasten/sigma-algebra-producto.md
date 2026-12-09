@@ -10,6 +10,10 @@ references:
   - esp-medible
   - sigma-algebra
 backlinks:
+  - lem-proceso-trayectorias-continuas-imp-medible
+  - proceso-estocastico-adaptado-progresivamente-medible
+  - proceso-estocastico-medible
+  - procesos-estocasticos-misma-distribucion-finitodimensional
   - teo-esp-medible-producto-imp-secciones-medibles
 projects:
   - 3.1-teoria-de-la-integral-y-la-medida

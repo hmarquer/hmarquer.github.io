@@ -39,6 +39,7 @@ backlinks:
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-norma-lp-integral-fn-distribucion
   - lem-operador-maximal-bolas-medible
+  - lem-proceso-trayectorias-continuas-imp-medible
   - lem-sigma-algebra-parada-esperanza-condicionada
   - m.1-fda-e2
   - m.1-pe-e1
@@ -51,10 +52,14 @@ backlinks:
   - operador-tipo-debil
   - operador-tipo-fuerte
   - proceso-estocastico-adaptado
+  - proceso-estocastico-adaptado-progresivamente-medible
+  - proceso-estocastico-adaptado-tiempo-continuo
+  - proceso-estocastico-predecible
   - prop-convergencia-puntual-dominada-imp-lp
   - prop-desigualdad-chebyshev-general
   - prop-esperanza-fn
   - prop-fn-distribucion
+  - prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible
   - prop-suma-fn-medibles
   - sigma-algebra-fn
   - supremo-esencial

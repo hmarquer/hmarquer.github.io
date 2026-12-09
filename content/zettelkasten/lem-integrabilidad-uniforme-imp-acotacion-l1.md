@@ -14,6 +14,8 @@ references:
   - integrabilidad-uniforme
   - integral
   - relacion-orden
+backlinks:
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - m.1-procesos-estocasticos
 tags:

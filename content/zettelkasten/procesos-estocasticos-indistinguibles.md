@@ -9,6 +9,8 @@ labels:
 references:
   - esp-probabilidad
   - proceso-estocastico
+backlinks:
+  - lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles
 projects:
   - m.1-procesos-estocasticos
 tags:

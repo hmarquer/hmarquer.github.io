@@ -9,6 +9,8 @@ labels:
 references:
   - desigualdad-chebyshev
   - var-aleatoria
+backlinks:
+  - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable
 projects:
   - 3.2-probabilidad-ii
 tags:

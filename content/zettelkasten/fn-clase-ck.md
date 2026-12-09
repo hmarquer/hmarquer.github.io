@@ -2,8 +2,8 @@
 title: 'Función de clase $\mathcal{C}^k$'
 filename: 'fn-clase-ck'
 created: '2025-02-04 00:00:00'
-last_edit_date: '2026-11-03T17:30:26.170786850+00:00'
-last_build_date_pdf: '2026-11-05T04:08:52.156753900+00:00'
+last_edit_date: '2026-12-09T11:34:38.445703097+00:00'
+last_build_date_pdf: '2026-12-09T12:25:40.148685461+00:00'
 labels:
   - defn:fn-clase-ck
 references:
@@ -13,12 +13,13 @@ backlinks:
   - c-infty-compatibilidad
   - camino
   - clase-schwart-r
+  - clase-schwartz
   - conjugada-armonica
   - cor-convolucion-regularidad
   - cor-wirtinger-composicion-holomorfas
   - fn-armonica
   - fn-diferenciable-variedad
-  - fn-suave-soporte-compacto
+  - fn-suave
   - fn-subarmonica
   - fn-superarmonica
   - laplaciano

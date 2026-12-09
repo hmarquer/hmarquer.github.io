@@ -26,6 +26,7 @@ backlinks:
   - esp-conteo
   - esp-lp
   - esp-lp-debil
+  - esp-medida-completo
   - esp-medida-finito
   - esp-probabilidad
   - fn-distribucion
@@ -42,12 +43,12 @@ backlinks:
   - lem-fatou
   - lem-fn-integrable-iff-lim-colas-0
   - lem-integrabilidad-uniforme-imp-acotacion-l1
+  - lem-integral-absolutamente-continua
   - lem-norma-lp-integral-fn-distribucion
   - lem-seleccion-cordoba-fefferman
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
   - linealidad-integral
   - media-integral
-  - medida-completa
   - medida-interiormente-regular
   - medida-regular
   - medida-sigma-finita

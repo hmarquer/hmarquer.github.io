@@ -20,11 +20,13 @@ backlinks:
   - lem-transformada-fourier-continua
   - ley-debil-grandes-numeros
   - m.1-fda-e2
+  - m.1-pe-e7
   - obs-propiedades-dilatacion-isotropica
   - prop-convergencia-puntual-dominada-imp-lp
   - prop-fn-distribucion-var-aleatoria
   - prop-fn-simples-denso-lp
   - teo-derivacion-bajo-el-signo-integral
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
   - teo-inversion-transformada-fourier
 projects:
   - 3.2-probabilidad-ii

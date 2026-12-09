@@ -2,20 +2,26 @@
 title: 'Procesos estocásticos'
 name: 'm.1-procesos-estocasticos'
 created: '2026-08-31T09:38:58.706542990+00:00'
-last_edit_date: '2026-12-03T17:29:47.604506109+00:00'
-last_build_date_pdf: '2026-12-03T17:30:00.548947074+00:00'
+last_edit_date: '2026-12-09T13:31:05.597033396+00:00'
+last_build_date_pdf: '2026-12-09T15:58:50.383545665+00:00'
 inclusions:
   - cadena-markov
   - cadena-markov-homogenea
   - cadena-markov-irreducible
+  - clase-doob
+  - clase-doob-local
   - desigualdad-jensen-condicional
   - ejem-nucleo-transcicion-esp-finito
+  - esp-medida-completo
   - esp-polaco
   - esperanza-condicionada-sigma-algebra
   - estado-accesible-cadena-markov
   - estado-recurrente-cadena-markov
   - estado-transitorio-cadena-markov
   - filtracion
+  - filtracion-completa
+  - filtracion-continua
+  - filtracion-tiempo-continuo
   - integrabilidad-uniforme
   - lambda-sistema
   - lem-carac-cadena-markov
@@ -26,14 +32,27 @@ inclusions:
   - lem-factores-medibles-esperanza-condicional
   - lem-fn-integrable-iff-lim-colas-0
   - lem-integrabilidad-uniforme-imp-acotacion-l1
+  - lem-integral-absolutamente-continua
   - lem-lambda-sistema-cerrado-interseccion-imp-sigma-algebra
   - lem-ley-esperanza-total
   - lem-linealidad-esperanza-condicional
+  - lem-modificacion-adaptada-filtracion
   - lem-monotonia-esperanza-condicional
   - lem-norma-lp-esperanza-condicionada
   - lem-norma-lp-integral-fn-distribucion
+  - lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible
+  - lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible
+  - lem-proceso-continuo-derecha-imp-modificacion-medible
+  - lem-proceso-trayectorias-continuas-imp-medible
+  - lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles
   - lem-propiedad-torre-esperanza-condicionada
   - lem-propiedades-cadena-markov
+  - lem-sigma-algebra-minimo-tiempos-parada
+  - lem-tiempo-parada-opcional-imp-traslacion-tiempo-parada
+  - lem-tiempo-parada-tiempo-opcional-filtracion-continua-derecha
+  - lem-tiempos-opcionales-positivos-imp-suma-tiempo-parada
+  - lem-tiempos-parada-imp-min-max-suma-tiempo-parada
+  - lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas
   - m.1-pe-e1
   - m.1-pe-e2
   - m.1-pe-e3
@@ -42,21 +61,40 @@ inclusions:
   - m.1-pe-e6
   - m.1-pe-e7
   - martingala
-  - medida-completa
+  - martingala-tiempo-continuo
   - medida-interiormente-regular
   - nucleo-transicion
   - num-visitas-cadena-markov
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - pi-sistema
+  - proceso-estocastico
   - proceso-estocastico-adaptado
+  - proceso-estocastico-adaptado-progresivamente-medible
+  - proceso-estocastico-adaptado-tiempo-continuo
+  - proceso-estocastico-medible
+  - proceso-estocastico-natural
+  - proceso-estocastico-predecible
   - procesos-estocasticos-indistinguibles
+  - procesos-estocasticos-misma-distribucion-finitodimensional
+  - procesos-estocasticos-modificados
   - prop-esperanza-condicionada-sigma-algebra-indep
-  - sigma-algebra-tiempo-parada
+  - prop-proceso-adaptado-imp-natural-iff-creciente-predecible
+  - prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible
+  - sigma-algebra-limite-derecha
+  - sigma-algebra-limite-izquierda
+  - sigma-algebra-tiempo-parada-continuo
   - submartingala
+  - submartingala-tiempo-continuo
   - supermartingala
+  - supermartingala-tiempo-continuo
+  - teo-convergencia-martingalas-tiempo-continuo
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
+  - teo-parada-opcional-tiempo-continuo
   - teo-pi-sistema-subset-lambda-sistema
   - teo-radon-nikodym
   - tiempo-parada
+  - tiempo-parada-continuo
+  - tiempo-parada-opcional
   - tiempo-retorno-cadena-markov
 tags:
   - procesos-estocasticos
@@ -97,11 +135,15 @@ tags:
 - [lem-carac-tiempo-parada](./lem-carac-tiempo-parada.md)
 - [lem-fn-integrable-iff-lim-colas-0](./lem-fn-integrable-iff-lim-colas-0.md)
 - [lem-integrabilidad-uniforme-imp-acotacion-l1](./lem-integrabilidad-uniforme-imp-acotacion-l1.md)
+- [lem-integral-absolutamente-continua](./lem-integral-absolutamente-continua.md)
 - [lem-norma-lp-integral-fn-distribucion](./lem-norma-lp-integral-fn-distribucion.md)
 - [martingala](./martingala.md)
+- [proceso-estocastico](./proceso-estocastico.md)
 - [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
+- [proceso-estocastico-predecible](./proceso-estocastico-predecible.md)
 - [submartingala](./submartingala.md)
 - [supermartingala](./supermartingala.md)
+- [teo-integrabilidad-uniforme-iff-convergencia-l1](./teo-integrabilidad-uniforme-iff-convergencia-l1.md)
 - [tiempo-parada](./tiempo-parada.md)
 
 ### tema2
@@ -126,7 +168,41 @@ tags:
 - [tiempo-retorno-cadena-markov](./tiempo-retorno-cadena-markov.md)
 
 ### tema3
-- [medida-completa](./medida-completa.md)
+- [clase-doob](./clase-doob.md)
+- [clase-doob-local](./clase-doob-local.md)
+- [esp-medida-completo](./esp-medida-completo.md)
+- [filtracion-completa](./filtracion-completa.md)
+- [filtracion-continua](./filtracion-continua.md)
+- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
+- [lem-modificacion-adaptada-filtracion](./lem-modificacion-adaptada-filtracion.md)
+- [lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible](./lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible.md)
+- [lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible](./lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible.md)
+- [lem-proceso-continuo-derecha-imp-modificacion-medible](./lem-proceso-continuo-derecha-imp-modificacion-medible.md)
+- [lem-proceso-trayectorias-continuas-imp-medible](./lem-proceso-trayectorias-continuas-imp-medible.md)
+- [lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles](./lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles.md)
+- [lem-sigma-algebra-minimo-tiempos-parada](./lem-sigma-algebra-minimo-tiempos-parada.md)
+- [lem-tiempo-parada-opcional-imp-traslacion-tiempo-parada](./lem-tiempo-parada-opcional-imp-traslacion-tiempo-parada.md)
+- [lem-tiempo-parada-tiempo-opcional-filtracion-continua-derecha](./lem-tiempo-parada-tiempo-opcional-filtracion-continua-derecha.md)
+- [lem-tiempos-opcionales-positivos-imp-suma-tiempo-parada](./lem-tiempos-opcionales-positivos-imp-suma-tiempo-parada.md)
+- [lem-tiempos-parada-imp-min-max-suma-tiempo-parada](./lem-tiempos-parada-imp-min-max-suma-tiempo-parada.md)
+- [lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas](./lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas.md)
+- [martingala-tiempo-continuo](./martingala-tiempo-continuo.md)
+- [proceso-estocastico-adaptado-progresivamente-medible](./proceso-estocastico-adaptado-progresivamente-medible.md)
+- [proceso-estocastico-adaptado-tiempo-continuo](./proceso-estocastico-adaptado-tiempo-continuo.md)
+- [proceso-estocastico-medible](./proceso-estocastico-medible.md)
+- [proceso-estocastico-natural](./proceso-estocastico-natural.md)
 - [procesos-estocasticos-indistinguibles](./procesos-estocasticos-indistinguibles.md)
-- [sigma-algebra-tiempo-parada](./sigma-algebra-tiempo-parada.md)
+- [procesos-estocasticos-misma-distribucion-finitodimensional](./procesos-estocasticos-misma-distribucion-finitodimensional.md)
+- [procesos-estocasticos-modificados](./procesos-estocasticos-modificados.md)
+- [prop-proceso-adaptado-imp-natural-iff-creciente-predecible](./prop-proceso-adaptado-imp-natural-iff-creciente-predecible.md)
+- [prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible](./prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible.md)
+- [sigma-algebra-limite-derecha](./sigma-algebra-limite-derecha.md)
+- [sigma-algebra-limite-izquierda](./sigma-algebra-limite-izquierda.md)
+- [sigma-algebra-tiempo-parada-continuo](./sigma-algebra-tiempo-parada-continuo.md)
+- [submartingala-tiempo-continuo](./submartingala-tiempo-continuo.md)
+- [supermartingala-tiempo-continuo](./supermartingala-tiempo-continuo.md)
+- [teo-convergencia-martingalas-tiempo-continuo](./teo-convergencia-martingalas-tiempo-continuo.md)
+- [teo-parada-opcional-tiempo-continuo](./teo-parada-opcional-tiempo-continuo.md)
+- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [tiempo-parada-opcional](./tiempo-parada-opcional.md)
 

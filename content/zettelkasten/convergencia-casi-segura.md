@@ -17,6 +17,8 @@ backlinks:
   - obs-convergencia-casi-segura-carac
   - prop-borel-cantelli-iii
   - teo-convergencia-martingalas
+  - teo-convergencia-martingalas-tiempo-continuo
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - 3.2-probabilidad-ii
 tags:

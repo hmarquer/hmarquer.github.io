@@ -2,15 +2,13 @@
 title: 'Supermartingala'
 filename: 'supermartingala'
 created: '2025-06-14 00:00:00'
-last_edit_date: '2026-11-30T11:18:36.653866494+00:00'
-last_build_date_pdf: '2026-11-30T19:21:05.468958074+00:00'
+last_edit_date: '2026-12-09T13:31:05.584033384+00:00'
+last_build_date_pdf: '2026-12-09T15:57:15.007902684+00:00'
 labels:
   - defn:supermartingala
 references:
-  - esperanza-condicionada-sigma-algebra
   - filtracion
   - proceso-estocastico
-  - proceso-estocastico-adaptado
   - submartingala
 backlinks:
   - martingala
@@ -27,9 +25,7 @@ tags:
 ![[supermartingala.pdf]]
 
 ## Referencias
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
 - [filtracion](./filtracion.md)
 - [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
 - [submartingala](./submartingala.md)
 

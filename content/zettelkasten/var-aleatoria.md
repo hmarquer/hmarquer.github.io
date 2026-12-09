@@ -46,6 +46,8 @@ backlinks:
   - teo-continuidad-levy
   - teo-medida-inducida-integral-fn-medible
   - tiempo-parada
+  - tiempo-parada-continuo
+  - tiempo-parada-opcional
   - var-aleatoria-absolutamente-continua
   - var-aleatoria-centrada
   - var-aleatoria-continua

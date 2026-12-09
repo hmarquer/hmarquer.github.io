@@ -13,7 +13,9 @@ references:
   - fn-medible
   - teo-convergencia-dominada
 backlinks:
+  - lem-integral-absolutamente-continua
   - m.1-pe-e3
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - m.1-procesos-estocasticos
 tags:

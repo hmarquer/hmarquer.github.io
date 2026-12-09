@@ -1,0 +1,28 @@
+---
+title: 'Procesos estocasticos modificados'
+filename: 'procesos-estocasticos-modificados'
+created: '2026-12-09T13:48:46.671079065+00:00'
+last_edit_date: '2026-12-09T13:31:05.580033381+00:00'
+last_build_date_pdf: '2026-12-09T15:57:31.896088702+00:00'
+labels:
+  - defn:procesos-estocasticos-modificados
+references:
+  - esp-probabilidad
+  - proceso-estocastico
+backlinks:
+  - lem-modificacion-adaptada-filtracion
+  - lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible
+  - lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles
+projects:
+  - m.1-procesos-estocasticos
+tags:
+  - procesos-estocasticos/tema3
+---
+
+[[procesos-estocasticos-modificados.pdf]]
+![[procesos-estocasticos-modificados.pdf]]
+
+## Referencias
+- [esp-probabilidad](./esp-probabilidad.md)
+- [proceso-estocastico](./proceso-estocastico.md)
+

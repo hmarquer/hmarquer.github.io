@@ -20,6 +20,7 @@ backlinks:
   - con-cerrado-subcuerpo
   - cuerpo
   - cuerpo-algebraicamente-cerrado
+  - cuerpo-topologico
   - curva-plana-afin
   - ejems-anillos-noetherianos
   - esp-afin

@@ -11,11 +11,11 @@ references:
   - sigma-algebra-generada
 backlinks:
   - fn-continua-soporte-compacto
-  - fn-suave-soporte-compacto
   - lem-aprox-indicatriz-continua-norma-lp
   - m.1-pe-e1
   - m.1-pe-e4
   - medida-borel
+  - proceso-estocastico-adaptado-progresivamente-medible
   - prop-con-borel-imp-medible-hausdorff
   - teo-medibilidad-borel-medida-exterior-metrica
   - teo-medida-inducida-integral-fn-medible

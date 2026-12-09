@@ -2,12 +2,12 @@
 title: 'Medida de Lebesgue'
 filename: 'medida-lebesgue'
 created: '2025-06-10 00:00:00'
-last_edit_date: '2026-11-03T17:30:26.189786863+00:00'
-last_build_date_pdf: '2026-11-05T04:07:37.647812043+00:00'
+last_edit_date: '2026-12-09T13:31:05.577033378+00:00'
+last_build_date_pdf: '2026-12-09T15:57:40.219234986+00:00'
 labels:
   - prop:medida-lebesgue
 references:
-  - medida-completa
+  - esp-medida-completo
   - medida-exterior-lebesgue
   - sigma-algebra-lebesgue
 backlinks:
@@ -23,7 +23,7 @@ backlinks:
 ![[medida-lebesgue.pdf]]
 
 ## Referencias
-- [medida-completa](./medida-completa.md)
+- [esp-medida-completo](./esp-medida-completo.md)
 - [medida-exterior-lebesgue](./medida-exterior-lebesgue.md)
 - [sigma-algebra-lebesgue](./sigma-algebra-lebesgue.md)
 

@@ -18,6 +18,7 @@ backlinks:
   - ejer-var-aleatorias-prod-suma
   - esperanza-condicionada-sigma-algebra
   - filtracion
+  - filtracion-completa
   - fn-densidad
   - fn-masa
   - igualdad-distribucion
@@ -30,6 +31,7 @@ backlinks:
   - lem-borel-cantelli-ii
   - lem-esperanza-condicionada
   - lem-esperanza-condicionada-mejor-aprox
+  - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable
   - lem-estabilidad-esperanza-condicional
   - lem-factores-medibles-esperanza-condicional
   - lem-fatou-probabilidades
@@ -47,7 +49,9 @@ backlinks:
   - probabilidad-total
   - proceso-estocastico
   - proceso-estocastico-adaptado
+  - proceso-estocastico-medible
   - procesos-estocasticos-indistinguibles
+  - procesos-estocasticos-modificados
   - prop-fn-exists-var-aleatoria
   - quijote-infinito
   - sigma-algebra-cola
@@ -55,6 +59,8 @@ backlinks:
   - teo-bayes
   - teo-descomposicion-doob
   - tiempo-parada
+  - tiempo-parada-continuo
+  - tiempo-parada-opcional
   - var-aleatoria
   - var-aleatoria-discreta
 projects:

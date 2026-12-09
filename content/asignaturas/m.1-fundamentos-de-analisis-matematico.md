@@ -2,17 +2,19 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-11-30T19:04:04.610678521+00:00'
-last_build_date_pdf: '2026-12-01T22:45:43.486679745+00:00'
+last_edit_date: '2026-12-09T14:25:56.320326714+00:00'
+last_build_date_pdf: '2026-12-09T14:26:33.852313465+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
   - base-diferenciacion
+  - clase-schwartz
   - con-autosemejante
   - con-cantor
   - con-caratheodory-medible
   - con-nulo
   - continuidad-absoluta
+  - convergencia-schwartz
   - cor-acotacion-operador-maximal-centrado
   - cor-dim-hausdorff
   - cor-dimension-hausdorff-fn-gamma-holder
@@ -50,6 +52,7 @@ inclusions:
   - lem-carac-linfty-esp-sigma-finito
   - lem-comparacion-operador-maximal-bolas-centrado
   - lem-continuidad-creciente-medida-exterior-metrica
+  - lem-convergencia-schwartz-imp-convergencia-lp
   - lem-cubrimiento-vitali
   - lem-dim-hausdorff-con-cantor-cota-superior
   - lem-esp-lp-debil-esp-vectorial
@@ -78,6 +81,7 @@ inclusions:
   - norma
   - norma-lp
   - norma-lp-debil
+  - norma-schwartz
   - obs-propiedades-transformada-fourier-l1
   - operador-maximal
   - operador-maximal-centrado
@@ -103,6 +107,7 @@ inclusions:
   - prop-medida-exterior-hausdorff
   - prop-medida-exterior-hausdorff-metrica
   - prop-medida-exterior-hausdorff-precision
+  - prop-norma-schwartz-seminorma-clase-schwartz
   - prop-sigma-algebra-caratheodory
   - prop-sigma-algebra-generada
   - prop-subaditividad-medida-exterior
@@ -273,6 +278,11 @@ tags:
 - [teo-operador-maximal-bolas-tipo-debil-1-1](./teo-operador-maximal-bolas-tipo-debil-1-1.md)
 
 ### tema4
+- [clase-schwartz](./clase-schwartz.md)
+- [convergencia-schwartz](./convergencia-schwartz.md)
+- [lem-convergencia-schwartz-imp-convergencia-lp](./lem-convergencia-schwartz-imp-convergencia-lp.md)
+- [norma-schwartz](./norma-schwartz.md)
 - [obs-propiedades-transformada-fourier-l1](./obs-propiedades-transformada-fourier-l1.md)
+- [prop-norma-schwartz-seminorma-clase-schwartz](./prop-norma-schwartz-seminorma-clase-schwartz.md)
 - [transformada-fourier-l1](./transformada-fourier-l1.md)
 

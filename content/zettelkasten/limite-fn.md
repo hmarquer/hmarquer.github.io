@@ -9,6 +9,7 @@ labels:
 references:
   - metrica
 backlinks:
+  - clase-schwartz
   - fn-compleja-derivable-pnt
   - fn-derivable
   - singularidad-evitable

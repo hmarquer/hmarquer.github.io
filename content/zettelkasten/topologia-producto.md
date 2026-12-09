@@ -13,7 +13,9 @@ references:
   - prop-base-alguna-topologia
   - topologia
 backlinks:
+  - cuerpo-topologico
   - esp-proyectivo-real
+  - esp-vectorial-topologico
   - lem-apl-continua-esp-topologico-hausdorff-imp-grafica-cerrada
   - prop-topologia-producto-hausdorff
   - prop-topologia-producto-segundo-numerable

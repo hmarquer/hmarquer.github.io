@@ -22,6 +22,7 @@ backlinks:
   - lem-esperanza-condicionada
   - lem-esperanza-condicionada-mejor-aprox
   - lem-esperanza-condicionada-var-medible
+  - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable
   - lem-estabilidad-esperanza-condicional
   - lem-factores-medibles-esperanza-condicional
   - lem-ley-esperanza-total
@@ -32,11 +33,14 @@ backlinks:
   - lem-sigma-algebra-parada-esperanza-condicionada
   - m.1-pe-e1
   - martingala
+  - martingala-tiempo-continuo
   - prop-esperanza-condicionada-sigma-algebra-indep
   - prop-esperanza-condicionada-sigma-algebras-anidadas
   - submartingala
-  - supermartingala
+  - submartingala-tiempo-continuo
+  - teo-convergencia-martingalas-tiempo-continuo
   - teo-parada-opcional
+  - teo-parada-opcional-tiempo-continuo
 projects:
   - 3.2-probabilidad-ii
   - 4.2-aprendizaje-automatico

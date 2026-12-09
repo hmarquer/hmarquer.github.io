@@ -16,10 +16,13 @@ backlinks:
   - cor-serie-fourier-convergencia-l2
   - lem-convergencia-lp-imp-medida
   - lem-convergencia-lp-traslacion
+  - lem-convergencia-schwartz-imp-convergencia-lp
   - lem-convergencia-uniforme-esp-finito-imp-lp
   - ley-debil-grandes-numeros
   - prop-convergencia-lp-imp-subsucesion-ctp
   - prop-convergencia-puntual-dominada-imp-lp
+  - teo-convergencia-martingalas-tiempo-continuo
+  - teo-integrabilidad-uniforme-iff-convergencia-l1
 projects:
   - 3.2-ecuaciones-en-derivadas-parciales
   - 3.2-probabilidad-ii
