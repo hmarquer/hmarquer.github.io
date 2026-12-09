@@ -2,7 +2,7 @@
 title: 'Teorema de convergencia monótona'
 filename: 'teo-convergencia-monotona'
 created: '2025-01-26 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.740999534+00:00'
+last_edit_date: '2026-09-06T15:26:21.242662474+00:00'
 last_build_date_pdf: '2026-09-15T23:12:53.435789201+00:00'
 labels:
   - teo:convergencia-monotona
@@ -20,6 +20,7 @@ backlinks:
   - m.1-pe-e4
   - prop-esperanza-fn
   - prop-indep-pi-sistemas-imp-indep-sigma-algebras
+  - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
   - quijote-infinito
   - teo-esp-lp-banach
   - teo-medida-inducida-integral-fn-medible

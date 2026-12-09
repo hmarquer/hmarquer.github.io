@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-09T14:25:56.320326714+00:00'
-last_build_date_pdf: '2026-12-09T14:26:33.852313465+00:00'
+last_edit_date: '2026-12-09T19:02:35.967224222+00:00'
+last_build_date_pdf: '2026-12-09T19:18:46.056962557+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -85,6 +85,7 @@ inclusions:
   - obs-propiedades-transformada-fourier-l1
   - operador-maximal
   - operador-maximal-centrado
+  - operador-maximal-familia-operadores
   - operador-maximal-fuerte
   - operador-tipo-debil
   - operador-tipo-fuerte
@@ -108,6 +109,7 @@ inclusions:
   - prop-medida-exterior-hausdorff-metrica
   - prop-medida-exterior-hausdorff-precision
   - prop-norma-schwartz-seminorma-clase-schwartz
+  - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
   - prop-sigma-algebra-caratheodory
   - prop-sigma-algebra-generada
   - prop-subaditividad-medida-exterior
@@ -121,6 +123,8 @@ inclusions:
   - teo-caratheodory-ii
   - teo-convergencia-dominada
   - teo-convergencia-monotona
+  - teo-convergencia-operadores-maximal-tipo-debil
+  - teo-diferenciacion-lebesgue-rn
   - teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados
   - teo-esp-lp-banach
   - teo-esp-lp-debil-esp-cuasinormado
@@ -128,6 +132,7 @@ inclusions:
   - teo-interpolacion-marcinkiewicz
   - teo-medibilidad-borel-medida-exterior-metrica
   - teo-operador-maximal-bolas-tipo-debil-1-1
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-radon-nikodym
   - transformada-fourier-l1
 tags:
@@ -274,8 +279,13 @@ tags:
 - [lem-operador-maximal-bolas-medible](./lem-operador-maximal-bolas-medible.md)
 - [operador-maximal](./operador-maximal.md)
 - [operador-maximal-centrado](./operador-maximal-centrado.md)
+- [operador-maximal-familia-operadores](./operador-maximal-familia-operadores.md)
 - [operador-maximal-fuerte](./operador-maximal-fuerte.md)
+- [prop-operador-maximal-bolas-infinito-casi-ninguna-parte](./prop-operador-maximal-bolas-infinito-casi-ninguna-parte.md)
+- [teo-convergencia-operadores-maximal-tipo-debil](./teo-convergencia-operadores-maximal-tipo-debil.md)
+- [teo-diferenciacion-lebesgue-rn](./teo-diferenciacion-lebesgue-rn.md)
 - [teo-operador-maximal-bolas-tipo-debil-1-1](./teo-operador-maximal-bolas-tipo-debil-1-1.md)
+- [teo-operador-maximal-familia-operadores-con-convergencia-cerrados](./teo-operador-maximal-familia-operadores-con-convergencia-cerrados.md)
 
 ### tema4
 - [clase-schwartz](./clase-schwartz.md)

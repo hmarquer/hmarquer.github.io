@@ -2,7 +2,7 @@
 title: 'Función medible'
 filename: 'fn-medible'
 created: '2025-01-25 00:00:00'
-last_edit_date: '2026-11-20T17:05:07.027754725+00:00'
+last_edit_date: '2026-11-19T21:30:12.608712209+00:00'
 last_build_date_pdf: '2026-11-20T18:56:20.095142287+00:00'
 labels:
   - defn:fn-medible
@@ -49,6 +49,7 @@ backlinks:
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - operador-maximal
   - operador-maximal-centrado
+  - operador-maximal-familia-operadores
   - operador-tipo-debil
   - operador-tipo-fuerte
   - proceso-estocastico-adaptado
@@ -66,8 +67,10 @@ backlinks:
   - teo-cambio-variables-integral-rn
   - teo-convergencia-dominada
   - teo-convergencia-monotona
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-hardy-littlewood
   - teo-medida-inducida-integral-fn-medible
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-operador-maximal-fuerte-cota-orlicz
   - var-aleatoria
   - vec-aleatorio

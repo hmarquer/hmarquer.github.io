@@ -2,7 +2,7 @@
 title: 'Espacio de medida'
 filename: 'esp-medida'
 created: '2025-02-21 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.861227665+00:00'
+last_edit_date: '2026-11-03T17:30:26.166786847+00:00'
 last_build_date_pdf: '2026-11-05T04:09:11.202553958+00:00'
 labels:
   - defn:esp-medida
@@ -53,7 +53,6 @@ backlinks:
   - medida-regular
   - medida-sigma-finita
   - medida-tensa
-  - norma-lp
   - norma-lp-debil
   - operador-maximal
   - operador-maximal-centrado
@@ -73,6 +72,7 @@ backlinks:
   - supremo-esencial
   - teo-convergencia-dominada
   - teo-convergencia-monotona
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
   - teo-esp-l2-hilbert
   - teo-esp-lp-banach
@@ -81,6 +81,7 @@ backlinks:
   - teo-inclusion-lp-lp-debil
   - teo-interpolacion-marcinkiewicz
   - teo-metrica-lp-0-1
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
 projects:
   - 3.2-probabilidad-ii
   - 4.1-variable-real

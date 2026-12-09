@@ -2,8 +2,8 @@
 title: 'Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}'
 filename: 'esp-lp'
 created: '2025-02-20 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.861227665+00:00'
-last_build_date_pdf: '2026-11-05T04:09:11.493111415+00:00'
+last_edit_date: '2026-12-09T18:10:53.106936127+00:00'
+last_build_date_pdf: '2026-12-09T18:11:25.547610267+00:00'
 labels:
   - defn:esp-lp
 references:
@@ -76,6 +76,7 @@ backlinks:
   - teo-aproximacion-nucleos-sumabilidad
   - teo-base-ortonormal-exp-l2
   - teo-central-limite
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
   - teo-diferenciacion-lebesgue-l1
   - teo-esp-lp-banach
