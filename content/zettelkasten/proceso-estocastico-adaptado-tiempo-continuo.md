@@ -15,6 +15,7 @@ backlinks:
   - lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible
   - lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible
   - martingala-tiempo-continuo
+  - movimiento-browniano
   - proceso-estocastico-adaptado-progresivamente-medible
   - submartingala-tiempo-continuo
 projects:

@@ -2,8 +2,8 @@
 title: 'Procesos estocásticos'
 name: 'm.1-procesos-estocasticos'
 created: '2026-08-31T09:38:58.706542990+00:00'
-last_edit_date: '2026-12-09T13:31:05.597033396+00:00'
-last_build_date_pdf: '2026-12-09T15:58:50.383545665+00:00'
+last_edit_date: '2026-12-10T18:35:07.004620365+00:00'
+last_build_date_pdf: '2026-12-10T19:03:55.828609478+00:00'
 inclusions:
   - cadena-markov
   - cadena-markov-homogenea
@@ -63,6 +63,7 @@ inclusions:
   - martingala
   - martingala-tiempo-continuo
   - medida-interiormente-regular
+  - movimiento-browniano
   - nucleo-transicion
   - num-visitas-cadena-markov
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
@@ -205,4 +206,7 @@ tags:
 - [teo-parada-opcional-tiempo-continuo](./teo-parada-opcional-tiempo-continuo.md)
 - [tiempo-parada-continuo](./tiempo-parada-continuo.md)
 - [tiempo-parada-opcional](./tiempo-parada-opcional.md)
+
+### tema4
+- [movimiento-browniano](./movimiento-browniano.md)
 

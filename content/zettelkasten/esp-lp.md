@@ -88,6 +88,7 @@ backlinks:
   - teo-inversion-transformada-fourier
   - teo-l2-unico-esp-hilbert
   - teo-norma-operador-hardy-littlewood-pp
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-radon-nikodym
   - transformada-fourier-l1
 projects:

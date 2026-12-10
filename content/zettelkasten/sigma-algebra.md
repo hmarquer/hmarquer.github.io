@@ -18,6 +18,7 @@ backlinks:
   - filtracion
   - filtracion-tiempo-continuo
   - independencia-sigma-algebras
+  - independencia-var-aleatoria-sigma-algebra
   - lem-esperanza-condicionada
   - lem-esperanza-condicionada-mejor-aprox
   - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable

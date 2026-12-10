@@ -23,6 +23,7 @@ backlinks:
   - lem-tiempos-opcionales-positivos-imp-suma-tiempo-parada
   - lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas
   - martingala-tiempo-continuo
+  - movimiento-browniano
   - proceso-estocastico-adaptado-progresivamente-medible
   - proceso-estocastico-adaptado-tiempo-continuo
   - prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible

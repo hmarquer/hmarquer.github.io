@@ -2,8 +2,8 @@
 title: 'Teo convergencia operadores maximal tipo debil'
 filename: 'teo-convergencia-operadores-maximal-tipo-debil'
 created: '2026-12-09T19:02:33.823919934+00:00'
-last_edit_date: '2026-12-09T19:02:33.840222918+00:00'
-last_build_date_pdf: '2026-12-09T19:18:10.578447326+00:00'
+last_edit_date: '2026-12-10T13:37:27.718777447+00:00'
+last_build_date_pdf: '2026-12-10T13:37:33.953262823+00:00'
 labels:
   - teo:convergencia-operadores-maximal-tipo-debil
   - teo:convergencia-operadores-maximal-tipo-debil:convergencia
@@ -23,6 +23,7 @@ references:
   - norma-lp-debil
   - operador-maximal-familia-operadores
   - operador-tipo-debil
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:
@@ -43,4 +44,5 @@ tags:
 - [norma-lp-debil](./norma-lp-debil.md)
 - [operador-maximal-familia-operadores](./operador-maximal-familia-operadores.md)
 - [operador-tipo-debil](./operador-tipo-debil.md)
+- [teo-operador-maximal-familia-operadores-con-convergencia-cerrados](./teo-operador-maximal-familia-operadores-con-convergencia-cerrados.md)
 

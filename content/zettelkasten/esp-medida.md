@@ -32,6 +32,7 @@ backlinks:
   - fn-distribucion
   - fn-integrable
   - fn-localmente-integrable
+  - independencia-var-aleatoria-sigma-algebra
   - integrabilidad-uniforme
   - integral
   - lem-carac-linfty-esp-sigma-finito
