@@ -2,7 +2,7 @@
 title: 'Fundamentos de análisis: Ejercicio 19 de la hoja 2'
 filename: 'm.1-fda-h2-e19'
 created: '2026-11-15T04:32:39.725029808+00:00'
-last_edit_date: '2026-11-27T12:59:25.982821793+00:00'
+last_edit_date: '2026-11-25T17:29:51.933523172+00:00'
 last_build_date_pdf: '2026-11-29T04:10:54.886566725+00:00'
 labels:
   - ejer:lem-scheffe
