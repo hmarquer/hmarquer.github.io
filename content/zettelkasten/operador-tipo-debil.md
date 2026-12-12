@@ -2,8 +2,8 @@
 title: 'Operador tipo débil'
 filename: 'operador-tipo-debil'
 created: '2026-10-27T17:26:58.053739540+00:00'
-last_edit_date: '2026-10-30T09:20:47.089416433+00:00'
-last_build_date_pdf: '2026-10-30T21:27:33.518731091+00:00'
+last_edit_date: '2026-12-11T17:41:45.382164280+00:00'
+last_build_date_pdf: '2026-12-12T04:10:56.850860457+00:00'
 labels:
   - defn:operador-tipo-debil
 references:
@@ -16,8 +16,10 @@ backlinks:
   - cor-acotacion-operador-maximal-centrado
   - cor-operador-maximal-bolas-tipo-fuerte
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-interpolacion-marcinkiewicz
   - teo-operador-maximal-bolas-tipo-debil-1-1
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
 projects:
   - m-trabajo-de-fin-de-master
   - m.1-fundamentos-de-analisis-matematico

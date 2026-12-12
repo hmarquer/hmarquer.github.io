@@ -2,12 +2,11 @@
 title: 'Norma $\mathcal{L}^p$'
 filename: 'norma-lp'
 created: '2025-03-05 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.866081409+00:00'
-last_build_date_pdf: '2026-11-05T04:07:25.170988856+00:00'
+last_edit_date: '2026-12-11T17:41:45.382000216+00:00'
+last_build_date_pdf: '2026-12-12T04:11:03.964699690+00:00'
 labels:
   - defn:norma-lp
 references:
-  - esp-medida
   - fn-medible
   - supremo-esencial
 backlinks:
@@ -40,11 +39,13 @@ backlinks:
   - propiedad-cubridora-vq
   - teo-aproximacion-identidad-convolucion
   - teo-convergencia-martingalas
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-esp-l2-hilbert
   - teo-esp-lp-banach
   - teo-hardy-littlewood
   - teo-inclusion-lp-lp-debil
   - teo-operador-maximal-bolas-tipo-debil-1-1
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
 projects:
   - 3.2-ecuaciones-en-derivadas-parciales
   - 3.2-probabilidad-ii
@@ -61,7 +62,6 @@ tags:
 ![[norma-lp.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
 - [fn-medible](./fn-medible.md)
 - [supremo-esencial](./supremo-esencial.md)
 

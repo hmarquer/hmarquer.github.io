@@ -10,6 +10,7 @@ references:
   - esp-topologico
 backlinks:
   - base-topologia-subespacio
+  - cuerpo-topologico
   - esp-proyectivo
   - esp-proyectivo-real
   - herencia-segundo-numerable

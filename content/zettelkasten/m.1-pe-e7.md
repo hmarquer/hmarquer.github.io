@@ -3,7 +3,7 @@ title: 'Procesos Estocásticos. Entrega 7: (Sub)Martingalas de clases $D$ y $DL$
 filename: 'm.1-pe-e7'
 created: '2026-12-03T15:04:27.162380646+00:00'
 last_edit_date: '2026-12-08T18:41:06.677234378+00:00'
-last_build_date_pdf: '2026-12-08T18:46:23.407428303+00:00'
+last_build_date_pdf: '2026-12-09T15:57:47.173635816+00:00'
 labels:
   - m.1-pe-e7:e1
   - m.1-pe-e7:e2

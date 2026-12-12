@@ -17,6 +17,7 @@ references:
 backlinks:
   - cor-acotacion-operador-maximal-centrado
   - cor-operador-maximal-bolas-tipo-fuerte
+  - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

@@ -17,6 +17,7 @@ backlinks:
   - convergencia-debil
   - convergencia-medida
   - convergencia-puntual
+  - convergencia-schwartz
   - convergencia-serie
   - convergencia-uniforme
   - fn-young
@@ -34,6 +35,7 @@ backlinks:
   - prop-esp-hilbert-convergencia-debil-norma-imp-convergencia-fuerte
   - teo-cociente-dalembert
   - teo-convergencia-debil-imp-convergencia-fuerte-combinaciones-convexas
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-convergencia-serie-imp-lim-0
   - teo-diferenciacion-lebesgue
   - teo-diferenciacion-lebesgue-continuas

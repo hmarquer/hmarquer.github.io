@@ -32,6 +32,7 @@ backlinks:
   - fn-distribucion
   - fn-integrable
   - fn-localmente-integrable
+  - independencia-var-aleatoria-sigma-algebra
   - integrabilidad-uniforme
   - integral
   - lem-carac-linfty-esp-sigma-finito
@@ -53,7 +54,6 @@ backlinks:
   - medida-regular
   - medida-sigma-finita
   - medida-tensa
-  - norma-lp
   - norma-lp-debil
   - operador-maximal
   - operador-maximal-centrado
@@ -73,6 +73,7 @@ backlinks:
   - supremo-esencial
   - teo-convergencia-dominada
   - teo-convergencia-monotona
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
   - teo-esp-l2-hilbert
   - teo-esp-lp-banach
@@ -81,6 +82,7 @@ backlinks:
   - teo-inclusion-lp-lp-debil
   - teo-interpolacion-marcinkiewicz
   - teo-metrica-lp-0-1
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
 projects:
   - 3.2-probabilidad-ii
   - 4.1-variable-real

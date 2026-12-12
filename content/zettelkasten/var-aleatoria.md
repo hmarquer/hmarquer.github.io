@@ -24,6 +24,7 @@ backlinks:
   - fn-caracteristica-var-aleatoria
   - fn-distribucion-var-aleatoria
   - igualdad-distribucion
+  - independencia-var-aleatoria-sigma-algebra
   - independencia-var-aleatorias
   - lem-carac-tiempo-parada
   - lem-esperanza-condicionada

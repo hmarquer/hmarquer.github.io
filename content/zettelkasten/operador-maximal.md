@@ -16,6 +16,7 @@ backlinks:
   - lem-comparacion-operador-maximal-bolas-centrado
   - lem-operador-maximal-bolas-medible
   - operador-maximal-fuerte
+  - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
 projects:
   - m-trabajo-de-fin-de-master

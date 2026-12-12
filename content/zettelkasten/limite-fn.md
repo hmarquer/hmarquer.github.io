@@ -9,10 +9,12 @@ labels:
 references:
   - metrica
 backlinks:
+  - clase-schwartz
   - fn-compleja-derivable-pnt
   - fn-derivable
   - singularidad-evitable
   - teo-cauchy-goursat-rectangulo-singularidades
+  - teo-diferenciacion-lebesgue-rn
 projects:
   - 3.2-variable-compleja-i
 tags:

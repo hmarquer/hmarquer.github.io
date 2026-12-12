@@ -11,6 +11,7 @@ references:
   - norma
 backlinks:
   - funcional-minkowski
+  - prop-norma-schwartz-seminorma-clase-schwartz
   - teo-hahn-banach-i
   - teo-hahn-banach-ii
 projects:

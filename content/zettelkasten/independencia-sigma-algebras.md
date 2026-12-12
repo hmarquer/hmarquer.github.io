@@ -11,6 +11,7 @@ references:
   - independencia-sucesos
   - sigma-algebra
 backlinks:
+  - independencia-var-aleatoria-sigma-algebra
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
   - lem-var-aleatorias-indep-iff-sigma-algebras-indep
   - ley-0-1-kolmogorov

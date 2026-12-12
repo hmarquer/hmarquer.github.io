@@ -1,9 +1,9 @@
 ---
 title: 'Lem proceso adaptado casi todas trayectorias continuas derecha imp modificacion progresivamente medible'
 filename: 'lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible'
-created: '2026-12-05T17:51:26.373521599+00:00'
+created: '2026-12-09T13:48:46.576172863+00:00'
 last_edit_date: '2026-12-06T11:16:20.723161507+00:00'
-last_build_date_pdf: '2026-12-07T06:59:56.028985601+00:00'
+last_build_date_pdf: '2026-12-09T15:58:11.494404906+00:00'
 labels:
   - lem:proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible
 references:

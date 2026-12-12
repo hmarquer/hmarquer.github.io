@@ -1,9 +1,9 @@
 ---
 title: 'Lem proceso continuo derecha imp modificacion medible'
 filename: 'lem-proceso-continuo-derecha-imp-modificacion-medible'
-created: '2026-12-05T17:28:40.664324881+00:00'
+created: '2026-12-09T13:48:46.597978160+00:00'
 last_edit_date: '2026-12-05T17:28:40.668760119+00:00'
-last_build_date_pdf: '2026-12-07T06:59:55.663279008+00:00'
+last_build_date_pdf: '2026-12-09T15:58:03.401235942+00:00'
 labels:
   - lem:proceso-continuo-derecha-imp-modificacion-medible
 references:

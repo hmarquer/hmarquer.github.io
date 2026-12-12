@@ -13,6 +13,8 @@ references:
   - operador-tipo-debil
   - operador-tipo-fuerte
   - teo-operador-maximal-bolas-tipo-debil-1-1
+backlinks:
+  - teo-diferenciacion-lebesgue-rn
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

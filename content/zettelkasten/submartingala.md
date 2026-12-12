@@ -3,7 +3,7 @@ title: 'Submartingala'
 filename: 'submartingala'
 created: '2025-06-14 00:00:00'
 last_edit_date: '2026-12-06T17:12:17.064516724+00:00'
-last_build_date_pdf: '2026-12-06T17:12:23.973026540+00:00'
+last_build_date_pdf: '2026-12-09T15:57:15.457239446+00:00'
 labels:
   - defn:submartingala
 references:

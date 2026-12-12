@@ -11,6 +11,8 @@ references:
   - fn-integrable
   - fn-medible
   - topologia
+backlinks:
+  - teo-diferenciacion-lebesgue-rn
 ---
 
 [[fn-localmente-integrable.pdf]]

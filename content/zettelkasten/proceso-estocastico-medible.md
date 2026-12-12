@@ -1,9 +1,9 @@
 ---
 title: 'Proceso estocastico medible'
 filename: 'proceso-estocastico-medible'
-created: '2026-12-04T16:43:16.077455139+00:00'
+created: '2026-12-09T13:48:46.648298985+00:00'
 last_edit_date: '2026-12-04T16:43:16.079940449+00:00'
-last_build_date_pdf: '2026-12-04T18:28:56.323777901+00:00'
+last_build_date_pdf: '2026-12-09T15:57:39.799555639+00:00'
 labels:
   - defn:proceso-estocastico-medible
 references:

@@ -1,9 +1,9 @@
 ---
 title: 'Martingala tiempo continuo'
 filename: 'martingala-tiempo-continuo'
-created: '2026-12-06T17:24:49.147524918+00:00'
+created: '2026-12-09T13:48:46.576511195+00:00'
 last_edit_date: '2026-12-06T17:24:49.150702946+00:00'
-last_build_date_pdf: '2026-12-07T06:59:42.734383027+00:00'
+last_build_date_pdf: '2026-12-09T15:57:46.441457709+00:00'
 labels:
   - defn:martingala-tiempo-continuo
 references:

@@ -14,6 +14,7 @@ references:
 backlinks:
   - operador-maximal
   - operador-maximal-centrado
+  - teo-diferenciacion-lebesgue-rn
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

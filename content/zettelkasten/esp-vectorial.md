@@ -23,10 +23,8 @@ backlinks:
   - cuasinorma
   - desigualdad-cauchy-schwarz
   - dual-algebraico
-  - dual-topologico
   - envolvente-convexa
   - esp-afin
-  - esp-apl-lineales-continuas
   - esp-banach
   - esp-bidual
   - esp-euclideo
@@ -35,6 +33,7 @@ backlinks:
   - esp-proyectivo
   - esp-proyectivo-real
   - esp-secuencial
+  - esp-vectorial-topologico
   - forma-bilineal
   - forma-cuadratica
   - forma-sesquilineal

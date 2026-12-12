@@ -23,6 +23,8 @@ backlinks:
   - teo-baire
   - teo-carac-densidad-subespacio-dual
   - teo-compleccion-esp-metrico
+  - teo-convergencia-operadores-maximal-tipo-debil
+  - teo-diferenciacion-lebesgue-rn
   - teo-fn-continua-soporte-compacto-denso-lp
   - teo-fn-suave-soporte-compacto-denso-lp
 projects:

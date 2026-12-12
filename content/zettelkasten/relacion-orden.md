@@ -26,9 +26,11 @@ backlinks:
   - lem-zorn
   - medida-interiormente-regular
   - norma-lp-debil
+  - norma-schwartz
   - obs-consecuencia-semantica-orden-parcial
   - operador-maximal
   - operador-maximal-centrado
+  - operador-maximal-familia-operadores
   - prop-carac-anillo-noetheriano
   - prop-medida-exterior-hausdorff
   - prop-medida-exterior-hausdorff-precision

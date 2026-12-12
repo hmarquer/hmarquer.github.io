@@ -10,11 +10,13 @@ backlinks:
   - base-topologia-subespacio
   - comparacion-topologias
   - con-cerrado
+  - cuerpo-topologico
   - dominio
   - ejem-topologia-discreta
   - ejem-topologia-metrica
   - esp-metrizable
   - esp-topologico
+  - esp-vectorial-topologico
   - fn-localmente-integrable
   - lem-esp-topologico-metrizable-con-abierto-imp-union-numerable-cerrados
   - lem-relacion-equivalencia-abierta-hausdorff

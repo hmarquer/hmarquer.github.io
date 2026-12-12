@@ -19,7 +19,6 @@ backlinks:
   - fn-medible
   - fn-medible-acotada
   - fn-simple
-  - fn-suave-soporte-compacto
   - lem-aprox-fn-simple
   - lem-descomposicion-jordan-continuidad-absoluta
   - lem-propiedades-cadena-markov

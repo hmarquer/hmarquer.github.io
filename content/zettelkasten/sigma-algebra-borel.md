@@ -11,7 +11,6 @@ references:
   - sigma-algebra-generada
 backlinks:
   - fn-continua-soporte-compacto
-  - fn-suave-soporte-compacto
   - lem-aprox-indicatriz-continua-norma-lp
   - m.1-pe-e1
   - m.1-pe-e4

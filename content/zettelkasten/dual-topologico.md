@@ -2,16 +2,16 @@
 title: 'Dual topológico'
 filename: 'dual-topologico'
 created: '2025-10-29 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.572927214+00:00'
-last_build_date_pdf: '2026-09-15T23:12:55.298181125+00:00'
+last_edit_date: '2026-12-11T17:41:45.381227493+00:00'
+last_build_date_pdf: '2026-12-12T04:11:23.929431370+00:00'
 labels:
   - defn:dual-topologico
 references:
   - apl-lineal
   - continuidad
+  - cuerpo-topologico
   - esp-apl-lineales-continuas
-  - esp-vectorial
-  - norma
+  - esp-vectorial-topologico
 backlinks:
   - convergencia-debil
   - cor-esp-normado-separacion-puntos
@@ -54,7 +54,7 @@ tags:
 ## Referencias
 - [apl-lineal](./apl-lineal.md)
 - [continuidad](./continuidad.md)
+- [cuerpo-topologico](./cuerpo-topologico.md)
 - [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [esp-vectorial-topologico](./esp-vectorial-topologico.md)
 

@@ -20,6 +20,7 @@ backlinks:
   - m.1-pe-e4
   - prop-esperanza-fn
   - prop-indep-pi-sistemas-imp-indep-sigma-algebras
+  - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
   - quijote-infinito
   - teo-esp-lp-banach
   - teo-medida-inducida-integral-fn-medible

@@ -1,9 +1,9 @@
 ---
 title: 'Lem tiempo parada opcional imp traslacion tiempo parada'
 filename: 'lem-tiempo-parada-opcional-imp-traslacion-tiempo-parada'
-created: '2026-12-06T09:56:59.017036163+00:00'
+created: '2026-12-09T13:48:46.589090811+00:00'
 last_edit_date: '2026-12-06T11:16:26.661941379+00:00'
-last_build_date_pdf: '2026-12-07T06:59:49.188151194+00:00'
+last_build_date_pdf: '2026-12-09T15:57:55.041825486+00:00'
 labels:
   - lem:tiempo-parada-opcional-imp-traslacion-tiempo-parada
 references:

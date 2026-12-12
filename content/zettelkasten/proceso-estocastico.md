@@ -22,6 +22,7 @@ backlinks:
   - lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles
   - martingala
   - martingala-tiempo-continuo
+  - movimiento-browniano
   - proceso-estocastico
   - proceso-estocastico-adaptado
   - proceso-estocastico-adaptado-progresivamente-medible

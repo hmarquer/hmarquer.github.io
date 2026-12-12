@@ -3,7 +3,7 @@ title: 'Teorema de Caratheodory II'
 filename: 'teo-caratheodory-ii'
 created: '2025-02-13 00:00:00'
 last_edit_date: '2026-12-05T18:04:56.121458658+00:00'
-last_build_date_pdf: '2026-12-07T06:59:17.078671603+00:00'
+last_build_date_pdf: '2026-12-09T15:57:07.118600184+00:00'
 labels:
   - teo:caratheodory-ii
 references:

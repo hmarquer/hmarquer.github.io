@@ -49,6 +49,7 @@ backlinks:
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - operador-maximal
   - operador-maximal-centrado
+  - operador-maximal-familia-operadores
   - operador-tipo-debil
   - operador-tipo-fuerte
   - proceso-estocastico-adaptado
@@ -66,8 +67,10 @@ backlinks:
   - teo-cambio-variables-integral-rn
   - teo-convergencia-dominada
   - teo-convergencia-monotona
+  - teo-convergencia-operadores-maximal-tipo-debil
   - teo-hardy-littlewood
   - teo-medida-inducida-integral-fn-medible
+  - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-operador-maximal-fuerte-cota-orlicz
   - var-aleatoria
   - vec-aleatorio

@@ -1,9 +1,9 @@
 ---
 title: 'Lem esperanzas condicionadas var l1 imp uniformemente integrable'
 filename: 'lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable'
-created: '2026-12-07T06:09:05.568195465+00:00'
+created: '2026-12-09T13:48:46.593301495+00:00'
 last_edit_date: '2026-12-07T06:09:05.571382936+00:00'
-last_build_date_pdf: '2026-12-07T07:00:02.260278905+00:00'
+last_build_date_pdf: '2026-12-09T15:58:19.287272811+00:00'
 labels:
   - lem:esperanzas-condicionadas-var-l1-imp-uniformemente-integrable
 references:

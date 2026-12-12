@@ -1,9 +1,9 @@
 ---
 title: 'Lem proceso trayectorias continuas imp medible'
 filename: 'lem-proceso-trayectorias-continuas-imp-medible'
-created: '2026-12-05T17:20:19.854598251+00:00'
+created: '2026-12-09T13:48:46.549841323+00:00'
 last_edit_date: '2026-12-05T17:20:19.857808070+00:00'
-last_build_date_pdf: '2026-12-07T06:59:55.676566211+00:00'
+last_build_date_pdf: '2026-12-09T15:58:03.199115211+00:00'
 labels:
   - lem:proceso-trayectorias-continuas-imp-medible
 references:

@@ -1,9 +1,9 @@
 ---
 title: 'Filtración tiempo continuo'
 filename: 'filtracion-tiempo-continuo'
-created: '2026-12-06T10:54:20.959388570+00:00'
+created: '2026-12-09T13:48:46.656410070+00:00'
 last_edit_date: '2026-12-06T10:54:29.359258261+00:00'
-last_build_date_pdf: '2026-12-07T07:00:02.556359991+00:00'
+last_build_date_pdf: '2026-12-09T15:58:20.522802029+00:00'
 labels:
   - defn:filtracion-tiempo-continuo
 references:
@@ -23,6 +23,7 @@ backlinks:
   - lem-tiempos-opcionales-positivos-imp-suma-tiempo-parada
   - lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas
   - martingala-tiempo-continuo
+  - movimiento-browniano
   - proceso-estocastico-adaptado-progresivamente-medible
   - proceso-estocastico-adaptado-tiempo-continuo
   - prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible

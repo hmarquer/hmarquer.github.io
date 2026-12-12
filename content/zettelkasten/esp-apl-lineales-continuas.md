@@ -2,15 +2,14 @@
 title: 'Espacio de aplicaciones lineales continuas'
 filename: 'esp-apl-lineales-continuas'
 created: '2025-10-29 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.583161661+00:00'
-last_build_date_pdf: '2026-09-15T23:12:45.837011897+00:00'
+last_edit_date: '2026-12-11T17:41:45.381303262+00:00'
+last_build_date_pdf: '2026-12-12T04:11:23.907348241+00:00'
 labels:
   - defn:esp-apl-lineales-continuas
 references:
   - apl-lineal
   - continuidad
-  - esp-vectorial
-  - norma
+  - esp-vectorial-topologico
 backlinks:
   - acotacion-puntual-operadores-lineales
   - acotacion-uniforme-operadores-lineales
@@ -45,6 +44,5 @@ tags:
 ## Referencias
 - [apl-lineal](./apl-lineal.md)
 - [continuidad](./continuidad.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [esp-vectorial-topologico](./esp-vectorial-topologico.md)
 

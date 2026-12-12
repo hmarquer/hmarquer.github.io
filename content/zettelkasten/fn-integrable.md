@@ -37,6 +37,7 @@ backlinks:
   - media-integral
   - prop-esperanza-prod-var-aleatorias-indep
   - prop-formula-varianza
+  - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
   - submartingala
   - submartingala-tiempo-continuo
   - teo-convergencia-dominada

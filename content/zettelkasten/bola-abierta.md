@@ -28,6 +28,7 @@ backlinks:
   - operador-maximal-centrado
   - prop-carac-con-abiertos-esp-metrico
   - prop-hilbert-imp-bola-estrict-convexa
+  - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
   - teo-cubrimiento-bloch
   - teo-cubrimiento-landau
   - teo-esp-normado-imp-bola-abierta-convexa

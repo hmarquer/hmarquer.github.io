@@ -18,6 +18,7 @@ backlinks:
   - lem-aprox-indicatriz-compacto-abierto-continua
   - lem-aprox-indicatriz-continua
   - lem-aprox-indicatriz-continua-norma-lp
+  - teo-diferenciacion-lebesgue-rn
   - teo-fn-continua-soporte-compacto-denso-lp
 projects:
   - 4.1-variable-real

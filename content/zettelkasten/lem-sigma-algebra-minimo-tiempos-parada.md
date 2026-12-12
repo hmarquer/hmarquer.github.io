@@ -1,9 +1,9 @@
 ---
 title: 'Lem sigma algebra minimo tiempos parada'
 filename: 'lem-sigma-algebra-minimo-tiempos-parada'
-created: '2026-12-06T10:33:19.551785738+00:00'
+created: '2026-12-09T13:48:46.591473272+00:00'
 last_edit_date: '2026-12-06T11:16:28.866860694+00:00'
-last_build_date_pdf: '2026-12-07T06:59:49.554935623+00:00'
+last_build_date_pdf: '2026-12-09T15:58:02.342656059+00:00'
 labels:
   - lem:sigma-algebra-minimo-tiempos-parada
 references:

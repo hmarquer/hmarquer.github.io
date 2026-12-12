@@ -16,6 +16,7 @@ backlinks:
   - cor-serie-fourier-convergencia-l2
   - lem-convergencia-lp-imp-medida
   - lem-convergencia-lp-traslacion
+  - lem-convergencia-schwartz-imp-convergencia-lp
   - lem-convergencia-uniforme-esp-finito-imp-lp
   - ley-debil-grandes-numeros
   - prop-convergencia-lp-imp-subsucesion-ctp

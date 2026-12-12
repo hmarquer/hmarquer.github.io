@@ -1,9 +1,9 @@
 ---
 title: 'Procesos estocasticos misma distribucion finitodimensional'
 filename: 'procesos-estocasticos-misma-distribucion-finitodimensional'
-created: '2026-12-05T17:15:20.566356509+00:00'
+created: '2026-12-09T13:48:46.651665752+00:00'
 last_edit_date: '2026-12-05T17:15:20.573097257+00:00'
-last_build_date_pdf: '2026-12-07T06:59:30.067022076+00:00'
+last_build_date_pdf: '2026-12-09T15:57:32.170886788+00:00'
 labels:
   - defn:procesos-estocasticos-misma-distribucion-finitodimensional
 references:

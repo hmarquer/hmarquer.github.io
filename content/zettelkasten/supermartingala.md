@@ -3,7 +3,7 @@ title: 'Supermartingala'
 filename: 'supermartingala'
 created: '2025-06-14 00:00:00'
 last_edit_date: '2026-12-06T17:17:12.589750529+00:00'
-last_build_date_pdf: '2026-12-06T17:17:14.427082659+00:00'
+last_build_date_pdf: '2026-12-09T15:57:15.007902684+00:00'
 labels:
   - defn:supermartingala
 references:

@@ -2,16 +2,14 @@
 title: 'Fn suave soporte compacto'
 filename: 'fn-suave-soporte-compacto'
 created: '2025-11-01 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.601871676+00:00'
-last_build_date_pdf: '2026-09-15T23:12:47.731859638+00:00'
+last_edit_date: '2026-12-11T17:41:45.381626922+00:00'
+last_build_date_pdf: '2026-12-12T04:11:10.681267585+00:00'
 labels:
   - defn:fn-suave-soporte-compacto
 references:
   - compacidad
-  - esp-medible
-  - fn-clase-ck
   - fn-continua-soporte-compacto
-  - sigma-algebra-borel
+  - fn-suave
   - soporte-cerrado
 backlinks:
   - teo-fn-suave-soporte-compacto-denso-lp
@@ -26,9 +24,7 @@ tags:
 
 ## Referencias
 - [compacidad](./compacidad.md)
-- [esp-medible](./esp-medible.md)
-- [fn-clase-ck](./fn-clase-ck.md)
 - [fn-continua-soporte-compacto](./fn-continua-soporte-compacto.md)
-- [sigma-algebra-borel](./sigma-algebra-borel.md)
+- [fn-suave](./fn-suave.md)
 - [soporte-cerrado](./soporte-cerrado.md)
 
