@@ -2,7 +2,7 @@
 title: 'Clase doob'
 filename: 'clase-doob'
 created: '2026-12-09T13:48:46.662011938+00:00'
-last_edit_date: '2026-12-09T13:31:05.558033360+00:00'
+last_edit_date: '2026-12-06T19:19:24.249741126+00:00'
 last_build_date_pdf: '2026-12-09T15:58:32.896149208+00:00'
 labels:
   - defn:clase-doob
