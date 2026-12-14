@@ -3,7 +3,7 @@ title: 'Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}'
 filename: 'esp-lp'
 created: '2025-02-20 00:00:00'
 last_edit_date: '2026-12-09T18:10:53.106936127+00:00'
-last_build_date_pdf: '2026-12-09T18:11:25.547610267+00:00'
+last_build_date_pdf: '2026-12-12T04:11:17.509177696+00:00'
 labels:
   - defn:esp-lp
 references:

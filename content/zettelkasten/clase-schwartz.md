@@ -3,7 +3,7 @@ title: 'Clase schwartz'
 filename: 'clase-schwartz'
 created: '2026-12-09T11:14:19.738850225+00:00'
 last_edit_date: '2026-12-09T11:14:19.757226958+00:00'
-last_build_date_pdf: '2026-12-09T12:25:45.867023217+00:00'
+last_build_date_pdf: '2026-12-12T04:11:30.328444356+00:00'
 labels:
   - defn:clase-schwartz
 references:

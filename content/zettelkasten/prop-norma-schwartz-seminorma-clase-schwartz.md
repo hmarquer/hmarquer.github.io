@@ -3,7 +3,7 @@ title: 'Prop norma schwartz seminorma clase schwartz'
 filename: 'prop-norma-schwartz-seminorma-clase-schwartz'
 created: '2026-12-09T11:22:25.256426963+00:00'
 last_edit_date: '2026-12-09T11:22:25.265073848+00:00'
-last_build_date_pdf: '2026-12-09T12:25:40.040241274+00:00'
+last_build_date_pdf: '2026-12-12T04:10:56.652078271+00:00'
 labels:
   - prop:norma-schwartz-seminorma-clase-schwartz
 references:

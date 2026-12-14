@@ -3,7 +3,7 @@ title: 'Teo operador maximal familia operadores con convergencia cerrados'
 filename: 'teo-operador-maximal-familia-operadores-con-convergencia-cerrados'
 created: '2026-12-09T17:22:29.407027934+00:00'
 last_edit_date: '2026-12-10T13:26:19.388203399+00:00'
-last_build_date_pdf: '2026-12-10T13:27:00.543322396+00:00'
+last_build_date_pdf: '2026-12-12T04:10:50.040091428+00:00'
 labels:
   - teo:operador-maximal-familia-operadores-con-convergencia-cerrados
 references:

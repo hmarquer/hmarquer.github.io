@@ -3,7 +3,7 @@ title: 'Convergencia schwartz'
 filename: 'convergencia-schwartz'
 created: '2026-12-09T11:25:53.834290025+00:00'
 last_edit_date: '2026-12-09T11:25:53.853672277+00:00'
-last_build_date_pdf: '2026-12-09T12:25:45.779822861+00:00'
+last_build_date_pdf: '2026-12-12T04:11:24.328112377+00:00'
 labels:
   - defn:convergencia-schwartz
 references:

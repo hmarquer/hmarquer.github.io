@@ -3,7 +3,7 @@ title: 'Movimiento Browniano'
 filename: 'movimiento-browniano'
 created: '2026-12-10T18:34:10.843039912+00:00'
 last_edit_date: '2026-12-10T18:35:07.004620365+00:00'
-last_build_date_pdf: '2026-12-10T18:52:18.397581861+00:00'
+last_build_date_pdf: '2026-12-12T04:11:03.709419702+00:00'
 labels:
   - defn:movimiento-browniano
 references:

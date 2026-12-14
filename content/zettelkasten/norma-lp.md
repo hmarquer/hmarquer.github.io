@@ -3,7 +3,7 @@ title: 'Norma $\mathcal{L}^p$'
 filename: 'norma-lp'
 created: '2025-03-05 00:00:00'
 last_edit_date: '2026-12-09T18:10:53.115936130+00:00'
-last_build_date_pdf: '2026-12-09T19:18:16.273302656+00:00'
+last_build_date_pdf: '2026-12-12T04:11:03.964699690+00:00'
 labels:
   - defn:norma-lp
 references:
