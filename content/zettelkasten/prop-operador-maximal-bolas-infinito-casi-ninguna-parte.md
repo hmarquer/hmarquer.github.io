@@ -2,7 +2,7 @@
 title: 'Prop operador maximal bolas infinito casi ninguna parte'
 filename: 'prop-operador-maximal-bolas-infinito-casi-ninguna-parte'
 created: '2026-12-09T16:35:53.113526650+00:00'
-last_edit_date: '2026-12-11T17:41:45.382252766+00:00'
+last_edit_date: '2026-12-09T16:37:56.972992748+00:00'
 last_build_date_pdf: '2026-12-12T04:10:50.286242484+00:00'
 labels:
   - prop:operador-maximal-bolas-infinito-casi-ninguna-parte
