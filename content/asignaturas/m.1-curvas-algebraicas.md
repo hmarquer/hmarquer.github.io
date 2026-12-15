@@ -2,8 +2,8 @@
 title: 'Curvas algebraicas'
 name: 'm.1-curvas-algebraicas'
 created: '2026-08-31T09:38:45.402249047+00:00'
-last_edit_date: '2026-12-15T18:13:09.269193262+00:00'
-last_build_date_pdf: '2026-12-15T18:13:34.882551128+00:00'
+last_edit_date: '2026-12-15T23:16:06.707874322+00:00'
+last_build_date_pdf: '2026-12-15T23:16:30.921862677+00:00'
 inclusions:
   - algebra
   - algebra-finitamente-generada

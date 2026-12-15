@@ -2,7 +2,7 @@
 title: 'Operador maximal familia operadores'
 filename: 'operador-maximal-familia-operadores'
 created: '2026-12-09T16:49:15.314757160+00:00'
-last_edit_date: '2026-12-09T18:00:45.551917452+00:00'
+last_edit_date: '2026-12-11T17:41:45.382092319+00:00'
 last_build_date_pdf: '2026-12-12T04:10:57.142819579+00:00'
 labels:
   - defn:operador-maximal-familia-operadores
