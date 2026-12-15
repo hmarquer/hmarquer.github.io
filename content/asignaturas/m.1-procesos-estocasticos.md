@@ -3,7 +3,7 @@ title: 'Procesos estocásticos'
 name: 'm.1-procesos-estocasticos'
 created: '2026-08-31T09:38:58.706542990+00:00'
 last_edit_date: '2026-12-11T17:41:45.384503573+00:00'
-last_build_date_pdf: '2026-12-12T04:11:50.114677309+00:00'
+last_build_date_pdf: '2026-12-15T18:14:12.252763618+00:00'
 inclusions:
   - cadena-markov
   - cadena-markov-homogenea

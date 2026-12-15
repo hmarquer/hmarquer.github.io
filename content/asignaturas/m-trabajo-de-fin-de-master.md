@@ -3,7 +3,7 @@ title: 'Trabajo de fin de master'
 name: 'm-trabajo-de-fin-de-master'
 created: '2026-09-22T12:43:05.206548277+00:00'
 last_edit_date: '2026-12-13T15:12:59.577671029+00:00'
-last_build_date_pdf: '2026-12-13T15:13:16.728567481+00:00'
+last_build_date_pdf: '2026-12-14T19:21:49.652222870+00:00'
 inclusions:
   - bola-abierta
   - cor-desigualdad-markov-general
