@@ -2,7 +2,7 @@
 title: 'Truco del tercio para un rectángulo diádico'
 filename: 'cor-truco-tercio-rectangulo-diadico'
 created: '2026-12-01T22:47:19.044626911+00:00'
-last_edit_date: '2026-12-02T16:34:19.756637102+00:00'
+last_edit_date: '2026-12-01T15:20:20.432979528+00:00'
 last_build_date_pdf: '2026-12-03T00:33:07.392755158+00:00'
 labels:
   - cor:truco-tercio-rectangulo-diadico

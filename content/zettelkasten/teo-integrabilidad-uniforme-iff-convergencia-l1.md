@@ -2,7 +2,7 @@
 title: 'Teo integrabilidad uniforme iff convergencia l1'
 filename: 'teo-integrabilidad-uniforme-iff-convergencia-l1'
 created: '2026-12-09T13:48:46.618372519+00:00'
-last_edit_date: '2026-12-07T06:07:34.420799413+00:00'
+last_edit_date: '2026-12-09T13:31:05.589033389+00:00'
 last_build_date_pdf: '2026-12-09T15:57:00.428371104+00:00'
 labels:
   - teo:integrabilidad-uniforme-iff-convergencia-l1

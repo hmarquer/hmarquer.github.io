@@ -2,7 +2,7 @@
 title: 'Lema de Borel-Cantelli I'
 filename: 'lem-borel-cantelli-i'
 created: '2025-03-11 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.864033808+00:00'
+last_edit_date: '2026-11-03T17:30:26.180786857+00:00'
 last_build_date_pdf: '2026-11-05T04:07:56.101911328+00:00'
 labels:
   - lem:borel-cantelli-i
@@ -13,6 +13,7 @@ references:
 backlinks:
   - convergencia-probabilidad-imp-subsucesion-casi-segura
   - ley-fuerte-grandes-numeros
+  - m.1-pe-e8
   - prop-borel-cantelli-iii
   - teo-convergencia-martingalas
 projects:

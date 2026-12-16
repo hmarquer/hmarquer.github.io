@@ -2,8 +2,8 @@
 title: 'Procesos estocásticos'
 name: 'm.1-procesos-estocasticos'
 created: '2026-08-31T09:38:58.706542990+00:00'
-last_edit_date: '2026-12-10T18:35:07.004620365+00:00'
-last_build_date_pdf: '2026-12-12T04:11:50.114677309+00:00'
+last_edit_date: '2026-12-16T17:20:27.025536987+00:00'
+last_build_date_pdf: '2026-12-16T19:22:30.804141263+00:00'
 inclusions:
   - cadena-markov
   - cadena-markov-homogenea
@@ -79,6 +79,7 @@ inclusions:
   - procesos-estocasticos-misma-distribucion-finitodimensional
   - procesos-estocasticos-modificados
   - prop-esperanza-condicionada-sigma-algebra-indep
+  - prop-principio-reflexion-browniano
   - prop-proceso-adaptado-imp-natural-iff-creciente-predecible
   - prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible
   - sigma-algebra-limite-derecha
@@ -209,4 +210,5 @@ tags:
 
 ### tema4
 - [movimiento-browniano](./movimiento-browniano.md)
+- [prop-principio-reflexion-browniano](./prop-principio-reflexion-browniano.md)
 

@@ -13,6 +13,7 @@ references:
   - proceso-estocastico-adaptado-tiempo-continuo
 backlinks:
   - m.1-pe-e8
+  - prop-principio-reflexion-browniano
 projects:
   - m.1-procesos-estocasticos
 tags:
