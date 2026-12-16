@@ -2,7 +2,7 @@
 title: 'Norma $\mathcal{L}^{p, \infty}$'
 filename: 'norma-lp-debil'
 created: '2026-10-12T22:58:05.019396721+00:00'
-last_edit_date: '2026-12-09T18:10:53.131936134+00:00'
+last_edit_date: '2026-12-11T17:41:45.381928265+00:00'
 last_build_date_pdf: '2026-12-12T04:11:03.478329138+00:00'
 labels:
   - defn:norma-lp-debil
