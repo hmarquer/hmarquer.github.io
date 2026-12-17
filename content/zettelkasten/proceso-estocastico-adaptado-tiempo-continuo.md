@@ -2,7 +2,7 @@
 title: 'Proceso estocastico adaptado tiempo continuo'
 filename: 'proceso-estocastico-adaptado-tiempo-continuo'
 created: '2026-12-09T13:48:46.624701400+00:00'
-last_edit_date: '2026-12-09T13:31:05.579033380+00:00'
+last_edit_date: '2026-12-06T11:12:35.444737499+00:00'
 last_build_date_pdf: '2026-12-09T15:57:39.792127017+00:00'
 labels:
   - defn:proceso-estocastico-adaptado-tiempo-continuo
