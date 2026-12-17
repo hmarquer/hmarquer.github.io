@@ -2,20 +2,26 @@
 title: 'Procesos Estocásticos. Entrega 8: Ley del logaritmo iterado'
 filename: 'm.1-pe-e8'
 created: '2026-12-10T18:19:13.978548756+00:00'
-last_edit_date: '2026-12-11T17:41:45.381809255+00:00'
-last_build_date_pdf: '2026-12-12T04:11:10.728629311+00:00'
+last_edit_date: '2026-12-16T23:54:46.636928311+00:00'
+last_build_date_pdf: '2026-12-16T23:55:35.901023047+00:00'
 labels:
   - m.1-pe-e8:e1
   - m.1-pe-e8:e2
   - m.1-pe-e8:e3
   - m.1-pe-e8:e4
 references:
+  - lem-borel-cantelli-i
+  - lem-borel-cantelli-ii
   - movimiento-browniano
+  - prop-principio-reflexion-browniano
 ---
 
 [[m.1-pe-e8.pdf]]
 ![[m.1-pe-e8.pdf]]
 
 ## Referencias
+- [lem-borel-cantelli-i](./lem-borel-cantelli-i.md)
+- [lem-borel-cantelli-ii](./lem-borel-cantelli-ii.md)
 - [movimiento-browniano](./movimiento-browniano.md)
+- [prop-principio-reflexion-browniano](./prop-principio-reflexion-browniano.md)
 
