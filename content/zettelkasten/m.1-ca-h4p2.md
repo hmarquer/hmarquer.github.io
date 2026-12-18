@@ -3,7 +3,7 @@ title: 'Curvas algebraicas: Problema 2 de la hoja 4'
 filename: 'm.1-ca-h4p2'
 created: '2026-12-15T19:00:48.180591400+00:00'
 last_edit_date: '2026-12-16T11:27:11.445752103+00:00'
-last_build_date_pdf: '2026-12-16T19:22:14.983243190+00:00'
+last_build_date_pdf: '2026-12-17T00:15:13.420890087+00:00'
 labels:
   - cor:consecuencias-riemann-roch
   - cor:consecuencias-riemann-roch:1

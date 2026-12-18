@@ -2,8 +2,8 @@
 title: 'Lema de Borel-Cantelli I'
 filename: 'lem-borel-cantelli-i'
 created: '2025-03-11 00:00:00'
-last_edit_date: '2026-11-03T17:30:26.180786857+00:00'
-last_build_date_pdf: '2026-11-05T04:07:56.101911328+00:00'
+last_edit_date: '2026-12-17T15:45:34.151003575+00:00'
+last_build_date_pdf: '2026-12-18T10:23:14.302505728+00:00'
 labels:
   - lem:borel-cantelli-i
 references:

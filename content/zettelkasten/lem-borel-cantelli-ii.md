@@ -2,8 +2,8 @@
 title: 'Lema de Borel-Cantelli II'
 filename: 'lem-borel-cantelli-ii'
 created: '2025-03-11 00:00:00'
-last_edit_date: '2026-09-06T15:26:21.225660057+00:00'
-last_build_date_pdf: '2026-09-15T23:12:49.854068880+00:00'
+last_edit_date: '2026-12-17T15:45:34.151003575+00:00'
+last_build_date_pdf: '2026-12-18T10:23:14.338605768+00:00'
 labels:
   - lem:borel-cantelli-ii
 references:
@@ -11,6 +11,7 @@ references:
   - mindependencia-sucesos
 backlinks:
   - ley-fuerte-grandes-numeros
+  - m.1-pe-e8
   - quijote-infinito
 projects:
   - 3.2-probabilidad-ii

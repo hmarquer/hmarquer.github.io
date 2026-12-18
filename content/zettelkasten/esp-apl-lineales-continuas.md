@@ -2,7 +2,7 @@
 title: 'Espacio de aplicaciones lineales continuas'
 filename: 'esp-apl-lineales-continuas'
 created: '2025-10-29 00:00:00'
-last_edit_date: '2026-12-11T17:41:45.381303262+00:00'
+last_edit_date: '2026-12-09T12:04:29.931449185+00:00'
 last_build_date_pdf: '2026-12-12T04:11:23.907348241+00:00'
 labels:
   - defn:esp-apl-lineales-continuas
