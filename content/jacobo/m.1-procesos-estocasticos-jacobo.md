@@ -1,3 +1,8 @@
+---
+title: 'Procesos estocásticos'
+tags:
+  - procesos-estocasticos
+---
 
 # Tema 0: Esperanza condicional
 

@@ -1,3 +1,9 @@
+---
+title: 'Fundamentos de análisis matemático'
+tags:
+  - fundamentos-de-analisis-matematico
+---
+
 # Tema 0: Teoría de la medida
 
 [[m.1-fundamentos-de-analisis-matematico-jacobo-tema0.pdf]]
