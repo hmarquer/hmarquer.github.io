@@ -2,7 +2,7 @@
 title: 'Clase doob local'
 filename: 'clase-doob-local'
 created: '2026-12-09T13:48:46.658572310+00:00'
-last_edit_date: '2026-12-06T19:21:02.260608749+00:00'
+last_edit_date: '2026-12-09T13:31:05.558033360+00:00'
 last_build_date_pdf: '2026-12-09T15:58:28.782398837+00:00'
 labels:
   - defn:clase-doob-local

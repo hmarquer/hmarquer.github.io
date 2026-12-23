@@ -2,7 +2,7 @@
 title: 'Curvas algebraicas'
 name: 'm.1-curvas-algebraicas'
 created: '2026-08-31T09:38:45.402249047+00:00'
-last_edit_date: '2026-12-15T23:16:06.707874322+00:00'
+last_edit_date: '2026-12-16T11:27:11.445752103+00:00'
 last_build_date_pdf: '2026-12-16T19:22:31.962277025+00:00'
 inclusions:
   - algebra

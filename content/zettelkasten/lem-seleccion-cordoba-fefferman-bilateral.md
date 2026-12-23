@@ -2,7 +2,7 @@
 title: 'Lem seleccion cordoba fefferman bilateral'
 filename: 'lem-seleccion-cordoba-fefferman-bilateral'
 created: '2026-11-06T12:21:18.064700264+00:00'
-last_edit_date: '2026-12-01T19:03:45.517755174+00:00'
+last_edit_date: '2026-12-01T10:37:16.217280799+00:00'
 last_build_date_pdf: '2026-12-01T22:45:08.691346785+00:00'
 labels:
   - dem:seleccion-bilateral-medida:paso1

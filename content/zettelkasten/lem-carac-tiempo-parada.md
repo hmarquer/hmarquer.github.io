@@ -2,7 +2,7 @@
 title: 'Lem carac tiempo parada'
 filename: 'lem-carac-tiempo-parada'
 created: '2025-06-15 00:00:00'
-last_edit_date: '2026-11-28T15:55:38.997704247+00:00'
+last_edit_date: '2026-11-30T11:18:36.653866494+00:00'
 last_build_date_pdf: '2026-11-30T19:21:27.014317913+00:00'
 labels:
   - lem:carac-tiempo-parada
