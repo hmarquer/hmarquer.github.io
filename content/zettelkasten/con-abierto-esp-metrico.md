@@ -12,6 +12,7 @@ references:
 backlinks:
   - ejem-topologia-metrica
   - lem-operador-maximal-bolas-medible
+  - m.1-fda-trabajo
   - prop-carac-con-abiertos-esp-metrico
   - prop-con-abiertos-esp-metrico
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq

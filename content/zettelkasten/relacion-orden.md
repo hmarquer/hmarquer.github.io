@@ -26,6 +26,9 @@ backlinks:
   - lem-zorn
   - medida-interiormente-regular
   - norma-lp-debil
+  - norma-luxemburgo
+  - norma-luxemburgo-debil
+  - norma-orlicz
   - norma-schwartz
   - obs-consecuencia-semantica-orden-parcial
   - operador-maximal

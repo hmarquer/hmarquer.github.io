@@ -9,6 +9,8 @@ labels:
 references:
   - esp-vectorial
   - prod-escalar
+backlinks:
+  - m.1-fda-trabajo
 ---
 
 [[esp-euclideo.pdf]]

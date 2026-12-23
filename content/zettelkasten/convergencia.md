@@ -20,7 +20,6 @@ backlinks:
   - convergencia-schwartz
   - convergencia-serie
   - convergencia-uniforme
-  - fn-young
   - integrabilidad-uniforme
   - lem-carac-convergencia-uniforme-compactos-convergencia-localmente-uniforme
   - lem-carac-precompacidad-subsucesion-esp-metrico

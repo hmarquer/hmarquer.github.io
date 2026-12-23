@@ -28,6 +28,7 @@ backlinks:
   - esp-lp-debil
   - esp-medida-completo
   - esp-medida-finito
+  - esp-orlicz
   - esp-probabilidad
   - fn-distribucion
   - fn-integrable
@@ -49,16 +50,23 @@ backlinks:
   - lem-seleccion-cordoba-fefferman
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
   - linealidad-integral
+  - m.1-fda-trabajo
   - media-integral
   - medida-interiormente-regular
   - medida-regular
   - medida-sigma-finita
   - medida-tensa
+  - modular
   - norma-lp-debil
+  - norma-luxemburgo
+  - norma-luxemburgo-debil
+  - norma-orlicz
   - operador-maximal
   - operador-maximal-centrado
   - operador-tipo-debil
+  - operador-tipo-debil-orlicz
   - operador-tipo-fuerte
+  - operador-tipo-fuerte-orlicz
   - principio-inclusion-exclusion
   - prop-convergencia-lp-imp-subsucesion-ctp
   - prop-convergencia-puntual-dominada-imp-lp
@@ -66,6 +74,7 @@ backlinks:
   - prop-fn-distribucion
   - prop-fn-simples-denso-lp
   - prop-propiedad-p1-imp-sparseness
+  - propiedad-cubridora-vpsi
   - propiedad-cubridora-vq
   - propiedad-escasez-bilateral-p2
   - propiedad-escasez-p1

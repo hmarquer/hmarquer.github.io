@@ -37,6 +37,7 @@ backlinks:
   - lem-convergencia-uniforme-imp-ctp
   - lem-cubrimiento-vitali
   - lem-operador-hutchinson-lipschitz
+  - m.1-fda-trabajo
   - medida-exterior-metrica
   - prop-carac-con-abiertos-esp-metrico
   - prop-con-abiertos-esp-metrico

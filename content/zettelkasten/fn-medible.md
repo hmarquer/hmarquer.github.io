@@ -19,6 +19,7 @@ backlinks:
   - ejer-desigualdad-aritmetico-geometrica-jensen
   - esp-lp
   - esp-lp-debil
+  - esp-orlicz
   - fn-distribucion
   - fn-integrable
   - fn-localmente-integrable
@@ -42,16 +43,23 @@ backlinks:
   - lem-proceso-trayectorias-continuas-imp-medible
   - lem-sigma-algebra-parada-esperanza-condicionada
   - m.1-fda-e2
+  - m.1-fda-trabajo
   - m.1-pe-e1
   - media-integral
+  - modular
   - norma-lp
+  - norma-luxemburgo
+  - norma-luxemburgo-debil
+  - norma-orlicz
   - nucleo-transicion
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - operador-maximal
   - operador-maximal-centrado
   - operador-maximal-familia-operadores
   - operador-tipo-debil
+  - operador-tipo-debil-orlicz
   - operador-tipo-fuerte
+  - operador-tipo-fuerte-orlicz
   - proceso-estocastico-adaptado
   - proceso-estocastico-adaptado-progresivamente-medible
   - proceso-estocastico-adaptado-tiempo-continuo

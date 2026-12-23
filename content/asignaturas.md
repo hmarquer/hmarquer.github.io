@@ -59,8 +59,8 @@ title: "Asignaturas"
 ## Máster en Matemáticas y Aplicaciones
 
 1. Primer cuatrimestre
-    - [[m.1-procesos-estocasticos|Procesos estocásticos]]
-    - [[m.1-fundamentos-de-analisis-matematico|Fundamentos de análisis matemático]]
+    - [[m.1-fundamentos-de-analisis-matematico|Fundamentos de análisis matemático]] ([[m.1-fundamentos-de-analisis-matematico-jacobo|versión de Jacobo]])
     - [[m.1-curvas-algebraicas|Curvas algebraicas]]
+    - [[m.1-procesos-estocasticos|Procesos estocásticos]] ([[m.1-procesos-estocasticos-jacobo|versión de Jacobo]])
 <!-- 2. Segundo cuatrimestre -->
 
