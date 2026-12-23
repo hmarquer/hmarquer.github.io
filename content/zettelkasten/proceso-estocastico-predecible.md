@@ -2,7 +2,7 @@
 title: 'Proceso estocastico predecible'
 filename: 'proceso-estocastico-predecible'
 created: '2026-12-09T13:48:46.644767549+00:00'
-last_edit_date: '2026-12-09T13:31:05.580033381+00:00'
+last_edit_date: '2026-12-06T12:44:36.060153941+00:00'
 last_build_date_pdf: '2026-12-09T15:57:32.598969016+00:00'
 labels:
   - defn:proceso-estocastico-predecible
