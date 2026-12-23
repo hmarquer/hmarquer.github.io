@@ -2,7 +2,7 @@
 title: 'Espacio de medida'
 filename: 'esp-medida'
 created: '2025-02-21 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.861227665+00:00'
+last_edit_date: '2026-11-03T17:30:26.166786847+00:00'
 last_build_date_pdf: '2026-11-05T04:09:11.202553958+00:00'
 labels:
   - defn:esp-medida
@@ -28,6 +28,7 @@ backlinks:
   - esp-lp-debil
   - esp-medida-completo
   - esp-medida-finito
+  - esp-orlicz
   - esp-probabilidad
   - fn-distribucion
   - fn-integrable
@@ -49,16 +50,22 @@ backlinks:
   - lem-seleccion-cordoba-fefferman
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
   - linealidad-integral
+  - m.1-fda-trabajo
   - media-integral
   - medida-interiormente-regular
   - medida-regular
   - medida-sigma-finita
   - medida-tensa
+  - modular
   - norma-lp-debil
+  - norma-luxemburgo
+  - norma-luxemburgo-debil
   - operador-maximal
   - operador-maximal-centrado
   - operador-tipo-debil
+  - operador-tipo-debil-orlicz
   - operador-tipo-fuerte
+  - operador-tipo-fuerte-orlicz
   - principio-inclusion-exclusion
   - prop-convergencia-lp-imp-subsucesion-ctp
   - prop-convergencia-puntual-dominada-imp-lp
@@ -66,6 +73,7 @@ backlinks:
   - prop-fn-distribucion
   - prop-fn-simples-denso-lp
   - prop-propiedad-p1-imp-sparseness
+  - propiedad-cubridora-vpsi
   - propiedad-cubridora-vq
   - propiedad-escasez-bilateral-p2
   - propiedad-escasez-p1

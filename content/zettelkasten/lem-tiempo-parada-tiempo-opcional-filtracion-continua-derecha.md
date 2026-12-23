@@ -2,7 +2,7 @@
 title: 'Lem tiempo parada tiempo opcional filtracion continua derecha'
 filename: 'lem-tiempo-parada-tiempo-opcional-filtracion-continua-derecha'
 created: '2026-12-09T13:48:46.580928943+00:00'
-last_edit_date: '2026-12-06T11:16:25.181995845+00:00'
+last_edit_date: '2026-12-09T13:31:05.568033369+00:00'
 last_build_date_pdf: '2026-12-09T15:57:54.905630348+00:00'
 labels:
   - lem:tiempo-parada-tiempo-opcional-filtracion-continua-derecha

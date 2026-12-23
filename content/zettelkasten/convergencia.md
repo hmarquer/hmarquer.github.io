@@ -2,7 +2,7 @@
 title: 'Convergencia'
 filename: 'convergencia'
 created: '2025-02-05 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.552899480+00:00'
+last_edit_date: '2026-09-06T15:26:21.213658350+00:00'
 last_build_date_pdf: '2026-09-15T23:12:47.091099807+00:00'
 labels:
   - defn:convergencia
@@ -20,7 +20,6 @@ backlinks:
   - convergencia-schwartz
   - convergencia-serie
   - convergencia-uniforme
-  - fn-young
   - integrabilidad-uniforme
   - lem-carac-convergencia-uniforme-compactos-convergencia-localmente-uniforme
   - lem-carac-precompacidad-subsucesion-esp-metrico

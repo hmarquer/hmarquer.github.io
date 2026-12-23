@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-10T13:40:29.510860667+00:00'
-last_build_date_pdf: '2026-12-12T04:11:58.276620134+00:00'
+last_edit_date: '2026-12-22T08:55:13.806745015+00:00'
+last_build_date_pdf: '2026-12-23T13:59:56.583732940+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
