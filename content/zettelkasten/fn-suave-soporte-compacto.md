@@ -2,7 +2,7 @@
 title: 'Fn suave soporte compacto'
 filename: 'fn-suave-soporte-compacto'
 created: '2025-11-01 00:00:00'
-last_edit_date: '2026-12-09T11:36:59.335358075+00:00'
+last_edit_date: '2026-12-11T17:41:45.381626922+00:00'
 last_build_date_pdf: '2026-12-12T04:11:10.681267585+00:00'
 labels:
   - defn:fn-suave-soporte-compacto

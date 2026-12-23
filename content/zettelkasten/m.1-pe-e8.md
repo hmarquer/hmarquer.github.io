@@ -2,7 +2,7 @@
 title: 'Procesos Estocásticos. Entrega 8: Ley del logaritmo iterado'
 filename: 'm.1-pe-e8'
 created: '2026-12-10T18:19:13.978548756+00:00'
-last_edit_date: '2026-12-17T15:45:34.152003575+00:00'
+last_edit_date: '2026-12-17T02:08:44.061488793+00:00'
 last_build_date_pdf: '2026-12-18T10:23:14.506614499+00:00'
 labels:
   - m.1-pe-e8:e1
