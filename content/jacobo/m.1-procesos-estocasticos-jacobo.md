@@ -1,5 +1,5 @@
 ---
-title: 'Procesos estocásticos'
+title: 'Procesos estocásticos (Jacobo)'
 tags:
   - procesos-estocasticos
 ---

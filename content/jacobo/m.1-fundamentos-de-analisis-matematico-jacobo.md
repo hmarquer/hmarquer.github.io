@@ -1,5 +1,5 @@
 ---
-title: 'Fundamentos de análisis matemático'
+title: 'Fundamentos de análisis matemático (Jacobo)'
 tags:
   - fundamentos-de-analisis-matematico
 ---
