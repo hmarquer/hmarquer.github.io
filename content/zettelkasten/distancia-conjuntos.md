@@ -11,6 +11,7 @@ references:
   - esp-metrico
   - relacion-orden
 backlinks:
+  - lem-continuidad-creciente-medida-exterior-metrica
   - medida-exterior-metrica
   - prop-medida-exterior-hausdorff-metrica
 projects:
