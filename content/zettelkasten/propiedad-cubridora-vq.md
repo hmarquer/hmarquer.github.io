@@ -17,7 +17,9 @@ backlinks:
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
 projects:
   - m-trabajo-de-fin-de-master
+  - m.1-fundamentos-de-analisis-matematico
 tags:
+  - fundamentos-de-analisis-matematico/trabajo
   - trabajo-de-fin-de-master/m-trabajo-de-fin-de-master
 ---
 

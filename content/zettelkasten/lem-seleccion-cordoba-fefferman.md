@@ -11,7 +11,6 @@ references:
   - propiedad-escasez-p1
 backlinks:
   - lem-seleccion-cordoba-fefferman-bilateral
-  - m.1-fda-trabajo
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
 projects:
   - m-trabajo-de-fin-de-master

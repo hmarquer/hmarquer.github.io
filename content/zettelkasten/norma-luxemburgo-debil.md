@@ -14,6 +14,10 @@ references:
   - relacion-orden
 backlinks:
   - operador-tipo-debil-orlicz
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[norma-luxemburgo-debil.pdf]]

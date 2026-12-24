@@ -11,6 +11,10 @@ references:
   - fn-medible
   - fn-young
   - norma-luxemburgo
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[operador-tipo-fuerte-orlicz.pdf]]

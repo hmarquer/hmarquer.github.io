@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-18T12:52:35.875786517+00:00'
-last_build_date_pdf: '2026-12-23T13:59:56.583732940+00:00'
+last_edit_date: '2026-12-24T01:03:00.005478677+00:00'
+last_build_date_pdf: '2026-12-24T01:03:52.411154862+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -41,6 +41,7 @@ inclusions:
   - esp-lp-debil
   - esp-medible
   - esp-medida
+  - esp-orlicz
   - esp-prehilbert
   - exponente-conjugado
   - fn-convexa
@@ -78,9 +79,13 @@ inclusions:
   - medida-hausdorff
   - medida-sigma-finita
   - medida-signo
+  - modular
   - norma
   - norma-lp
   - norma-lp-debil
+  - norma-luxemburgo
+  - norma-luxemburgo-debil
+  - norma-orlicz
   - norma-schwartz
   - obs-propiedades-transformada-fourier-l1
   - operador-maximal
@@ -88,7 +93,9 @@ inclusions:
   - operador-maximal-familia-operadores
   - operador-maximal-fuerte
   - operador-tipo-debil
+  - operador-tipo-debil-orlicz
   - operador-tipo-fuerte
+  - operador-tipo-fuerte-orlicz
   - premedida
   - prod-escalar
   - prod-hermitico
@@ -98,6 +105,7 @@ inclusions:
   - prop-carac-fn-convexa
   - prop-con-borel-imp-medible-hausdorff
   - prop-desigualdad-chebyshev-general
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-esp-dual-banach
   - prop-fn-convexa
   - prop-fn-distribucion
@@ -110,9 +118,12 @@ inclusions:
   - prop-medida-exterior-hausdorff-precision
   - prop-norma-schwartz-seminorma-clase-schwartz
   - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
+  - prop-operador-maximal-tipo-debil-iff-propiedad-vq
   - prop-sigma-algebra-caratheodory
   - prop-sigma-algebra-generada
   - prop-subaditividad-medida-exterior
+  - propiedad-cubridora-vpsi
+  - propiedad-cubridora-vq
   - recta-soporte-fn
   - semejanza
   - sigma-algebra
@@ -295,4 +306,17 @@ tags:
 - [obs-propiedades-transformada-fourier-l1](./obs-propiedades-transformada-fourier-l1.md)
 - [prop-norma-schwartz-seminorma-clase-schwartz](./prop-norma-schwartz-seminorma-clase-schwartz.md)
 - [transformada-fourier-l1](./transformada-fourier-l1.md)
+
+### trabajo
+- [esp-orlicz](./esp-orlicz.md)
+- [modular](./modular.md)
+- [norma-luxemburgo](./norma-luxemburgo.md)
+- [norma-luxemburgo-debil](./norma-luxemburgo-debil.md)
+- [norma-orlicz](./norma-orlicz.md)
+- [operador-tipo-debil-orlicz](./operador-tipo-debil-orlicz.md)
+- [operador-tipo-fuerte-orlicz](./operador-tipo-fuerte-orlicz.md)
+- [prop-equivalencia-norma-luxemburgo-norma-orlicz](./prop-equivalencia-norma-luxemburgo-norma-orlicz.md)
+- [prop-operador-maximal-tipo-debil-iff-propiedad-vq](./prop-operador-maximal-tipo-debil-iff-propiedad-vq.md)
+- [propiedad-cubridora-vpsi](./propiedad-cubridora-vpsi.md)
+- [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
 

@@ -12,6 +12,10 @@ references:
   - fn-young
   - norma-luxemburgo
   - norma-luxemburgo-debil
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[operador-tipo-debil-orlicz.pdf]]

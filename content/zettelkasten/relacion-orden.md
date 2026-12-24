@@ -35,6 +35,7 @@ backlinks:
   - operador-maximal-centrado
   - operador-maximal-familia-operadores
   - prop-carac-anillo-noetheriano
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-medida-exterior-hausdorff
   - prop-medida-exterior-hausdorff-precision
   - prop-orden-total-num-complejos

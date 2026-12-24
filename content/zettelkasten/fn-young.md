@@ -15,13 +15,13 @@ backlinks:
   - ejem-fn-young-conjugadas
   - esp-orlicz
   - lem-fn-orlicz-fn-young
-  - m.1-fda-trabajo
   - modular
   - norma-luxemburgo
   - norma-luxemburgo-debil
   - norma-orlicz
   - operador-tipo-debil-orlicz
   - operador-tipo-fuerte-orlicz
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - propiedad-cubridora-vpsi
   - teo-desigualdad-young-generalizada
 projects:

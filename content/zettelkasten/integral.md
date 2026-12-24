@@ -25,6 +25,7 @@ backlinks:
   - modular
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - prop-desigualdad-chebyshev-general
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - teo-derivacion-bajo-el-signo-integral
 projects:
   - 3.2-probabilidad-ii

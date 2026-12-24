@@ -11,8 +11,10 @@ labels:
 references:
   - esp-medida
   - fn-young
-backlinks:
-  - m.1-fda-trabajo
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[propiedad-cubridora-vpsi.pdf]]

@@ -12,6 +12,7 @@ backlinks:
   - ejer-medida-hausdorff-sigma-finita
   - lem-carac-linfty-esp-sigma-finito
   - lem-norma-lp-integral-fn-distribucion
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - teo-fubini
   - teo-radon-nikodym
 projects:

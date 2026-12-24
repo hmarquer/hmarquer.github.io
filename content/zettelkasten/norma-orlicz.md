@@ -13,6 +13,12 @@ references:
   - modular
   - relacion-orden
   - transformada-legendre
+backlinks:
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[norma-orlicz.pdf]]

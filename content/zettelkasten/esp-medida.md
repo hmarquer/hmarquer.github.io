@@ -50,7 +50,6 @@ backlinks:
   - lem-seleccion-cordoba-fefferman
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
   - linealidad-integral
-  - m.1-fda-trabajo
   - media-integral
   - medida-interiormente-regular
   - medida-regular
@@ -71,6 +70,7 @@ backlinks:
   - prop-convergencia-lp-imp-subsucesion-ctp
   - prop-convergencia-puntual-dominada-imp-lp
   - prop-desigualdad-chebyshev-general
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-fn-distribucion
   - prop-fn-simples-denso-lp
   - prop-propiedad-p1-imp-sparseness

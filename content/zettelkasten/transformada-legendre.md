@@ -11,6 +11,7 @@ references:
 backlinks:
   - ejem-fn-young-conjugadas
   - norma-orlicz
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-tranformada-legendre-fn-orlicz-cota-exponencial
   - teo-desigualdad-young-generalizada
 projects:

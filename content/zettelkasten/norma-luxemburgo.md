@@ -14,10 +14,14 @@ references:
   - relacion-orden
 backlinks:
   - esp-orlicz
-  - m.1-fda-trabajo
   - norma-luxemburgo-debil
   - operador-tipo-debil-orlicz
   - operador-tipo-fuerte-orlicz
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[norma-luxemburgo.pdf]]

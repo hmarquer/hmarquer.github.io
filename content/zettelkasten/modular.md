@@ -14,6 +14,11 @@ references:
 backlinks:
   - norma-luxemburgo
   - norma-orlicz
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[modular.pdf]]
