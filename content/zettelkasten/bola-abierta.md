@@ -31,6 +31,7 @@ backlinks:
   - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
   - teo-cubrimiento-bloch
   - teo-cubrimiento-landau
+  - teo-equivalencia-medida-hausdorff-lebesgue
   - teo-esp-normado-imp-bola-abierta-convexa
   - teo-inyectividad-landau
   - teo-propiedad-media-fn-armonica

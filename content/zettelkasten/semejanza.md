@@ -12,6 +12,8 @@ backlinks:
   - con-autosemejante
   - lem-operador-hutchinson-lipschitz
   - m.1-fda-h1-e19
+  - semejanzas-separadas
+  - teo-semejanzas-imp-existencia-unicidad-con-autosemejante
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

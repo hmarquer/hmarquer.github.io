@@ -24,6 +24,7 @@ backlinks:
   - prop-con-borel-imp-medible-hausdorff
   - prop-homogeneidad-medida-hausdorff
   - prop-medida-exterior-hausdorff-metrica
+  - teo-equivalencia-medida-hausdorff-lebesgue
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

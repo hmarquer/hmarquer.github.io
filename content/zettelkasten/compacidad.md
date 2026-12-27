@@ -39,6 +39,7 @@ backlinks:
   - teo-esp-reflexivo-iff-bola-unidad-cerrada-debilmente-compacta
   - teo-heine-borel
   - teo-operador-maximal-bolas-tipo-debil-1-1
+  - teo-semejanzas-imp-existencia-unicidad-con-autosemejante
   - teo-separacion-estricta-convexos-cerrado-compacto
 projects:
   - 3.1-topologia

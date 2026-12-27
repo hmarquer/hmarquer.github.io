@@ -9,6 +9,8 @@ labels:
 references:
   - esp-metrico
   - semejanza
+backlinks:
+  - teo-dim-hausdorff-con-autosemejante-semejanzas-separadas
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

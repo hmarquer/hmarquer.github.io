@@ -14,6 +14,7 @@ references:
   - fn-simple
 backlinks:
   - convolucion
+  - ejer-escalera-diablo-derivada
   - integrabilidad-uniforme
   - integral-linea-compleja
   - integral-linea-compleja-longitud

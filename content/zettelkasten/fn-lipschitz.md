@@ -9,6 +9,7 @@ labels:
 references:
   - esp-metrico
 backlinks:
+  - ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder
   - fn-lipschitz-local
   - lem-operador-hutchinson-lipschitz
 ---

@@ -15,6 +15,7 @@ backlinks:
   - prop-carac-con-abiertos-esp-metrico
   - prop-con-abiertos-esp-metrico
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
+  - semejanzas-separadas
   - teo-cambio-variables-integral-rn
 projects:
   - 3.1-topologia

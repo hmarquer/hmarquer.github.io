@@ -8,6 +8,8 @@ labels:
   - defn:con-cantor
   - fig:con-cantor
 backlinks:
+  - ejer-escalera-diablo-derivada
+  - escalera-diablo
   - lem-dim-hausdorff-con-cantor-cota-superior
 projects:
   - m.1-fundamentos-de-analisis-matematico

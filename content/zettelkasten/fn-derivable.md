@@ -11,6 +11,7 @@ references:
   - limite-fn
 backlinks:
   - clase-schwart-r
+  - ejer-escalera-diablo-derivada
   - lem-transformada-fourier-derivada
   - prop-criterio-dirichlet
   - teo-fundamental-calculo

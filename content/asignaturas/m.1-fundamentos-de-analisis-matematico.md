@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-24T13:21:15.900044342+00:00'
-last_build_date_pdf: '2026-12-24T13:34:02.254937977+00:00'
+last_edit_date: '2026-12-27T03:53:34.361972456+00:00'
+last_build_date_pdf: '2026-12-27T04:03:59.545253678+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -30,10 +30,13 @@ inclusions:
   - dual-topologico
   - ejem-norma-lp-p01-imp-no-norma
   - ejems-dim-hausdorff
+  - ejer-escalera-diablo-derivada
   - ejer-fn-continuas-no-gamma-holder
+  - ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder
   - ejer-gamma-holder-imp-continuidad
   - ejer-medida-hausdorff-comparacion-medida-lebesgue
   - ejer-medida-hausdorff-dim-0-contar
+  - escalera-diablo
   - esp-apl-lineales-continuas
   - esp-banach
   - esp-hilbert
@@ -56,6 +59,7 @@ inclusions:
   - lem-convergencia-schwartz-imp-convergencia-lp
   - lem-cubrimiento-vitali
   - lem-dim-hausdorff-con-cantor-cota-superior
+  - lem-escalera-diablo-holder
   - lem-esp-lp-debil-esp-vectorial
   - lem-esp-lp-normado
   - lem-esp-lp-vectorial
@@ -67,6 +71,7 @@ inclusions:
   - lem-medida-hausdorff-invariante-isometrias
   - lem-monotonia-dim-hausdorff
   - lem-norma-lp-integral-fn-distribucion
+  - lem-operador-hutchinson-lipschitz
   - lem-operador-maximal-bolas-medible
   - m.1-fda-e1
   - m.1-fda-e2
@@ -126,6 +131,7 @@ inclusions:
   - propiedad-cubridora-vq
   - recta-soporte-fn
   - semejanza
+  - semejanzas-separadas
   - sigma-algebra
   - sigma-algebra-generada
   - singularidad-mutua
@@ -136,7 +142,9 @@ inclusions:
   - teo-convergencia-monotona
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-diferenciacion-lebesgue-rn
+  - teo-dim-hausdorff-con-autosemejante-semejanzas-separadas
   - teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados
+  - teo-equivalencia-medida-hausdorff-lebesgue
   - teo-esp-lp-banach
   - teo-esp-lp-debil-esp-cuasinormado
   - teo-inclusion-lp-lp-debil
@@ -145,6 +153,7 @@ inclusions:
   - teo-operador-maximal-bolas-tipo-debil-1-1
   - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-radon-nikodym
+  - teo-semejanzas-imp-existencia-unicidad-con-autosemejante
   - transformada-fourier-l1
 tags:
   - fundamentos-de-analisis-matematico
@@ -211,18 +220,23 @@ tags:
 - [distancia-hausdorff](./distancia-hausdorff.md)
 - [distancia-pnt-con](./distancia-pnt-con.md)
 - [ejems-dim-hausdorff](./ejems-dim-hausdorff.md)
+- [ejer-escalera-diablo-derivada](./ejer-escalera-diablo-derivada.md)
 - [ejer-fn-continuas-no-gamma-holder](./ejer-fn-continuas-no-gamma-holder.md)
+- [ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder](./ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder.md)
 - [ejer-gamma-holder-imp-continuidad](./ejer-gamma-holder-imp-continuidad.md)
 - [ejer-medida-hausdorff-comparacion-medida-lebesgue](./ejer-medida-hausdorff-comparacion-medida-lebesgue.md)
+- [escalera-diablo](./escalera-diablo.md)
 - [fn-gamma-holder](./fn-gamma-holder.md)
 - [lem-continuidad-creciente-medida-exterior-metrica](./lem-continuidad-creciente-medida-exterior-metrica.md)
 - [lem-dim-hausdorff-con-cantor-cota-superior](./lem-dim-hausdorff-con-cantor-cota-superior.md)
+- [lem-escalera-diablo-holder](./lem-escalera-diablo-holder.md)
 - [lem-estabilidad-numerable-dim-hausdorff](./lem-estabilidad-numerable-dim-hausdorff.md)
 - [lem-medida-exterior-hausdorff-anulacion](./lem-medida-exterior-hausdorff-anulacion.md)
 - [lem-medida-exterior-hausdorff-dimensiones-ordenadas](./lem-medida-exterior-hausdorff-dimensiones-ordenadas.md)
 - [lem-medida-exterior-hausdorff-fn-gamma-holder](./lem-medida-exterior-hausdorff-fn-gamma-holder.md)
 - [lem-medida-hausdorff-invariante-isometrias](./lem-medida-hausdorff-invariante-isometrias.md)
 - [lem-monotonia-dim-hausdorff](./lem-monotonia-dim-hausdorff.md)
+- [lem-operador-hutchinson-lipschitz](./lem-operador-hutchinson-lipschitz.md)
 - [medida-exterior-metrica](./medida-exterior-metrica.md)
 - [medida-hausdorff](./medida-hausdorff.md)
 - [prop-con-borel-imp-medible-hausdorff](./prop-con-borel-imp-medible-hausdorff.md)
@@ -231,8 +245,12 @@ tags:
 - [prop-medida-exterior-hausdorff-metrica](./prop-medida-exterior-hausdorff-metrica.md)
 - [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
 - [semejanza](./semejanza.md)
+- [semejanzas-separadas](./semejanzas-separadas.md)
+- [teo-dim-hausdorff-con-autosemejante-semejanzas-separadas](./teo-dim-hausdorff-con-autosemejante-semejanzas-separadas.md)
 - [teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados](./teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados.md)
+- [teo-equivalencia-medida-hausdorff-lebesgue](./teo-equivalencia-medida-hausdorff-lebesgue.md)
 - [teo-medibilidad-borel-medida-exterior-metrica](./teo-medibilidad-borel-medida-exterior-metrica.md)
+- [teo-semejanzas-imp-existencia-unicidad-con-autosemejante](./teo-semejanzas-imp-existencia-unicidad-con-autosemejante.md)
 
 ### tema2
 - [apl-lineal](./apl-lineal.md)

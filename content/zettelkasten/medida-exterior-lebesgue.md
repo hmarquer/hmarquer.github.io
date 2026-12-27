@@ -11,6 +11,7 @@ backlinks:
   - ejer-medida-hausdorff-comparacion-medida-lebesgue
   - medida-lebesgue
   - sigma-algebra-lebesgue
+  - teo-equivalencia-medida-hausdorff-lebesgue
 projects:
   - 3.2-probabilidad-ii
 tags:
