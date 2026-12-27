@@ -56,6 +56,7 @@ backlinks:
   - medida-sigma-finita
   - medida-tensa
   - modular
+  - norma-lp
   - norma-lp-debil
   - norma-luxemburgo
   - norma-luxemburgo-debil

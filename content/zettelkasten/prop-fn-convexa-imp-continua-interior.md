@@ -13,6 +13,11 @@ references:
   - prop-carac-fn-convexa
 backlinks:
   - m.1-fda-e2
+  - prop-fn-convexa-imp-lipschitz-compacto
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/tema2
 ---
 
 [[prop-fn-convexa-imp-continua-interior.pdf]]

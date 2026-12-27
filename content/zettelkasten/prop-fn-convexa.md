@@ -2,20 +2,17 @@
 title: 'Propiedades de las funciones convexas'
 filename: 'prop-fn-convexa'
 created: '2025-03-27 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.867539175+00:00'
-last_build_date_pdf: '2026-11-05T04:06:54.287931678+00:00'
+last_edit_date: '2026-12-27T14:07:09.333002572+00:00'
+last_build_date_pdf: '2026-12-27T14:13:53.506648464+00:00'
 labels:
   - prop:fn-convexa
 references:
-  - continuidad
   - fn-clase-ck
   - fn-convexa
 projects:
   - 3.2-probabilidad-ii
   - 4.1-variable-real
-  - m.1-fundamentos-de-analisis-matematico
 tags:
-  - fundamentos-de-analisis-matematico/tema2
   - probabilidad-ii/tema2
   - variable-real/tema1
 ---
@@ -24,7 +21,6 @@ tags:
 ![[prop-fn-convexa.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
 - [fn-clase-ck](./fn-clase-ck.md)
 - [fn-convexa](./fn-convexa.md)
 

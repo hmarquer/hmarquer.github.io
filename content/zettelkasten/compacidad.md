@@ -32,6 +32,7 @@ backlinks:
   - precompacidad
   - prop-compacidad-subespacio
   - prop-esp-metrico-imp-compacto-iff-secuencialmente-compacto
+  - prop-fn-convexa-imp-lipschitz-compacto
   - teo-banach-alaoglu
   - teo-bola-cerrada-compacta-imp-dim-finita
   - teo-esp-hausdorff-imp-compacto-imp-cerrado

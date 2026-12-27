@@ -10,10 +10,15 @@ references:
   - bola-abierta
   - esp-metrico
 backlinks:
+  - cor-fn-convexa-imp-derivable-salvo-con-numerable
+  - cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica
   - ejem-topologia-metrica
   - lem-operador-maximal-bolas-medible
   - prop-carac-con-abiertos-esp-metrico
   - prop-con-abiertos-esp-metrico
+  - prop-fn-convexa-derivadas-laterales
+  - prop-fn-convexa-imp-exists-recta-soporte
+  - prop-fn-convexa-imp-lipschitz-compacto
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
   - semejanzas-separadas
   - teo-cambio-variables-integral-rn

@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-27T03:53:34.361972456+00:00'
-last_build_date_pdf: '2026-12-27T04:03:59.545253678+00:00'
+last_edit_date: '2026-12-27T20:19:59.112010510+00:00'
+last_build_date_pdf: '2026-12-27T20:32:04.167469979+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -18,8 +18,11 @@ inclusions:
   - cor-acotacion-operador-maximal-centrado
   - cor-dim-hausdorff
   - cor-dimension-hausdorff-fn-gamma-holder
+  - cor-fn-convexa-imp-derivable-salvo-con-numerable
+  - cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica
   - cor-operador-maximal-bolas-tipo-fuerte
   - cuasinorma
+  - derivadas-laterales
   - desigualdad-holder
   - desigualdad-minkowski
   - diametro-con
@@ -112,7 +115,10 @@ inclusions:
   - prop-desigualdad-chebyshev-general
   - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-esp-dual-banach
-  - prop-fn-convexa
+  - prop-fn-convexa-derivadas-laterales
+  - prop-fn-convexa-imp-continua-interior
+  - prop-fn-convexa-imp-exists-recta-soporte
+  - prop-fn-convexa-imp-lipschitz-compacto
   - prop-fn-distribucion
   - prop-fn-simples-denso-lp
   - prop-homogeneidad-medida-hausdorff
@@ -254,7 +260,10 @@ tags:
 
 ### tema2
 - [apl-lineal](./apl-lineal.md)
+- [cor-fn-convexa-imp-derivable-salvo-con-numerable](./cor-fn-convexa-imp-derivable-salvo-con-numerable.md)
+- [cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica](./cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica.md)
 - [cuasinorma](./cuasinorma.md)
+- [derivadas-laterales](./derivadas-laterales.md)
 - [desigualdad-holder](./desigualdad-holder.md)
 - [desigualdad-minkowski](./desigualdad-minkowski.md)
 - [dual-algebraico](./dual-algebraico.md)
@@ -288,7 +297,10 @@ tags:
 - [prop-carac-fn-convexa](./prop-carac-fn-convexa.md)
 - [prop-desigualdad-chebyshev-general](./prop-desigualdad-chebyshev-general.md)
 - [prop-esp-dual-banach](./prop-esp-dual-banach.md)
-- [prop-fn-convexa](./prop-fn-convexa.md)
+- [prop-fn-convexa-derivadas-laterales](./prop-fn-convexa-derivadas-laterales.md)
+- [prop-fn-convexa-imp-continua-interior](./prop-fn-convexa-imp-continua-interior.md)
+- [prop-fn-convexa-imp-exists-recta-soporte](./prop-fn-convexa-imp-exists-recta-soporte.md)
+- [prop-fn-convexa-imp-lipschitz-compacto](./prop-fn-convexa-imp-lipschitz-compacto.md)
 - [prop-fn-distribucion](./prop-fn-distribucion.md)
 - [prop-fn-simples-denso-lp](./prop-fn-simples-denso-lp.md)
 - [prop-inclusion-lp-esp-finito](./prop-inclusion-lp-esp-finito.md)

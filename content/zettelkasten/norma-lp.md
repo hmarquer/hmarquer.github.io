@@ -2,11 +2,12 @@
 title: 'Norma $\mathcal{L}^p$'
 filename: 'norma-lp'
 created: '2025-03-05 00:00:00'
-last_edit_date: '2026-12-11T17:41:45.382000216+00:00'
-last_build_date_pdf: '2026-12-12T04:11:03.964699690+00:00'
+last_edit_date: '2026-12-27T16:37:05.731353849+00:00'
+last_build_date_pdf: '2026-12-27T16:37:13.749752158+00:00'
 labels:
   - defn:norma-lp
 references:
+  - esp-medida
   - fn-medible
   - supremo-esencial
 backlinks:
@@ -62,6 +63,7 @@ tags:
 ![[norma-lp.pdf]]
 
 ## Referencias
+- [esp-medida](./esp-medida.md)
 - [fn-medible](./fn-medible.md)
 - [supremo-esencial](./supremo-esencial.md)
 
