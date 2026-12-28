@@ -2,8 +2,8 @@
 title: 'Norma de Luxemburgo'
 filename: 'norma-luxemburgo'
 created: '2026-12-22T10:10:35.131686995+00:00'
-last_edit_date: '2026-12-22T18:38:51.561232500+00:00'
-last_build_date_pdf: '2026-12-22T18:38:57.249678092+00:00'
+last_edit_date: '2026-12-28T09:23:11.924503849+00:00'
+last_build_date_pdf: '2026-12-28T13:21:19.943763737+00:00'
 labels:
   - defn:norma-luxemburgo
 references:
@@ -14,10 +14,14 @@ references:
   - relacion-orden
 backlinks:
   - esp-orlicz
-  - m.1-fda-trabajo
   - norma-luxemburgo-debil
   - operador-tipo-debil-orlicz
   - operador-tipo-fuerte-orlicz
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[norma-luxemburgo.pdf]]

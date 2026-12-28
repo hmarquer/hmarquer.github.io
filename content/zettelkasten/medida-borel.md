@@ -12,7 +12,6 @@ references:
   - prop-sigma-algebra-generada
   - sigma-algebra-borel
 backlinks:
-  - m.1-fda-trabajo
   - m.1-pe-e4
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
 ---

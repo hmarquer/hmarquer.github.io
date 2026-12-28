@@ -28,6 +28,7 @@ backlinks:
   - esp-lp-debil
   - esp-medida-completo
   - esp-medida-finito
+  - esp-medida-semifinito
   - esp-orlicz
   - esp-probabilidad
   - fn-distribucion
@@ -44,22 +45,25 @@ backlinks:
   - lem-esp-lp-vectorial
   - lem-fatou
   - lem-fn-integrable-iff-lim-colas-0
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-integral-absolutamente-continua
   - lem-norma-lp-integral-fn-distribucion
   - lem-seleccion-cordoba-fefferman
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
   - linealidad-integral
-  - m.1-fda-trabajo
   - media-integral
   - medida-interiormente-regular
   - medida-regular
   - medida-sigma-finita
   - medida-tensa
   - modular
+  - norma-lp
   - norma-lp-debil
   - norma-luxemburgo
   - norma-luxemburgo-debil
+  - norma-orlicz
+  - obs-esp-medida-semifinito-imp-sigma-finito
   - operador-maximal
   - operador-maximal-centrado
   - operador-tipo-debil
@@ -70,6 +74,7 @@ backlinks:
   - prop-convergencia-lp-imp-subsucesion-ctp
   - prop-convergencia-puntual-dominada-imp-lp
   - prop-desigualdad-chebyshev-general
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-fn-distribucion
   - prop-fn-simples-denso-lp
   - prop-propiedad-p1-imp-sparseness
@@ -83,6 +88,7 @@ backlinks:
   - teo-convergencia-monotona
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
+  - teo-dual-lp-esp-medida-finito
   - teo-esp-l2-hilbert
   - teo-esp-lp-banach
   - teo-esp-lp-debil-esp-cuasinormado

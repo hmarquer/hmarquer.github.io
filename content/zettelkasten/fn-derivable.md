@@ -11,6 +11,9 @@ references:
   - limite-fn
 backlinks:
   - clase-schwart-r
+  - cor-fn-convexa-imp-derivable-salvo-con-numerable
+  - cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica
+  - ejer-escalera-diablo-derivada
   - lem-transformada-fourier-derivada
   - prop-criterio-dirichlet
   - teo-fundamental-calculo

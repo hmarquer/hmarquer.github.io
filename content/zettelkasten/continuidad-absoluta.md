@@ -13,6 +13,7 @@ references:
 backlinks:
   - esperanza-condicionada-sigma-algebra
   - lem-descomposicion-jordan-continuidad-absoluta
+  - teo-dual-lp-esp-medida-finito
   - teo-radon-nikodym
   - var-aleatoria-absolutamente-continua
 projects:

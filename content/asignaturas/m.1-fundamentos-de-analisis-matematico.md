@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-22T08:55:13.806745015+00:00'
-last_build_date_pdf: '2026-12-23T13:59:56.583732940+00:00'
+last_edit_date: '2026-12-28T13:18:06.610945195+00:00'
+last_build_date_pdf: '2026-12-28T13:22:40.120051157+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -18,8 +18,11 @@ inclusions:
   - cor-acotacion-operador-maximal-centrado
   - cor-dim-hausdorff
   - cor-dimension-hausdorff-fn-gamma-holder
+  - cor-fn-convexa-imp-derivable-salvo-con-numerable
+  - cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica
   - cor-operador-maximal-bolas-tipo-fuerte
   - cuasinorma
+  - derivadas-laterales
   - desigualdad-holder
   - desigualdad-minkowski
   - diametro-con
@@ -30,10 +33,13 @@ inclusions:
   - dual-topologico
   - ejem-norma-lp-p01-imp-no-norma
   - ejems-dim-hausdorff
+  - ejer-escalera-diablo-derivada
   - ejer-fn-continuas-no-gamma-holder
+  - ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder
   - ejer-gamma-holder-imp-continuidad
   - ejer-medida-hausdorff-comparacion-medida-lebesgue
   - ejer-medida-hausdorff-dim-0-contar
+  - escalera-diablo
   - esp-apl-lineales-continuas
   - esp-banach
   - esp-hilbert
@@ -41,6 +47,8 @@ inclusions:
   - esp-lp-debil
   - esp-medible
   - esp-medida
+  - esp-medida-semifinito
+  - esp-orlicz
   - esp-prehilbert
   - exponente-conjugado
   - fn-convexa
@@ -55,17 +63,20 @@ inclusions:
   - lem-convergencia-schwartz-imp-convergencia-lp
   - lem-cubrimiento-vitali
   - lem-dim-hausdorff-con-cantor-cota-superior
+  - lem-escalera-diablo-holder
   - lem-esp-lp-debil-esp-vectorial
   - lem-esp-lp-normado
   - lem-esp-lp-vectorial
   - lem-estabilidad-numerable-dim-hausdorff
   - lem-fatou
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-medida-exterior-hausdorff-anulacion
   - lem-medida-exterior-hausdorff-dimensiones-ordenadas
   - lem-medida-exterior-hausdorff-fn-gamma-holder
   - lem-medida-hausdorff-invariante-isometrias
   - lem-monotonia-dim-hausdorff
   - lem-norma-lp-integral-fn-distribucion
+  - lem-operador-hutchinson-lipschitz
   - lem-operador-maximal-bolas-medible
   - m.1-fda-e1
   - m.1-fda-e2
@@ -78,17 +89,24 @@ inclusions:
   - medida-hausdorff
   - medida-sigma-finita
   - medida-signo
+  - modular
   - norma
   - norma-lp
   - norma-lp-debil
+  - norma-luxemburgo
+  - norma-luxemburgo-debil
+  - norma-orlicz
   - norma-schwartz
+  - obs-esp-medida-semifinito-imp-sigma-finito
   - obs-propiedades-transformada-fourier-l1
   - operador-maximal
   - operador-maximal-centrado
   - operador-maximal-familia-operadores
   - operador-maximal-fuerte
   - operador-tipo-debil
+  - operador-tipo-debil-orlicz
   - operador-tipo-fuerte
+  - operador-tipo-fuerte-orlicz
   - premedida
   - prod-escalar
   - prod-hermitico
@@ -98,8 +116,12 @@ inclusions:
   - prop-carac-fn-convexa
   - prop-con-borel-imp-medible-hausdorff
   - prop-desigualdad-chebyshev-general
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-esp-dual-banach
-  - prop-fn-convexa
+  - prop-fn-convexa-derivadas-laterales
+  - prop-fn-convexa-imp-continua-interior
+  - prop-fn-convexa-imp-exists-recta-soporte
+  - prop-fn-convexa-imp-lipschitz-compacto
   - prop-fn-distribucion
   - prop-fn-simples-denso-lp
   - prop-homogeneidad-medida-hausdorff
@@ -110,11 +132,15 @@ inclusions:
   - prop-medida-exterior-hausdorff-precision
   - prop-norma-schwartz-seminorma-clase-schwartz
   - prop-operador-maximal-bolas-infinito-casi-ninguna-parte
+  - prop-operador-maximal-tipo-debil-iff-propiedad-vq
   - prop-sigma-algebra-caratheodory
   - prop-sigma-algebra-generada
   - prop-subaditividad-medida-exterior
+  - propiedad-cubridora-vpsi
+  - propiedad-cubridora-vq
   - recta-soporte-fn
   - semejanza
+  - semejanzas-separadas
   - sigma-algebra
   - sigma-algebra-generada
   - singularidad-mutua
@@ -125,7 +151,10 @@ inclusions:
   - teo-convergencia-monotona
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-diferenciacion-lebesgue-rn
+  - teo-dim-hausdorff-con-autosemejante-semejanzas-separadas
   - teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados
+  - teo-dual-lp-esp-medida-finito
+  - teo-equivalencia-medida-hausdorff-lebesgue
   - teo-esp-lp-banach
   - teo-esp-lp-debil-esp-cuasinormado
   - teo-inclusion-lp-lp-debil
@@ -134,6 +163,7 @@ inclusions:
   - teo-operador-maximal-bolas-tipo-debil-1-1
   - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-radon-nikodym
+  - teo-semejanzas-imp-existencia-unicidad-con-autosemejante
   - transformada-fourier-l1
 tags:
   - fundamentos-de-analisis-matematico
@@ -200,18 +230,23 @@ tags:
 - [distancia-hausdorff](./distancia-hausdorff.md)
 - [distancia-pnt-con](./distancia-pnt-con.md)
 - [ejems-dim-hausdorff](./ejems-dim-hausdorff.md)
+- [ejer-escalera-diablo-derivada](./ejer-escalera-diablo-derivada.md)
 - [ejer-fn-continuas-no-gamma-holder](./ejer-fn-continuas-no-gamma-holder.md)
+- [ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder](./ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder.md)
 - [ejer-gamma-holder-imp-continuidad](./ejer-gamma-holder-imp-continuidad.md)
 - [ejer-medida-hausdorff-comparacion-medida-lebesgue](./ejer-medida-hausdorff-comparacion-medida-lebesgue.md)
+- [escalera-diablo](./escalera-diablo.md)
 - [fn-gamma-holder](./fn-gamma-holder.md)
 - [lem-continuidad-creciente-medida-exterior-metrica](./lem-continuidad-creciente-medida-exterior-metrica.md)
 - [lem-dim-hausdorff-con-cantor-cota-superior](./lem-dim-hausdorff-con-cantor-cota-superior.md)
+- [lem-escalera-diablo-holder](./lem-escalera-diablo-holder.md)
 - [lem-estabilidad-numerable-dim-hausdorff](./lem-estabilidad-numerable-dim-hausdorff.md)
 - [lem-medida-exterior-hausdorff-anulacion](./lem-medida-exterior-hausdorff-anulacion.md)
 - [lem-medida-exterior-hausdorff-dimensiones-ordenadas](./lem-medida-exterior-hausdorff-dimensiones-ordenadas.md)
 - [lem-medida-exterior-hausdorff-fn-gamma-holder](./lem-medida-exterior-hausdorff-fn-gamma-holder.md)
 - [lem-medida-hausdorff-invariante-isometrias](./lem-medida-hausdorff-invariante-isometrias.md)
 - [lem-monotonia-dim-hausdorff](./lem-monotonia-dim-hausdorff.md)
+- [lem-operador-hutchinson-lipschitz](./lem-operador-hutchinson-lipschitz.md)
 - [medida-exterior-metrica](./medida-exterior-metrica.md)
 - [medida-hausdorff](./medida-hausdorff.md)
 - [prop-con-borel-imp-medible-hausdorff](./prop-con-borel-imp-medible-hausdorff.md)
@@ -220,12 +255,19 @@ tags:
 - [prop-medida-exterior-hausdorff-metrica](./prop-medida-exterior-hausdorff-metrica.md)
 - [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
 - [semejanza](./semejanza.md)
+- [semejanzas-separadas](./semejanzas-separadas.md)
+- [teo-dim-hausdorff-con-autosemejante-semejanzas-separadas](./teo-dim-hausdorff-con-autosemejante-semejanzas-separadas.md)
 - [teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados](./teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados.md)
+- [teo-equivalencia-medida-hausdorff-lebesgue](./teo-equivalencia-medida-hausdorff-lebesgue.md)
 - [teo-medibilidad-borel-medida-exterior-metrica](./teo-medibilidad-borel-medida-exterior-metrica.md)
+- [teo-semejanzas-imp-existencia-unicidad-con-autosemejante](./teo-semejanzas-imp-existencia-unicidad-con-autosemejante.md)
 
 ### tema2
 - [apl-lineal](./apl-lineal.md)
+- [cor-fn-convexa-imp-derivable-salvo-con-numerable](./cor-fn-convexa-imp-derivable-salvo-con-numerable.md)
+- [cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica](./cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica.md)
 - [cuasinorma](./cuasinorma.md)
+- [derivadas-laterales](./derivadas-laterales.md)
 - [desigualdad-holder](./desigualdad-holder.md)
 - [desigualdad-minkowski](./desigualdad-minkowski.md)
 - [dual-algebraico](./dual-algebraico.md)
@@ -236,6 +278,7 @@ tags:
 - [esp-hilbert](./esp-hilbert.md)
 - [esp-lp](./esp-lp.md)
 - [esp-lp-debil](./esp-lp-debil.md)
+- [esp-medida-semifinito](./esp-medida-semifinito.md)
 - [esp-prehilbert](./esp-prehilbert.md)
 - [exponente-conjugado](./exponente-conjugado.md)
 - [fn-convexa](./fn-convexa.md)
@@ -244,11 +287,13 @@ tags:
 - [lem-esp-lp-debil-esp-vectorial](./lem-esp-lp-debil-esp-vectorial.md)
 - [lem-esp-lp-normado](./lem-esp-lp-normado.md)
 - [lem-esp-lp-vectorial](./lem-esp-lp-vectorial.md)
+- [lem-fn-lp-imp-operador-asociado-lq-dual](./lem-fn-lp-imp-operador-asociado-lq-dual.md)
 - [lem-norma-lp-integral-fn-distribucion](./lem-norma-lp-integral-fn-distribucion.md)
 - [media-integral](./media-integral.md)
 - [norma](./norma.md)
 - [norma-lp](./norma-lp.md)
 - [norma-lp-debil](./norma-lp-debil.md)
+- [obs-esp-medida-semifinito-imp-sigma-finito](./obs-esp-medida-semifinito-imp-sigma-finito.md)
 - [operador-tipo-debil](./operador-tipo-debil.md)
 - [operador-tipo-fuerte](./operador-tipo-fuerte.md)
 - [prod-escalar](./prod-escalar.md)
@@ -259,12 +304,16 @@ tags:
 - [prop-carac-fn-convexa](./prop-carac-fn-convexa.md)
 - [prop-desigualdad-chebyshev-general](./prop-desigualdad-chebyshev-general.md)
 - [prop-esp-dual-banach](./prop-esp-dual-banach.md)
-- [prop-fn-convexa](./prop-fn-convexa.md)
+- [prop-fn-convexa-derivadas-laterales](./prop-fn-convexa-derivadas-laterales.md)
+- [prop-fn-convexa-imp-continua-interior](./prop-fn-convexa-imp-continua-interior.md)
+- [prop-fn-convexa-imp-exists-recta-soporte](./prop-fn-convexa-imp-exists-recta-soporte.md)
+- [prop-fn-convexa-imp-lipschitz-compacto](./prop-fn-convexa-imp-lipschitz-compacto.md)
 - [prop-fn-distribucion](./prop-fn-distribucion.md)
 - [prop-fn-simples-denso-lp](./prop-fn-simples-denso-lp.md)
 - [prop-inclusion-lp-esp-finito](./prop-inclusion-lp-esp-finito.md)
 - [recta-soporte-fn](./recta-soporte-fn.md)
 - [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
+- [teo-dual-lp-esp-medida-finito](./teo-dual-lp-esp-medida-finito.md)
 - [teo-esp-lp-banach](./teo-esp-lp-banach.md)
 - [teo-esp-lp-debil-esp-cuasinormado](./teo-esp-lp-debil-esp-cuasinormado.md)
 - [teo-inclusion-lp-lp-debil](./teo-inclusion-lp-lp-debil.md)
@@ -295,4 +344,17 @@ tags:
 - [obs-propiedades-transformada-fourier-l1](./obs-propiedades-transformada-fourier-l1.md)
 - [prop-norma-schwartz-seminorma-clase-schwartz](./prop-norma-schwartz-seminorma-clase-schwartz.md)
 - [transformada-fourier-l1](./transformada-fourier-l1.md)
+
+### trabajo
+- [esp-orlicz](./esp-orlicz.md)
+- [modular](./modular.md)
+- [norma-luxemburgo](./norma-luxemburgo.md)
+- [norma-luxemburgo-debil](./norma-luxemburgo-debil.md)
+- [norma-orlicz](./norma-orlicz.md)
+- [operador-tipo-debil-orlicz](./operador-tipo-debil-orlicz.md)
+- [operador-tipo-fuerte-orlicz](./operador-tipo-fuerte-orlicz.md)
+- [prop-equivalencia-norma-luxemburgo-norma-orlicz](./prop-equivalencia-norma-luxemburgo-norma-orlicz.md)
+- [prop-operador-maximal-tipo-debil-iff-propiedad-vq](./prop-operador-maximal-tipo-debil-iff-propiedad-vq.md)
+- [propiedad-cubridora-vpsi](./propiedad-cubridora-vpsi.md)
+- [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
 

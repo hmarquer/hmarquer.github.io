@@ -2,13 +2,12 @@
 title: 'Media integral'
 filename: 'media-integral'
 created: '2026-11-04T13:46:04.131954036+00:00'
-last_edit_date: '2026-11-10T11:35:37.546079190+00:00'
-last_build_date_pdf: '2026-11-10T19:08:40.999868091+00:00'
+last_edit_date: '2026-12-28T09:23:11.924503849+00:00'
+last_build_date_pdf: '2026-12-28T13:21:28.380641980+00:00'
 labels:
   - defn:media-integral
 references:
   - esp-medida
-  - fn-integrable
   - fn-medible
   - integral
 backlinks:
@@ -26,7 +25,6 @@ tags:
 
 ## Referencias
 - [esp-medida](./esp-medida.md)
-- [fn-integrable](./fn-integrable.md)
 - [fn-medible](./fn-medible.md)
 - [integral](./integral.md)
 

@@ -14,7 +14,9 @@ references:
   - fn-convexa
 backlinks:
   - desigualdad-jensen
+  - prop-fn-convexa-derivadas-laterales
   - prop-fn-convexa-imp-continua-interior
+  - prop-fn-convexa-imp-exists-recta-soporte
 projects:
   - 4.1-variable-real
   - m.1-fundamentos-de-analisis-matematico

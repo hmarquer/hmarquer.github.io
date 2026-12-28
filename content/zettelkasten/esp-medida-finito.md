@@ -14,6 +14,7 @@ backlinks:
   - lem-convergencia-uniforme-esp-finito-imp-lp
   - lem-fn-integrable-iff-lim-colas-0
   - prop-inclusion-lp-esp-finito
+  - teo-dual-lp-esp-medida-finito
 projects:
   - 4.1-variable-real
 tags:

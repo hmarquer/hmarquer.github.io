@@ -11,10 +11,12 @@ references:
   - esp-vectorial
   - norma
 backlinks:
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - obs-propiedades-transformada-fourier-l1
   - prop-apl-adjunta-lineal-continua-norma
   - prop-esp-dual-banach
   - teo-banach-alaoglu
+  - teo-dual-lp-esp-medida-finito
 projects:
   - 4.1-analisis-funcional
   - 4.1-variable-real

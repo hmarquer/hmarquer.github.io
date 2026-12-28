@@ -11,6 +11,7 @@ references:
   - norma
 backlinks:
   - lem-normas-kn-equivalentes
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - teo-dim-finita-imp-normas-equivalentes
 projects:
   - 4.1-analisis-funcional

@@ -2,11 +2,12 @@
 title: 'Norma $\mathcal{L}^p$'
 filename: 'norma-lp'
 created: '2025-03-05 00:00:00'
-last_edit_date: '2026-12-11T17:41:45.382000216+00:00'
-last_build_date_pdf: '2026-12-12T04:11:03.964699690+00:00'
+last_edit_date: '2026-12-28T09:23:11.924503849+00:00'
+last_build_date_pdf: '2026-12-28T13:21:26.813895743+00:00'
 labels:
   - defn:norma-lp
 references:
+  - esp-medida
   - fn-medible
   - supremo-esencial
 backlinks:
@@ -23,6 +24,7 @@ backlinks:
   - lem-aprox-indicatriz-continua-norma-lp
   - lem-carac-linfty-esp-sigma-finito
   - lem-esp-lp-normado
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-norma-lp-esperanza-condicionada
   - lem-norma-lp-integral-fn-distribucion
   - lem-sparseness-imp-cota-norma-lp-solapamiento
@@ -40,6 +42,7 @@ backlinks:
   - teo-aproximacion-identidad-convolucion
   - teo-convergencia-martingalas
   - teo-convergencia-operadores-maximal-tipo-debil
+  - teo-dual-lp-esp-medida-finito
   - teo-esp-l2-hilbert
   - teo-esp-lp-banach
   - teo-hardy-littlewood
@@ -62,6 +65,7 @@ tags:
 ![[norma-lp.pdf]]
 
 ## Referencias
+- [esp-medida](./esp-medida.md)
 - [fn-medible](./fn-medible.md)
 - [supremo-esencial](./supremo-esencial.md)
 

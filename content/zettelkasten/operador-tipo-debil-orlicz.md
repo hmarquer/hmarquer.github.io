@@ -3,7 +3,7 @@ title: 'Operador tipo debil orlicz'
 filename: 'operador-tipo-debil-orlicz'
 created: '2026-12-22T16:04:34.545873381+00:00'
 last_edit_date: '2026-12-22T16:04:34.557069283+00:00'
-last_build_date_pdf: '2026-12-23T13:59:37.062420200+00:00'
+last_build_date_pdf: '2026-12-23T18:42:39.799157592+00:00'
 labels:
   - defn:operador-tipo-debil-orlicz
 references:
@@ -12,6 +12,10 @@ references:
   - fn-young
   - norma-luxemburgo
   - norma-luxemburgo-debil
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/trabajo
 ---
 
 [[operador-tipo-debil-orlicz.pdf]]

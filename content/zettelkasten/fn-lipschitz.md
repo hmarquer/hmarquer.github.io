@@ -9,8 +9,10 @@ labels:
 references:
   - esp-metrico
 backlinks:
+  - ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder
   - fn-lipschitz-local
   - lem-operador-hutchinson-lipschitz
+  - prop-fn-convexa-imp-lipschitz-compacto
 ---
 
 [[fn-lipschitz.pdf]]

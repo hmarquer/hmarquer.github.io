@@ -3,7 +3,7 @@ title: 'Fn young'
 filename: 'fn-young'
 created: '2026-11-07T20:28:34.710971979+00:00'
 last_edit_date: '2026-12-22T10:10:24.757811548+00:00'
-last_build_date_pdf: '2026-12-22T10:10:34.561765987+00:00'
+last_build_date_pdf: '2026-12-23T18:42:40.168185595+00:00'
 labels:
   - defn:fn-young
   - defn:fn-young:0
@@ -15,12 +15,13 @@ backlinks:
   - ejem-fn-young-conjugadas
   - esp-orlicz
   - lem-fn-orlicz-fn-young
-  - m.1-fda-trabajo
   - modular
   - norma-luxemburgo
   - norma-luxemburgo-debil
+  - norma-orlicz
   - operador-tipo-debil-orlicz
   - operador-tipo-fuerte-orlicz
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - propiedad-cubridora-vpsi
   - teo-desigualdad-young-generalizada
 projects:

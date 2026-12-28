@@ -2,8 +2,8 @@
 title: 'Con totalmente disconexo'
 filename: 'con-totalmente-disconexo'
 created: '2026-09-24T16:42:20.717088739+00:00'
-last_edit_date: '2026-09-24T16:47:10.970388193+00:00'
-last_build_date_pdf: '2026-09-25T17:52:09.876026550+00:00'
+last_edit_date: '2026-12-28T09:23:11.923476454+00:00'
+last_build_date_pdf: '2026-12-28T13:21:56.038716159+00:00'
 labels:
   - defn:con-totalmente-disconexo
 references:

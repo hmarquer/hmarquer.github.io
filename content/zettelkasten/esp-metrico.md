@@ -26,6 +26,7 @@ backlinks:
   - distancia-hausdorff
   - distancia-pnt-con
   - ejem-topologia-metrica
+  - ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder
   - esp-isometricos
   - fn-acotada
   - fn-gamma-holder
@@ -37,7 +38,6 @@ backlinks:
   - lem-convergencia-uniforme-imp-ctp
   - lem-cubrimiento-vitali
   - lem-operador-hutchinson-lipschitz
-  - m.1-fda-trabajo
   - medida-exterior-metrica
   - prop-carac-con-abiertos-esp-metrico
   - prop-con-abiertos-esp-metrico
@@ -46,9 +46,11 @@ backlinks:
   - prop-esp-metrico-imp-compacto-iff-secuencialmente-compacto
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
   - semejanza
+  - semejanzas-separadas
   - teo-baire
   - teo-compleccion-esp-metrico
   - teo-completitud-metrica-pseudohiperbolica
+  - teo-dim-hausdorff-con-autosemejante-semejanzas-separadas
   - teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados
   - teo-esp-metrico-completo-imp-compacto-iff-cerrado-totalmente-acotado
   - teo-medibilidad-borel-medida-exterior-metrica

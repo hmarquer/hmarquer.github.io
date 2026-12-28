@@ -13,6 +13,12 @@ references:
   - relacion-orden
   - semejanza
   - teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados
+backlinks:
+  - teo-semejanzas-imp-existencia-unicidad-con-autosemejante
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/tema1
 ---
 
 [[lem-operador-hutchinson-lipschitz.pdf]]

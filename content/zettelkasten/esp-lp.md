@@ -2,7 +2,7 @@
 title: 'Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}'
 filename: 'esp-lp'
 created: '2025-02-20 00:00:00'
-last_edit_date: '2026-12-11T17:41:45.381376295+00:00'
+last_edit_date: '2026-12-09T18:10:53.106936127+00:00'
 last_build_date_pdf: '2026-12-12T04:11:17.509177696+00:00'
 labels:
   - defn:esp-lp
@@ -38,6 +38,7 @@ backlinks:
   - lem-esp-lp-vectorial
   - lem-esperanza-condicionada
   - lem-esperanza-condicionada-mejor-aprox
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-norma-lp-esperanza-condicionada
   - lem-riemann-lebesgue-l1
@@ -79,6 +80,7 @@ backlinks:
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
   - teo-diferenciacion-lebesgue-l1
+  - teo-dual-lp-esp-medida-finito
   - teo-esp-lp-banach
   - teo-fn-continua-soporte-compacto-denso-lp
   - teo-fn-suave-soporte-compacto-denso-lp

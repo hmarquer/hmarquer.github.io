@@ -32,6 +32,7 @@ backlinks:
   - precompacidad
   - prop-compacidad-subespacio
   - prop-esp-metrico-imp-compacto-iff-secuencialmente-compacto
+  - prop-fn-convexa-imp-lipschitz-compacto
   - teo-banach-alaoglu
   - teo-bola-cerrada-compacta-imp-dim-finita
   - teo-esp-hausdorff-imp-compacto-imp-cerrado
@@ -39,6 +40,7 @@ backlinks:
   - teo-esp-reflexivo-iff-bola-unidad-cerrada-debilmente-compacta
   - teo-heine-borel
   - teo-operador-maximal-bolas-tipo-debil-1-1
+  - teo-semejanzas-imp-existencia-unicidad-con-autosemejante
   - teo-separacion-estricta-convexos-cerrado-compacto
 projects:
   - 3.1-topologia

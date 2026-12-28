@@ -13,9 +13,11 @@ backlinks:
   - desigualdad-young
   - ejem-fn-young-conjugadas
   - lem-desigualdad-integral-norma-lp-debil
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - prop-convolucion-exp-conjugados
   - prop-inclusion-lp-general
   - prop-operador-maximal-tipo-debil-iff-propiedad-vq
+  - teo-dual-lp-esp-medida-finito
 projects:
   - 3.2-probabilidad-ii
   - 4.1-variable-real

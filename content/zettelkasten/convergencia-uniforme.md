@@ -12,6 +12,7 @@ references:
 backlinks:
   - convergencia-localmente-uniforme
   - convergencia-uniforme-compactos
+  - escalera-diablo
   - lem-convergencia-uniforme-compactos-imp-convergencia-sucesion
   - lem-convergencia-uniforme-esp-finito-imp-lp
   - lem-convergencia-uniforme-imp-ctp

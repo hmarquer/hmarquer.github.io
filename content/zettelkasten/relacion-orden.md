@@ -28,12 +28,14 @@ backlinks:
   - norma-lp-debil
   - norma-luxemburgo
   - norma-luxemburgo-debil
+  - norma-orlicz
   - norma-schwartz
   - obs-consecuencia-semantica-orden-parcial
   - operador-maximal
   - operador-maximal-centrado
   - operador-maximal-familia-operadores
   - prop-carac-anillo-noetheriano
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-medida-exterior-hausdorff
   - prop-medida-exterior-hausdorff-precision
   - prop-orden-total-num-complejos

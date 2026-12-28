@@ -14,6 +14,7 @@ references:
   - metrica
 backlinks:
   - lem-operador-hutchinson-lipschitz
+  - teo-semejanzas-imp-existencia-unicidad-con-autosemejante
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

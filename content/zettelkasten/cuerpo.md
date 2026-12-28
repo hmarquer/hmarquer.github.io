@@ -22,6 +22,7 @@ backlinks:
   - cuerpo-algebraicamente-cerrado
   - cuerpo-topologico
   - curva-plana-afin
+  - dual-algebraico
   - ejems-anillos-noetherianos
   - esp-afin
   - esp-secuencial

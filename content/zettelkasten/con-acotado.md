@@ -11,6 +11,7 @@ references:
   - metrica
 backlinks:
   - acotacion-uniforme-compactos
+  - ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder
   - fn-acotada
   - interior-curva
   - lem-acotado-dual-imp-acotado

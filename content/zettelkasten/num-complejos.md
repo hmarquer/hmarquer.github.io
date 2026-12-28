@@ -28,6 +28,7 @@ backlinks:
   - plano-complejo-extendido
   - prop-orden-total-num-complejos
   - rama-principal-log-complejo
+  - signo-complejo
   - teo-fundamental-algebra
 projects:
   - 3.2-variable-compleja-i

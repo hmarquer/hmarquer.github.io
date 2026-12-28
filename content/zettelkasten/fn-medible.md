@@ -43,13 +43,13 @@ backlinks:
   - lem-proceso-trayectorias-continuas-imp-medible
   - lem-sigma-algebra-parada-esperanza-condicionada
   - m.1-fda-e2
-  - m.1-fda-trabajo
   - m.1-pe-e1
   - media-integral
   - modular
   - norma-lp
   - norma-luxemburgo
   - norma-luxemburgo-debil
+  - norma-orlicz
   - nucleo-transicion
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - operador-maximal
@@ -65,6 +65,7 @@ backlinks:
   - proceso-estocastico-predecible
   - prop-convergencia-puntual-dominada-imp-lp
   - prop-desigualdad-chebyshev-general
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - prop-esperanza-fn
   - prop-fn-distribucion
   - prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible

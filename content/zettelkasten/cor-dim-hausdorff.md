@@ -17,6 +17,7 @@ backlinks:
   - lem-estabilidad-numerable-dim-hausdorff
   - lem-monotonia-dim-hausdorff
   - m.1-fda-h1-e19
+  - teo-dim-hausdorff-con-autosemejante-semejanzas-separadas
 projects:
   - m.1-fundamentos-de-analisis-matematico
 tags:

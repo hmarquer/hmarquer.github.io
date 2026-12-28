@@ -14,17 +14,20 @@ references:
   - fn-simple
 backlinks:
   - convolucion
+  - ejer-escalera-diablo-derivada
   - integrabilidad-uniforme
   - integral-linea-compleja
   - integral-linea-compleja-longitud
   - lem-desigualdad-integral-norma-lp-debil
   - lem-dubois-reymond
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - longitud-camino
   - media-integral
   - modular
   - obs-nucleo-transicion-accion-fn-medible-medida-probabilidad
   - prop-desigualdad-chebyshev-general
+  - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - teo-derivacion-bajo-el-signo-integral
 projects:
   - 3.2-probabilidad-ii

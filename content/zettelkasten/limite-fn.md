@@ -10,6 +10,7 @@ references:
   - metrica
 backlinks:
   - clase-schwartz
+  - derivadas-laterales
   - fn-compleja-derivable-pnt
   - fn-derivable
   - singularidad-evitable

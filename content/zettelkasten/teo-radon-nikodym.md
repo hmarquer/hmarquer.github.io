@@ -17,6 +17,7 @@ references:
 backlinks:
   - esperanza-condicionada-sigma-algebra
   - lem-var-aleatoria-fn-distribucion-c1
+  - teo-dual-lp-esp-medida-finito
 projects:
   - 3.2-probabilidad-ii
   - m.1-fundamentos-de-analisis-matematico
