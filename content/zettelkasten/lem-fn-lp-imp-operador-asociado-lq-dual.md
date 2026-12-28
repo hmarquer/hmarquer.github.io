@@ -19,6 +19,7 @@ references:
   - prop-apl-lineales-continuas-norma
   - signo-complejo
 backlinks:
+  - teo-dual-lp
   - teo-dual-lp-esp-medida-finito
 projects:
   - m.1-fundamentos-de-analisis-matematico

@@ -2,7 +2,7 @@
 title: 'Función integrable'
 filename: 'fn-integrable'
 created: '2025-02-11 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.863033793+00:00'
+last_edit_date: '2026-11-03T17:30:26.173786852+00:00'
 last_build_date_pdf: '2026-11-05T04:08:27.829871711+00:00'
 labels:
   - defn:fn-integrable
@@ -16,6 +16,7 @@ backlinks:
   - esperanza
   - fn-densidad
   - fn-localmente-integrable
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-convergencia-monotona-esperanza-condicionada
   - lem-esperanza-condicionada-var-medible
   - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable

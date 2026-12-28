@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-28T13:18:06.610945195+00:00'
-last_build_date_pdf: '2026-12-28T13:22:40.120051157+00:00'
+last_edit_date: '2026-12-28T19:41:40.287525196+00:00'
+last_build_date_pdf: '2026-12-28T19:42:41.852855718+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -57,6 +57,8 @@ inclusions:
   - fn-medible
   - fn-simple
   - integral
+  - lem-aprox-operador-dual-localizaciones-finitas
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-comparacion-operador-maximal-bolas-centrado
   - lem-continuidad-creciente-medida-exterior-metrica
@@ -75,6 +77,7 @@ inclusions:
   - lem-medida-exterior-hausdorff-fn-gamma-holder
   - lem-medida-hausdorff-invariante-isometrias
   - lem-monotonia-dim-hausdorff
+  - lem-norma-localizaciones-disjuntas-dual-lp
   - lem-norma-lp-integral-fn-distribucion
   - lem-operador-hutchinson-lipschitz
   - lem-operador-maximal-bolas-medible
@@ -153,6 +156,7 @@ inclusions:
   - teo-diferenciacion-lebesgue-rn
   - teo-dim-hausdorff-con-autosemejante-semejanzas-separadas
   - teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados
+  - teo-dual-lp
   - teo-dual-lp-esp-medida-finito
   - teo-equivalencia-medida-hausdorff-lebesgue
   - teo-esp-lp-banach
@@ -283,11 +287,14 @@ tags:
 - [exponente-conjugado](./exponente-conjugado.md)
 - [fn-convexa](./fn-convexa.md)
 - [fn-distribucion](./fn-distribucion.md)
+- [lem-aprox-operador-dual-localizaciones-finitas](./lem-aprox-operador-dual-localizaciones-finitas.md)
+- [lem-carac-dual-norma-lp-fn-simple](./lem-carac-dual-norma-lp-fn-simple.md)
 - [lem-carac-linfty-esp-sigma-finito](./lem-carac-linfty-esp-sigma-finito.md)
 - [lem-esp-lp-debil-esp-vectorial](./lem-esp-lp-debil-esp-vectorial.md)
 - [lem-esp-lp-normado](./lem-esp-lp-normado.md)
 - [lem-esp-lp-vectorial](./lem-esp-lp-vectorial.md)
 - [lem-fn-lp-imp-operador-asociado-lq-dual](./lem-fn-lp-imp-operador-asociado-lq-dual.md)
+- [lem-norma-localizaciones-disjuntas-dual-lp](./lem-norma-localizaciones-disjuntas-dual-lp.md)
 - [lem-norma-lp-integral-fn-distribucion](./lem-norma-lp-integral-fn-distribucion.md)
 - [media-integral](./media-integral.md)
 - [norma](./norma.md)
@@ -313,6 +320,7 @@ tags:
 - [prop-inclusion-lp-esp-finito](./prop-inclusion-lp-esp-finito.md)
 - [recta-soporte-fn](./recta-soporte-fn.md)
 - [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
+- [teo-dual-lp](./teo-dual-lp.md)
 - [teo-dual-lp-esp-medida-finito](./teo-dual-lp-esp-medida-finito.md)
 - [teo-esp-lp-banach](./teo-esp-lp-banach.md)
 - [teo-esp-lp-debil-esp-cuasinormado](./teo-esp-lp-debil-esp-cuasinormado.md)

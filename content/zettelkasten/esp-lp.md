@@ -30,6 +30,7 @@ backlinks:
   - esperanza-condicionada-sigma-algebra
   - fn-integrable
   - fn-integrable-localmente
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-convergencia-lp-traslacion
   - lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte
@@ -80,6 +81,7 @@ backlinks:
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
   - teo-diferenciacion-lebesgue-l1
+  - teo-dual-lp
   - teo-dual-lp-esp-medida-finito
   - teo-esp-lp-banach
   - teo-fn-continua-soporte-compacto-denso-lp

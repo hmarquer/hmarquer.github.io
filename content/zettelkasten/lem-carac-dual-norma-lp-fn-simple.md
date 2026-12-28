@@ -1,0 +1,38 @@
+---
+title: 'Lem carac dual norma lp fn simple'
+filename: 'lem-carac-dual-norma-lp-fn-simple'
+created: '2026-12-28T16:15:15.001762088+00:00'
+last_edit_date: '2026-12-28T17:00:09.859631392+00:00'
+last_build_date_pdf: '2026-12-28T17:01:50.364560854+00:00'
+labels:
+  - lem:carac-dual-norma-lp-fn-simple
+  - lem:carac-dual-norma-lp-fn-simple:i
+  - lem:carac-dual-norma-lp-fn-simple:ii
+references:
+  - esp-lp
+  - esp-medida
+  - exponente-conjugado
+  - fn-integrable
+  - fn-medible
+  - medida-sigma-finita
+  - norma-lp
+backlinks:
+  - teo-dual-lp-esp-medida-finito
+projects:
+  - m.1-fundamentos-de-analisis-matematico
+tags:
+  - fundamentos-de-analisis-matematico/tema2
+---
+
+[[lem-carac-dual-norma-lp-fn-simple.pdf]]
+![[lem-carac-dual-norma-lp-fn-simple.pdf]]
+
+## Referencias
+- [esp-lp](./esp-lp.md)
+- [esp-medida](./esp-medida.md)
+- [exponente-conjugado](./exponente-conjugado.md)
+- [fn-integrable](./fn-integrable.md)
+- [fn-medible](./fn-medible.md)
+- [medida-sigma-finita](./medida-sigma-finita.md)
+- [norma-lp](./norma-lp.md)
+

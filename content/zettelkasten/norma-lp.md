@@ -22,6 +22,7 @@ backlinks:
   - esp-lp
   - esp-lp-sucesiones
   - lem-aprox-indicatriz-continua-norma-lp
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-esp-lp-normado
   - lem-fn-lp-imp-operador-asociado-lq-dual

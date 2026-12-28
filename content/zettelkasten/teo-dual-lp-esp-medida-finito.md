@@ -2,17 +2,17 @@
 title: 'Teo dual lp esp medida finito'
 filename: 'teo-dual-lp-esp-medida-finito'
 created: '2026-12-28T11:45:51.235749293+00:00'
-last_edit_date: '2026-12-28T13:13:02.409941965+00:00'
-last_build_date_pdf: '2026-12-28T13:20:52.052600688+00:00'
+last_edit_date: '2026-12-28T17:14:53.929852147+00:00'
+last_build_date_pdf: '2026-12-28T17:15:49.284229871+00:00'
 labels:
   - teo:dual-lp-esp-medida-finito
 references:
-  - continuidad-absoluta
   - dual-topologico
   - esp-lp
   - esp-medida
   - esp-medida-finito
   - exponente-conjugado
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-fn-lp-imp-operador-asociado-lq-dual
   - norma-lp
   - prop-apl-lineales-continuas-norma
@@ -27,12 +27,12 @@ tags:
 ![[teo-dual-lp-esp-medida-finito.pdf]]
 
 ## Referencias
-- [continuidad-absoluta](./continuidad-absoluta.md)
 - [dual-topologico](./dual-topologico.md)
 - [esp-lp](./esp-lp.md)
 - [esp-medida](./esp-medida.md)
 - [esp-medida-finito](./esp-medida-finito.md)
 - [exponente-conjugado](./exponente-conjugado.md)
+- [lem-carac-dual-norma-lp-fn-simple](./lem-carac-dual-norma-lp-fn-simple.md)
 - [lem-fn-lp-imp-operador-asociado-lq-dual](./lem-fn-lp-imp-operador-asociado-lq-dual.md)
 - [norma-lp](./norma-lp.md)
 - [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)

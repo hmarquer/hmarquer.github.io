@@ -2,7 +2,7 @@
 title: 'Espacio de medida'
 filename: 'esp-medida'
 created: '2025-02-21 00:00:00'
-last_edit_date: '2026-11-04T11:31:16.861227665+00:00'
+last_edit_date: '2026-11-03T17:30:26.166786847+00:00'
 last_build_date_pdf: '2026-11-05T04:09:11.202553958+00:00'
 labels:
   - defn:esp-medida
@@ -37,6 +37,8 @@ backlinks:
   - independencia-var-aleatoria-sigma-algebra
   - integrabilidad-uniforme
   - integral
+  - lem-aprox-operador-dual-localizaciones-finitas
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-convergencia-uniforme-esp-finito-imp-lp
   - lem-desigualdad-integral-norma-lp-debil
@@ -48,6 +50,7 @@ backlinks:
   - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-integral-absolutamente-continua
+  - lem-norma-localizaciones-disjuntas-dual-lp
   - lem-norma-lp-integral-fn-distribucion
   - lem-seleccion-cordoba-fefferman
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
@@ -88,6 +91,7 @@ backlinks:
   - teo-convergencia-monotona
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
+  - teo-dual-lp
   - teo-dual-lp-esp-medida-finito
   - teo-esp-l2-hilbert
   - teo-esp-lp-banach

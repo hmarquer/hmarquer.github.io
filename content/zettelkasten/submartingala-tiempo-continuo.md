@@ -2,7 +2,7 @@
 title: 'Submartingala tiempo continuo'
 filename: 'submartingala-tiempo-continuo'
 created: '2026-12-09T13:48:46.624449917+00:00'
-last_edit_date: '2026-12-06T17:23:53.204615455+00:00'
+last_edit_date: '2026-12-09T13:31:05.583033384+00:00'
 last_build_date_pdf: '2026-12-09T15:57:15.191438867+00:00'
 labels:
   - defn:submartingala-tiempo-continuo
