@@ -27,6 +27,8 @@ backlinks:
   - esp-lp
   - esp-lp-debil
   - esp-medida-completo
+  - esp-medida-degenerado
+  - esp-medida-estrictamente-descomponible
   - esp-medida-finito
   - esp-medida-semifinito
   - esp-orlicz

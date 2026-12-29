@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-28T19:41:40.287525196+00:00'
-last_build_date_pdf: '2026-12-28T19:42:41.852855718+00:00'
+last_edit_date: '2026-12-29T13:39:51.985174161+00:00'
+last_build_date_pdf: '2026-12-29T13:42:30.775143629+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -47,6 +47,8 @@ inclusions:
   - esp-lp-debil
   - esp-medible
   - esp-medida
+  - esp-medida-degenerado
+  - esp-medida-estrictamente-descomponible
   - esp-medida-semifinito
   - esp-orlicz
   - esp-prehilbert
@@ -282,6 +284,8 @@ tags:
 - [esp-hilbert](./esp-hilbert.md)
 - [esp-lp](./esp-lp.md)
 - [esp-lp-debil](./esp-lp-debil.md)
+- [esp-medida-degenerado](./esp-medida-degenerado.md)
+- [esp-medida-estrictamente-descomponible](./esp-medida-estrictamente-descomponible.md)
 - [esp-medida-semifinito](./esp-medida-semifinito.md)
 - [esp-prehilbert](./esp-prehilbert.md)
 - [exponente-conjugado](./exponente-conjugado.md)
