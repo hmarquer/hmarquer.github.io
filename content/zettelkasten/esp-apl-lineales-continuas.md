@@ -23,9 +23,11 @@ backlinks:
   - prop-apl-abierta-esp-normados-imp-sobreyectiva
   - prop-apl-adjunta-lineal-continua-norma
   - prop-apl-lineales-continuas-norma
+  - prop-esp-apl-lineales-continuas-vectorial
   - prop-operador-unitario-iff-isometria-sobreyectiva
   - teo-apl-abierta
   - teo-banach-steinhaus
+  - teo-esp-apl-lineales-continuas-banach
   - teo-isometria-biyectiva-reflexividad
   - teo-isomorfismos-banach
 projects:

@@ -2,17 +2,19 @@
 title: 'Teo metrica lp 0 1'
 filename: 'teo-metrica-lp-0-1'
 created: '2025-10-17 00:00:00'
-last_edit_date: '2026-09-06T15:26:21.245662901+00:00'
-last_build_date_pdf: '2026-09-15T23:12:47.890926833+00:00'
+last_edit_date: '2026-12-29T17:34:04.861279053+00:00'
+last_build_date_pdf: '2026-12-29T19:34:18.267152269+00:00'
 labels:
   - teo:metrica-lp-0-1
 references:
+  - esp-lp
   - esp-medida
-  - lem-desigualdad-p-0-1
   - metrica
 projects:
   - 4.1-variable-real
+  - m.1-fundamentos-de-analisis-matematico
 tags:
+  - fundamentos-de-analisis-matematico/tema2
   - variable-real/tema1
 ---
 
@@ -20,7 +22,7 @@ tags:
 ![[teo-metrica-lp-0-1.pdf]]
 
 ## Referencias
+- [esp-lp](./esp-lp.md)
 - [esp-medida](./esp-medida.md)
-- [lem-desigualdad-p-0-1](./lem-desigualdad-p-0-1.md)
 - [metrica](./metrica.md)
 

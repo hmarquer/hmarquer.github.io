@@ -91,6 +91,7 @@ backlinks:
   - teo-interpolacion-marcinkiewicz
   - teo-inversion-transformada-fourier
   - teo-l2-unico-esp-hilbert
+  - teo-metrica-lp-0-1
   - teo-norma-operador-hardy-littlewood-pp
   - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-radon-nikodym

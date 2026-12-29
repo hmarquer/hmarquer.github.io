@@ -66,6 +66,7 @@ backlinks:
   - prop-apl-lineales-continuas-norma
   - prop-carac-esp-banach-convergencia-series
   - prop-envolvente-convexa-combinacion-convexa
+  - prop-esp-apl-lineales-continuas-vectorial
   - prop-esp-dual-banach
   - prop-schwartz-imp-lp
   - seminorma
@@ -76,6 +77,7 @@ backlinks:
   - teo-bola-cerrada-compacta-imp-dim-finita
   - teo-carac-continuidad-apl-lineal
   - teo-dim-finita-imp-normas-equivalentes
+  - teo-esp-apl-lineales-continuas-banach
   - teo-esp-normado-imp-bola-abierta-convexa
   - teo-esp-vectorial-normado-dim-finita-imp-isomorfo-kn
   - teo-extension-apl-lineal-minkowski

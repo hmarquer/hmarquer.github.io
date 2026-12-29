@@ -2,8 +2,8 @@
 title: 'Fundamentos de análisis matemático'
 name: 'm.1-fundamentos-de-analisis-matematico'
 created: '2026-08-31T09:32:53.115056869+00:00'
-last_edit_date: '2026-12-29T13:39:51.985174161+00:00'
-last_build_date_pdf: '2026-12-29T13:42:30.775143629+00:00'
+last_edit_date: '2026-12-29T19:32:00.421450983+00:00'
+last_build_date_pdf: '2026-12-29T19:36:50.696160993+00:00'
 inclusions:
   - algebra-conjuntos
   - apl-lineal
@@ -166,6 +166,7 @@ inclusions:
   - teo-inclusion-lp-lp-debil
   - teo-interpolacion-marcinkiewicz
   - teo-medibilidad-borel-medida-exterior-metrica
+  - teo-metrica-lp-0-1
   - teo-operador-maximal-bolas-tipo-debil-1-1
   - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-radon-nikodym
@@ -330,6 +331,7 @@ tags:
 - [teo-esp-lp-debil-esp-cuasinormado](./teo-esp-lp-debil-esp-cuasinormado.md)
 - [teo-inclusion-lp-lp-debil](./teo-inclusion-lp-lp-debil.md)
 - [teo-interpolacion-marcinkiewicz](./teo-interpolacion-marcinkiewicz.md)
+- [teo-metrica-lp-0-1](./teo-metrica-lp-0-1.md)
 
 ### tema3
 - [base-diferenciacion](./base-diferenciacion.md)
