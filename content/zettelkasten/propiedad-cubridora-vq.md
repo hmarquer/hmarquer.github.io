@@ -2,7 +2,7 @@
 title: 'Propiedad cubridora $V_q$'
 filename: 'propiedad-cubridora-vq'
 created: '2026-10-27T18:20:25.802360745+00:00'
-last_edit_date: '2026-12-23T16:40:13.828810984+00:00'
+last_edit_date: '2026-12-22T11:35:49.409914843+00:00'
 last_build_date_pdf: '2026-12-23T18:42:33.438068129+00:00'
 labels:
   - defn:propiedad-cubridora-vq

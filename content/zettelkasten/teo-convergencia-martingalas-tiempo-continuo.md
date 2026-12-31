@@ -2,7 +2,7 @@
 title: 'Teo convergencia martingalas tiempo continuo'
 filename: 'teo-convergencia-martingalas-tiempo-continuo'
 created: '2026-12-09T13:48:46.643108559+00:00'
-last_edit_date: '2026-12-06T20:53:10.672161557+00:00'
+last_edit_date: '2026-12-09T13:31:05.587033387+00:00'
 last_build_date_pdf: '2026-12-09T15:57:07.153497643+00:00'
 labels:
   - teo:convergencia-martingalas-tiempo-continuo

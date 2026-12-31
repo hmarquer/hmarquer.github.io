@@ -2,7 +2,7 @@
 title: 'Lem tiempos parada ordenados imp sigma algebras encajadas'
 filename: 'lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas'
 created: '2026-12-09T13:48:46.618751046+00:00'
-last_edit_date: '2026-12-06T11:16:28.423876865+00:00'
+last_edit_date: '2026-12-09T13:31:05.570033371+00:00'
 last_build_date_pdf: '2026-12-09T15:57:46.946722553+00:00'
 labels:
   - lem:tiempos-parada-ordenados-imp-sigma-algebras-encajadas

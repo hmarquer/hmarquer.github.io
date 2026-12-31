@@ -2,7 +2,7 @@
 title: 'Prop proceso progresivamente medible imp evaluacion tiempo parada medible'
 filename: 'prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible'
 created: '2026-12-09T13:48:46.644155186+00:00'
-last_edit_date: '2026-12-06T11:16:29.380841975+00:00'
+last_edit_date: '2026-12-09T13:31:05.581033382+00:00'
 last_build_date_pdf: '2026-12-09T15:57:23.926681805+00:00'
 labels:
   - prop:proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible

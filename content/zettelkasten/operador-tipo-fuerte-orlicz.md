@@ -2,7 +2,7 @@
 title: 'Operador tipo fuerte orlicz'
 filename: 'operador-tipo-fuerte-orlicz'
 created: '2026-12-22T16:04:22.528722265+00:00'
-last_edit_date: '2026-12-23T16:40:13.828810984+00:00'
+last_edit_date: '2026-12-22T16:04:22.543104186+00:00'
 last_build_date_pdf: '2026-12-23T18:42:33.236653776+00:00'
 labels:
   - defn:operador-tipo-fuerte-orlicz
