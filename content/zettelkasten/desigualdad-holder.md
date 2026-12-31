@@ -13,6 +13,7 @@ references:
   - norma-lp
 backlinks:
   - desigualdad-minkowski
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-operador-maximal-bolas-medible
   - lem-sparseness-imp-cota-norma-lp-solapamiento
   - m.1-fda-e2

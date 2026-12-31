@@ -3,7 +3,7 @@ title: 'Continuidad creciente de una medida exterior métrica'
 filename: 'lem-continuidad-creciente-medida-exterior-metrica'
 created: '2026-09-12T19:26:54.365786783+00:00'
 last_edit_date: '2026-12-24T13:17:44.116864821+00:00'
-last_build_date_pdf: '2026-12-24T13:17:51.772818584+00:00'
+last_build_date_pdf: '2026-12-28T13:21:35.944244112+00:00'
 labels:
   - lem:continuidad-creciente-medida-exterior-metrica
 references:

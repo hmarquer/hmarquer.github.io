@@ -3,7 +3,7 @@ title: 'Cor fn estrictamente convexa imp recta soporte estricta unica'
 filename: 'cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica'
 created: '2026-12-27T17:27:49.571706650+00:00'
 last_edit_date: '2026-12-27T19:05:23.823955+00:00'
-last_build_date_pdf: '2026-12-27T19:05:31.372882783+00:00'
+last_build_date_pdf: '2026-12-28T13:21:54.060283142+00:00'
 labels:
   - cor:fn-estrictamente-convexa-imp-recta-soporte-estricta-unica
 references:

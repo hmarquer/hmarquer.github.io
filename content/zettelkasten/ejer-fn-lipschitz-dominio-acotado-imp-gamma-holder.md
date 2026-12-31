@@ -3,7 +3,7 @@ title: 'Ejer fn lipschitz dominio acotado imp gamma holder'
 filename: 'ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder'
 created: '2026-12-27T02:24:33.182781278+00:00'
 last_edit_date: '2026-12-27T02:24:33.185454972+00:00'
-last_build_date_pdf: '2026-12-27T03:55:16.044332375+00:00'
+last_build_date_pdf: '2026-12-28T13:21:44.386125511+00:00'
 labels:
   - ejer:fn-lipschitz-dominio-acotado-imp-gamma-holder
 references:

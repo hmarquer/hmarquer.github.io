@@ -3,7 +3,7 @@ title: 'Prop fn convexa derivadas laterales'
 filename: 'prop-fn-convexa-derivadas-laterales'
 created: '2026-12-27T16:58:30.104297921+00:00'
 last_edit_date: '2026-12-27T16:58:30.106631929+00:00'
-last_build_date_pdf: '2026-12-27T20:31:34.920042900+00:00'
+last_build_date_pdf: '2026-12-28T13:21:10.766965296+00:00'
 labels:
   - prop:fn-convexa-derivadas-laterales
 references:

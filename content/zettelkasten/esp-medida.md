@@ -27,7 +27,10 @@ backlinks:
   - esp-lp
   - esp-lp-debil
   - esp-medida-completo
+  - esp-medida-degenerado
+  - esp-medida-estrictamente-descomponible
   - esp-medida-finito
+  - esp-medida-semifinito
   - esp-orlicz
   - esp-probabilidad
   - fn-distribucion
@@ -36,6 +39,8 @@ backlinks:
   - independencia-var-aleatoria-sigma-algebra
   - integrabilidad-uniforme
   - integral
+  - lem-aprox-operador-dual-localizaciones-finitas
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-convergencia-uniforme-esp-finito-imp-lp
   - lem-desigualdad-integral-norma-lp-debil
@@ -44,8 +49,10 @@ backlinks:
   - lem-esp-lp-vectorial
   - lem-fatou
   - lem-fn-integrable-iff-lim-colas-0
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-integral-absolutamente-continua
+  - lem-norma-localizaciones-disjuntas-dual-lp
   - lem-norma-lp-integral-fn-distribucion
   - lem-seleccion-cordoba-fefferman
   - lem-sigma-algebras-indep-imp-var-aleatorias-indep
@@ -61,6 +68,7 @@ backlinks:
   - norma-luxemburgo
   - norma-luxemburgo-debil
   - norma-orlicz
+  - obs-esp-medida-semifinito-imp-sigma-finito
   - operador-maximal
   - operador-maximal-centrado
   - operador-tipo-debil
@@ -85,6 +93,8 @@ backlinks:
   - teo-convergencia-monotona
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
+  - teo-dual-lp
+  - teo-dual-lp-esp-medida-finito
   - teo-esp-l2-hilbert
   - teo-esp-lp-banach
   - teo-esp-lp-debil-esp-cuasinormado

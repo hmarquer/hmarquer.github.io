@@ -32,6 +32,7 @@ backlinks:
   - teo-base-schauder-imp-separable
   - teo-carac-continuidad-operador-lineal-esp-banach
   - teo-debil-metrizable-imp-dim-finita
+  - teo-esp-apl-lineales-continuas-banach
   - teo-esp-banach-imp-base-hamel-finita-o-no-numerable
   - teo-esp-banach-uniformemente-convexo-convergencia-debil-norma-imp-convergencia-fuerte
   - teo-esp-banach-uniformemente-convexo-reflexivo-fn-convexa-coercitiva-semicontinua-inferior-minimo

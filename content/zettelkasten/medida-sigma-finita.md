@@ -10,8 +10,10 @@ references:
   - esp-medida
 backlinks:
   - ejer-medida-hausdorff-sigma-finita
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-norma-lp-integral-fn-distribucion
+  - obs-esp-medida-semifinito-imp-sigma-finito
   - prop-equivalencia-norma-luxemburgo-norma-orlicz
   - teo-fubini
   - teo-radon-nikodym

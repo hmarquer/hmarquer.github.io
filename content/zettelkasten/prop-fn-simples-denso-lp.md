@@ -14,6 +14,7 @@ references:
   - lem-aprox-fn-simple
   - teo-convergencia-dominada
 backlinks:
+  - lem-aprox-operador-dual-localizaciones-finitas
   - teo-fn-continua-soporte-compacto-denso-lp
 projects:
   - 4.1-variable-real

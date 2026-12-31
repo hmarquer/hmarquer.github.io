@@ -3,7 +3,7 @@ title: 'Desigualdad de Jensen'
 filename: 'desigualdad-jensen'
 created: '2025-02-20 00:00:00'
 last_edit_date: '2026-12-27T17:32:57.532169722+00:00'
-last_build_date_pdf: '2026-12-27T17:33:04.892697814+00:00'
+last_build_date_pdf: '2026-12-28T13:21:47.427881373+00:00'
 labels:
   - dem:desigualdad-jensen:i
   - dem:desigualdad-jensen:ii

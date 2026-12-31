@@ -3,7 +3,7 @@ title: 'Teo dim hausdorff con autosemejante semejanzas separadas'
 filename: 'teo-dim-hausdorff-con-autosemejante-semejanzas-separadas'
 created: '2026-12-26T20:43:38.439045429+00:00'
 last_edit_date: '2026-12-26T20:44:02.136033557+00:00'
-last_build_date_pdf: '2026-12-27T03:55:14.088295846+00:00'
+last_build_date_pdf: '2026-12-28T13:20:59.070279960+00:00'
 labels:
   - teo:dim-hausdorff-con-autosemejante-semejanzas-separadas
 references:

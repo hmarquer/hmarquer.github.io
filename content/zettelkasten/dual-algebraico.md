@@ -2,12 +2,13 @@
 title: 'Dual algebraico'
 filename: 'dual-algebraico'
 created: '2025-10-29 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.572772770+00:00'
-last_build_date_pdf: '2026-09-15T23:12:47.534082264+00:00'
+last_edit_date: '2026-12-30T10:33:18.939454512+00:00'
+last_build_date_pdf: '2026-12-31T01:07:38.482310194+00:00'
 labels:
   - defn:dual-algebraico
 references:
   - apl-lineal
+  - cuerpo
   - esp-vectorial
 backlinks:
   - lem-esp-banach-funcionales-lineales-dependientes
@@ -24,5 +25,6 @@ tags:
 
 ## Referencias
 - [apl-lineal](./apl-lineal.md)
+- [cuerpo](./cuerpo.md)
 - [esp-vectorial](./esp-vectorial.md)
 

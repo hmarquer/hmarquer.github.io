@@ -30,6 +30,7 @@ backlinks:
   - esperanza-condicionada-sigma-algebra
   - fn-integrable
   - fn-integrable-localmente
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-convergencia-lp-traslacion
   - lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte
@@ -38,6 +39,7 @@ backlinks:
   - lem-esp-lp-vectorial
   - lem-esperanza-condicionada
   - lem-esperanza-condicionada-mejor-aprox
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - lem-norma-lp-esperanza-condicionada
   - lem-riemann-lebesgue-l1
@@ -79,6 +81,8 @@ backlinks:
   - teo-convergencia-operadores-maximal-tipo-debil
   - teo-derivacion-bajo-el-signo-integral
   - teo-diferenciacion-lebesgue-l1
+  - teo-dual-lp
+  - teo-dual-lp-esp-medida-finito
   - teo-esp-lp-banach
   - teo-fn-continua-soporte-compacto-denso-lp
   - teo-fn-suave-soporte-compacto-denso-lp
@@ -87,6 +91,7 @@ backlinks:
   - teo-interpolacion-marcinkiewicz
   - teo-inversion-transformada-fourier
   - teo-l2-unico-esp-hilbert
+  - teo-metrica-lp-0-1
   - teo-norma-operador-hardy-littlewood-pp
   - teo-operador-maximal-familia-operadores-con-convergencia-cerrados
   - teo-radon-nikodym

@@ -25,6 +25,7 @@ backlinks:
   - prop-convergencia-lp-imp-subsucesion-ctp
   - prop-esp-c0-banach
   - teo-convergencia-martingalas
+  - teo-dual-lp
   - teo-esp-l2-hilbert
 projects:
   - 3.2-ecuaciones-en-derivadas-parciales

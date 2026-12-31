@@ -16,6 +16,7 @@ backlinks:
   - esperanza
   - fn-densidad
   - fn-localmente-integrable
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-convergencia-monotona-esperanza-condicionada
   - lem-esperanza-condicionada-var-medible
   - lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable

@@ -3,7 +3,7 @@ title: 'Derivadas laterales'
 filename: 'derivadas-laterales'
 created: '2026-12-27T14:02:53.361274277+00:00'
 last_edit_date: '2026-12-27T14:02:53.367221956+00:00'
-last_build_date_pdf: '2026-12-27T14:13:53.707351311+00:00'
+last_build_date_pdf: '2026-12-28T13:21:49.903433569+00:00'
 labels:
   - defn:derivadas-laterales
 references:

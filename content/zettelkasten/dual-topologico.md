@@ -19,6 +19,9 @@ backlinks:
   - ejer-adjunto-identidad
   - esp-bidual
   - lem-acotado-dual-imp-acotado
+  - lem-aprox-operador-dual-localizaciones-finitas
+  - lem-fn-lp-imp-operador-asociado-lq-dual
+  - lem-norma-localizaciones-disjuntas-dual-lp
   - lem-separacion-punto-conjunto-convexo-abierto
   - obs-carac-continuidad-operador-lineal-esp-banach-dual
   - operador-adjunto
@@ -27,6 +30,8 @@ backlinks:
   - prop-dual-l1-sucesiones-linfty-sucesiones
   - teo-carac-continuidad-operador-lineal-esp-banach
   - teo-carac-densidad-subespacio-dual
+  - teo-dual-lp
+  - teo-dual-lp-esp-medida-finito
   - teo-dual-separable-imp-separable
   - teo-esp-normado-separacion-punto-cero
   - teo-esp-normado-separacion-punto-subespacio-cerrado

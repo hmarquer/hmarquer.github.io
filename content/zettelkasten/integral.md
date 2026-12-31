@@ -20,6 +20,7 @@ backlinks:
   - integral-linea-compleja-longitud
   - lem-desigualdad-integral-norma-lp-debil
   - lem-dubois-reymond
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - lem-integrabilidad-uniforme-imp-acotacion-l1
   - longitud-camino
   - media-integral

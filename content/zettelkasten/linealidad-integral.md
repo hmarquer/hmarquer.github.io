@@ -15,6 +15,7 @@ backlinks:
   - lem-carac-cadena-markov
   - lem-esp-lp-vectorial
   - lem-esperanza-condicionada
+  - lem-fn-lp-imp-operador-asociado-lq-dual
   - obs-linealidad-esperanza
   - prop-esperanza-fn
   - teo-convergencia-dominada

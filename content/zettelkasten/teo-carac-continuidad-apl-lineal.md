@@ -15,6 +15,7 @@ references:
 backlinks:
   - lem-separacion-punto-conjunto-convexo-abierto
   - prop-apl-adjunta-lineal-continua-norma
+  - prop-apl-lineales-continuas-norma
   - prop-funcional-lineal-continuo-prod-interno
   - teo-esp-normado-separacion-punto-subespacio-cerrado
   - teo-esp-reflexivo-iff-dual-reflexivo

@@ -3,7 +3,7 @@ title: 'Cor fn convexa imp derivable salvo con numerable'
 filename: 'cor-fn-convexa-imp-derivable-salvo-con-numerable'
 created: '2026-12-27T17:03:34.750424277+00:00'
 last_edit_date: '2026-12-27T17:03:34.754550719+00:00'
-last_build_date_pdf: '2026-12-27T20:31:34.623428320+00:00'
+last_build_date_pdf: '2026-12-28T13:21:55.208709328+00:00'
 labels:
   - cor:fn-convexa-imp-derivable-salvo-con-numerable
 references:

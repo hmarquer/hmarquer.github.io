@@ -3,7 +3,7 @@ title: 'Media integral'
 filename: 'media-integral'
 created: '2026-11-04T13:46:04.131954036+00:00'
 last_edit_date: '2026-12-27T19:10:08.504204576+00:00'
-last_build_date_pdf: '2026-12-27T19:10:16.107309486+00:00'
+last_build_date_pdf: '2026-12-28T13:21:28.380641980+00:00'
 labels:
   - defn:media-integral
 references:

@@ -56,6 +56,7 @@ backlinks:
   - prop-desigualdad-triangular-inversa-norma
   - prop-dual-c0-l1-sucesiones
   - prop-dual-l1-sucesiones-linfty-sucesiones
+  - prop-esp-apl-lineales-continuas-vectorial
   - prop-esp-dual-banach
   - prop-funcional-lineal-continuo-prod-interno
   - prop-norma-continua
@@ -72,6 +73,7 @@ backlinks:
   - teo-densidad-induce-metrica
   - teo-dim-finita-imp-normas-equivalentes
   - teo-dual-separable-imp-separable
+  - teo-esp-apl-lineales-continuas-banach
   - teo-esp-lp-banach
   - teo-esp-normado-imp-bola-abierta-convexa
   - teo-esp-normado-separacion-punto-cero

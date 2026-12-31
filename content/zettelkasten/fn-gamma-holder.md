@@ -3,7 +3,7 @@ title: 'Función $\gamma$-Hölder'
 filename: 'fn-gamma-holder'
 created: '2026-09-14T13:08:41.870072574+00:00'
 last_edit_date: '2026-12-26T16:17:06.262094538+00:00'
-last_build_date_pdf: '2026-12-27T03:55:09.130503410+00:00'
+last_build_date_pdf: '2026-12-28T13:21:37.059607906+00:00'
 labels:
   - defn:fn-gamma-holder
 references:

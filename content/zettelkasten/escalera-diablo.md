@@ -3,7 +3,7 @@ title: 'La escalera del diablo'
 filename: 'escalera-diablo'
 created: '2026-12-27T00:17:05.390594295+00:00'
 last_edit_date: '2026-12-27T00:18:57.741344123+00:00'
-last_build_date_pdf: '2026-12-27T00:19:06.712727338+00:00'
+last_build_date_pdf: '2026-12-28T13:21:39.335330741+00:00'
 labels:
   - defn:escalera-diablo
   - eq:escalera-diablo-paso-k-explicita

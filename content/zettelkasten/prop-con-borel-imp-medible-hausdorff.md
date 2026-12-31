@@ -3,7 +3,7 @@ title: 'Todo conjunto de Borel es medible para la medida exterior de Hausdorff'
 filename: 'prop-con-borel-imp-medible-hausdorff'
 created: '2026-09-12T21:12:43.147557828+00:00'
 last_edit_date: '2026-12-24T13:21:15.900044342+00:00'
-last_build_date_pdf: '2026-12-24T13:21:24.027564731+00:00'
+last_build_date_pdf: '2026-12-28T13:21:17.241843509+00:00'
 labels:
   - prop:con-borel-imp-medible-hausdorff
 references:

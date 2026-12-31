@@ -3,7 +3,7 @@ title: 'Prop fn convexa imp lipschitz compacto'
 filename: 'prop-fn-convexa-imp-lipschitz-compacto'
 created: '2026-12-27T14:08:41.366995011+00:00'
 last_edit_date: '2026-12-27T14:08:41.370642421+00:00'
-last_build_date_pdf: '2026-12-27T14:13:53.809153170+00:00'
+last_build_date_pdf: '2026-12-28T13:21:01.886248583+00:00'
 labels:
   - prop:fn-convexa-imp-lipschitz-compacto
 references:

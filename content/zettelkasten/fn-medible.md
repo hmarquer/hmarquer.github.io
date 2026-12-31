@@ -28,6 +28,7 @@ backlinks:
   - integral
   - lem-aprox-fn-simple
   - lem-carac-cadena-markov
+  - lem-carac-dual-norma-lp-fn-simple
   - lem-comparacion-operador-maximal-bolas-centrado
   - lem-convergencia-uniforme-esp-finito-imp-lp
   - lem-convolucion
