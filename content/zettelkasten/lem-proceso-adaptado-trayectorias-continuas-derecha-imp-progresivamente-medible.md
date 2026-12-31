@@ -24,9 +24,9 @@ tags:
 ![[lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado-progresivamente-medible](./proceso-estocastico-adaptado-progresivamente-medible.md)
-- [proceso-estocastico-adaptado-tiempo-continuo](./proceso-estocastico-adaptado-tiempo-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Fn continua derecha](fn-continua-derecha)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico adaptado progresivamente medible](proceso-estocastico-adaptado-progresivamente-medible)
+- [Proceso estocastico adaptado tiempo continuo](proceso-estocastico-adaptado-tiempo-continuo)
 

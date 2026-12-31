@@ -18,7 +18,7 @@ backlinks:
 ![[teo-con-convexo-rn-imp-hiperplano-soporte.pdf]]
 
 ## Referencias
-- [con-cerrado](./con-cerrado.md)
-- [con-convexo](./con-convexo.md)
-- [frontera](./frontera.md)
+- [Conjunto cerrado](con-cerrado)
+- [Conjunto convexo](con-convexo)
+- [Frontera](frontera)
 

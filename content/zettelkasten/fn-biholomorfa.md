@@ -17,5 +17,5 @@ backlinks:
 ![[fn-biholomorfa.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Función holomorfa](fn-holomorfa)
 

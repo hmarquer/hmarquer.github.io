@@ -21,6 +21,6 @@ tags:
 ![[isomorfismo-ralgebras.pdf]]
 
 ## Referencias
-- [algebra](./algebra.md)
-- [morfismo-ralgebras](./morfismo-ralgebras.md)
+- [Álgebra](algebra)
+- [Morfismo de $R$-álgebras](morfismo-ralgebras)
 

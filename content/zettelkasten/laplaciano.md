@@ -35,5 +35,5 @@ tags:
 ![[laplaciano.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
 

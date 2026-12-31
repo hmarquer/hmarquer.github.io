@@ -22,9 +22,9 @@ tags:
 ![[cor-formula-esperanza.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [fn-integrable](./fn-integrable.md)
-- [medida-inducida](./medida-inducida.md)
-- [prop-esperanza-fn](./prop-esperanza-fn.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Esperanza](esperanza)
+- [Función integrable](fn-integrable)
+- [Medida inducida](medida-inducida)
+- [Esperanza de una función de una variable aleatoria](prop-esperanza-fn)
+- [Variable aleatoria](var-aleatoria)
 

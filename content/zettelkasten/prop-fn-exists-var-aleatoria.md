@@ -20,7 +20,7 @@ tags:
 ![[prop-fn-exists-var-aleatoria.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [prop-fn-distribucion-var-aleatoria](./prop-fn-distribucion-var-aleatoria.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Propiedades de la función de distribución](prop-fn-distribucion-var-aleatoria)
+- [Variable aleatoria](var-aleatoria)
 

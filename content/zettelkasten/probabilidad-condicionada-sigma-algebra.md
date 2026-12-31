@@ -21,7 +21,7 @@ backlinks:
 ![[probabilidad-condicionada-sigma-algebra.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [probabilidad-condicionada-sigma-algebra](./probabilidad-condicionada-sigma-algebra.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Probabilidad condicionada a una $\sigma$-álgebra](probabilidad-condicionada-sigma-algebra)
+- [$\sigma$-álgebra](sigma-algebra)
 

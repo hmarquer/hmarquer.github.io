@@ -24,11 +24,11 @@ tags:
 ![[teo-central-limite.pdf]]
 
 ## Referencias
-- [convergencia-distribucion](./convergencia-distribucion.md)
-- [esp-lp](./esp-lp.md)
-- [esperanza](./esperanza.md)
-- [fn-distribucion-var-aleatoria](./fn-distribucion-var-aleatoria.md)
-- [igualdad-distribucion](./igualdad-distribucion.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [varianza](./varianza.md)
+- [Convergencia en distribución](convergencia-distribucion)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Esperanza](esperanza)
+- [Función de distribución](fn-distribucion-var-aleatoria)
+- [Igualdad distribución](igualdad-distribucion)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [Varianza](varianza)
 

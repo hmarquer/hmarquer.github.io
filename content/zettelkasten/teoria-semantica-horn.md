@@ -23,8 +23,8 @@ tags:
 ![[teoria-semantica-horn.pdf]]
 
 ## Referencias
-- [axiomatizacion-teoria-semantica](./axiomatizacion-teoria-semantica.md)
-- [enunciado](./enunciado.md)
-- [formula-horn](./formula-horn.md)
-- [teoria-semantica](./teoria-semantica.md)
+- [Axiomatización de una teoría](axiomatizacion-teoria-semantica)
+- [Enunciado](enunciado)
+- [Fórmula de Horn](formula-horn)
+- [Teoría semántica](teoria-semantica)
 

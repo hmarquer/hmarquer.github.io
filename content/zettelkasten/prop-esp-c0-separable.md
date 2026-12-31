@@ -19,6 +19,6 @@ tags:
 ![[prop-esp-c0-separable.pdf]]
 
 ## Referencias
-- [esp-c0](./esp-c0.md)
-- [esp-separable](./esp-separable.md)
+- [Espacio c0](esp-c0)
+- [Espacio separable](esp-separable)
 

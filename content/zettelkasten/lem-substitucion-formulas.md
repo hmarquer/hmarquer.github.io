@@ -27,14 +27,14 @@ tags:
 ![[lem-substitucion-formulas.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [aparicion-variable-simple-formula-libre-ligada](./aparicion-variable-simple-formula-libre-ligada.md)
-- [complejidad](./complejidad.md)
-- [formula](./formula.md)
-- [lem-substitucion-terminos](./lem-substitucion-terminos.md)
-- [substitucion-formulas](./substitucion-formulas.md)
-- [termino](./termino.md)
-- [variable-simple-formula-libre-ligada](./variable-simple-formula-libre-ligada.md)
-- [variable-simple-termino-real-ficticia](./variable-simple-termino-real-ficticia.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Tipo de aparición de variable simple en fórmula: libre o ligada](aparicion-variable-simple-formula-libre-ligada)
+- [Complejidad](complejidad)
+- [Fórmula](formula)
+- [Lema de substitución en términos](lem-substitucion-terminos)
+- [Substitución en fórmulas](substitucion-formulas)
+- [Término](termino)
+- [Variable simple formula libre ligada](variable-simple-formula-libre-ligada)
+- [Tipo de variable simple en un término: real o ficticia](variable-simple-termino-real-ficticia)
+- [Variables](variables)
 

@@ -28,8 +28,8 @@ tags:
 ![[medida-inducida.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [medida](./medida.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio medible](esp-medible)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Medida](medida)
+- [Variable aleatoria](var-aleatoria)
 

@@ -20,5 +20,5 @@ tags:
 ![[estado-accesible-cadena-markov.pdf]]
 
 ## Referencias
-- [tiempo-retorno-cadena-markov](./tiempo-retorno-cadena-markov.md)
+- [Tiempo retorno a un estado en una cadena de Markov](tiempo-retorno-cadena-markov)
 

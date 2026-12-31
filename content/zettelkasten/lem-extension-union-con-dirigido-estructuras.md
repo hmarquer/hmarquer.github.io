@@ -20,7 +20,7 @@ tags:
 ![[lem-extension-union-con-dirigido-estructuras.pdf]]
 
 ## Referencias
-- [con-dirigido](./con-dirigido.md)
-- [estructura](./estructura.md)
-- [subestructura](./subestructura.md)
+- [Conjunto dirigido](con-dirigido)
+- [Estructura](estructura)
+- [Subestructura](subestructura)
 

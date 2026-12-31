@@ -24,7 +24,7 @@ tags:
 ![[esp-polaco.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-completamente-metrizable](./esp-topologico-completamente-metrizable.md)
-- [esp-topologico-separable](./esp-topologico-separable.md)
+- [Espacio topológico](esp-topologico)
+- [Espacio topológico completamente metrizable](esp-topologico-completamente-metrizable)
+- [Espacio topológico separable](esp-topologico-separable)
 

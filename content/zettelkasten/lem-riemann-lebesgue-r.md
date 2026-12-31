@@ -20,7 +20,7 @@ tags:
 ![[lem-riemann-lebesgue-r.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [lem-convergencia-lp-traslacion](./lem-convergencia-lp-traslacion.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [La traslación converge en $L^p$ a la función original](lem-convergencia-lp-traslacion)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
 

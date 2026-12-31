@@ -24,8 +24,6 @@ backlinks:
   - teo-carac-densidad-subespacio-dual
   - teo-compleccion-esp-metrico
   - teo-convergencia-operadores-maximal-tipo-debil
-  - teo-diferenciacion-lebesgue-rn
-  - teo-fn-continua-soporte-compacto-denso-lp
   - teo-fn-suave-soporte-compacto-denso-lp
 projects:
   - 4-teoria-descriptiva-de-conjuntos
@@ -39,6 +37,6 @@ tags:
 ![[con-denso.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [esp-topologico](./esp-topologico.md)
+- [Clausura](clausura)
+- [Espacio topológico](esp-topologico)
 

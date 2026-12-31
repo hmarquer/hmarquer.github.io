@@ -23,10 +23,10 @@ tags:
 ![[teo-dual-lp.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [lem-fn-lp-imp-operador-asociado-lq-dual](./lem-fn-lp-imp-operador-asociado-lq-dual.md)
-- [teo-esp-lp-banach](./teo-esp-lp-banach.md)
+- [Dual topológico](dual-topologico)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Exponente conjugado](exponente-conjugado)
+- [Toda función $L^p$ induce un operador en el dual de $L^q$](lem-fn-lp-imp-operador-asociado-lq-dual)
+- [Todo espacio $\mathcal{L}^p$ es de Banach](teo-esp-lp-banach)
 

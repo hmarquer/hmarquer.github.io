@@ -21,6 +21,6 @@ tags:
 ![[cor-extension-entera-dim-krull-igualdad.pdf]]
 
 ## Referencias
-- [dim-krull](./dim-krull.md)
-- [extension-anillos-entera](./extension-anillos-entera.md)
+- [Dimensión de Krull](dim-krull)
+- [Extensión de anillos entera](extension-anillos-entera)
 

@@ -23,8 +23,8 @@ tags:
 ![[teo-banach-alaoglu.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [lem-carac-continuidad-topologia-inicial](./lem-carac-continuidad-topologia-inicial.md)
-- [norma](./norma.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
+- [Compacidad](compacidad)
+- [Caracterización de continuidad para la topología inicial](lem-carac-continuidad-topologia-inicial)
+- [Norma](norma)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
 

@@ -22,7 +22,7 @@ tags:
 ![[mindependencia-sigma-algebras.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [mindependencia-sucesos](./mindependencia-sucesos.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Independencia de más de dos sucesos](mindependencia-sucesos)
+- [$\sigma$-álgebra](sigma-algebra)
 

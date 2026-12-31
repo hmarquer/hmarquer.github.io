@@ -36,8 +36,8 @@ tags:
 ![[desigualdad-holder.pdf]]
 
 ## Referencias
-- [desigualdad-young](./desigualdad-young.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [norma-lp](./norma-lp.md)
+- [Desigualdad de Young](desigualdad-young)
+- [Exponente conjugado](exponente-conjugado)
+- [Linealidad de la integral](linealidad-integral)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

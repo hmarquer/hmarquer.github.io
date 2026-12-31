@@ -19,6 +19,6 @@ tags:
 ![[cor-producto-modelos-teoria-horn.pdf]]
 
 ## Referencias
-- [modelo](./modelo.md)
-- [teoria-semantica-horn](./teoria-semantica-horn.md)
+- [Modelo](modelo)
+- [Teoria horn](teoria-semantica-horn)
 

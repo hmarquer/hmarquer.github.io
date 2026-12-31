@@ -31,6 +31,6 @@ tags:
 ![[extension-anillos.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [morfismo-anillos](./morfismo-anillos.md)
+- [Anillo](anillo)
+- [Morfismo de anillos](morfismo-anillos)
 

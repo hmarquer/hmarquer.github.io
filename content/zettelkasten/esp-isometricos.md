@@ -21,6 +21,6 @@ tags:
 ![[esp-isometricos.pdf]]
 
 ## Referencias
-- [esp-metrico](./esp-metrico.md)
-- [isometria](./isometria.md)
+- [Espacio métrico](esp-metrico)
+- [Isometría](isometria)
 

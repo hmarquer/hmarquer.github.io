@@ -27,10 +27,10 @@ tags:
 ![[proceso-estocastico-adaptado-progresivamente-medible.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-medible](./fn-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado-tiempo-continuo](./proceso-estocastico-adaptado-tiempo-continuo.md)
-- [sigma-algebra-borel](./sigma-algebra-borel.md)
-- [sigma-algebra-producto](./sigma-algebra-producto.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Función medible](fn-medible)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico adaptado tiempo continuo](proceso-estocastico-adaptado-tiempo-continuo)
+- [$\sigma$-álgebra de Borel](sigma-algebra-borel)
+- [$\sigma$-álgebra producto](sigma-algebra-producto)
 

@@ -21,6 +21,6 @@ tags:
 ![[con-segunda-categoria.pdf]]
 
 ## Referencias
-- [con-primera-categoria](./con-primera-categoria.md)
-- [esp-topologico](./esp-topologico.md)
+- [Conjunto de primera categoría](con-primera-categoria)
+- [Espacio topológico](esp-topologico)
 

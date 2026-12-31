@@ -19,6 +19,6 @@ tags:
 ![[lem-derivada-prod-finito-blaschke-no-nula-toro.pdf]]
 
 ## Referencias
-- [lem-derivada-logaritmica-prod-finito-blaschke](./lem-derivada-logaritmica-prod-finito-blaschke.md)
-- [producto-finito-blaschke](./producto-finito-blaschke.md)
+- [Derivada logarítmica de un producto finito de Blaschke](lem-derivada-logaritmica-prod-finito-blaschke)
+- [Producto finito de Blaschke](producto-finito-blaschke)
 

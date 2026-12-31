@@ -28,10 +28,10 @@ tags:
 ![[lem-cuerpo-iff-ideales-triviales.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [cuerpo](./cuerpo.md)
-- [ideal](./ideal.md)
-- [ideal-generado](./ideal-generado.md)
-- [lem-ideal-generado](./lem-ideal-generado.md)
-- [lem-ideal-total](./lem-ideal-total.md)
+- [Anillo](anillo)
+- [Cuerpo](cuerpo)
+- [Ideal](ideal)
+- [Ideal generado](ideal-generado)
+- [Lem ideal generado](lem-ideal-generado)
+- [Lem ideal total](lem-ideal-total)
 

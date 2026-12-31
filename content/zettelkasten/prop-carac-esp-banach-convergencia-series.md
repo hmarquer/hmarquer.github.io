@@ -22,9 +22,9 @@ tags:
 ![[prop-carac-esp-banach-convergencia-series.pdf]]
 
 ## Referencias
-- [convergencia-absoluta-serie](./convergencia-absoluta-serie.md)
-- [convergencia-serie](./convergencia-serie.md)
-- [esp-banach](./esp-banach.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [Convergencia absoluta serie](convergencia-absoluta-serie)
+- [Convergencia-serie](convergencia-serie)
+- [Espacio de Banach](esp-banach)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
 

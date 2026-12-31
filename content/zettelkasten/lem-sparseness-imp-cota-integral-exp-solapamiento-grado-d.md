@@ -20,5 +20,5 @@ tags:
 ![[lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d.pdf]]
 
 ## Referencias
-- [lem-sparseness-imp-cota-medida-con-nivel-exp](./lem-sparseness-imp-cota-medida-con-nivel-exp.md)
+- [Lem propiedad p1 imp cota medida con nivel exp](lem-sparseness-imp-cota-medida-con-nivel-exp)
 

@@ -22,9 +22,9 @@ tags:
 ![[prop-con-borel-imp-medible-hausdorff.pdf]]
 
 ## Referencias
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
-- [prop-medida-exterior-hausdorff-metrica](./prop-medida-exterior-hausdorff-metrica.md)
-- [prop-sigma-algebra-caratheodory](./prop-sigma-algebra-caratheodory.md)
-- [sigma-algebra-borel](./sigma-algebra-borel.md)
-- [teo-medibilidad-borel-medida-exterior-metrica](./teo-medibilidad-borel-medida-exterior-metrica.md)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
+- [La medida exterior de Hausdorff es métrica](prop-medida-exterior-hausdorff-metrica)
+- [Prop sigma algebra caratheodory](prop-sigma-algebra-caratheodory)
+- [$\sigma$-álgebra de Borel](sigma-algebra-borel)
+- [Teorema de medibilidad de Borel para medidas exteriores métricas](teo-medibilidad-borel-medida-exterior-metrica)
 

@@ -30,11 +30,11 @@ tags:
 ![[prop-con-algebraico-afin-ideal.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [cuerpo](./cuerpo.md)
-- [esp-afin](./esp-afin.md)
-- [ideal](./ideal.md)
-- [lem-con-ceros-ideal-generado](./lem-con-ceros-ideal-generado.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Cuerpo](cuerpo)
+- [Espacio afín](esp-afin)
+- [Ideal](ideal)
+- [El conjunto de ceros de una familia de polinomios es igual al conjunto de ceros del ideal que genera](lem-con-ceros-ideal-generado)
 

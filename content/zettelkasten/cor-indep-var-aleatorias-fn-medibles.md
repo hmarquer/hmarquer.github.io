@@ -24,8 +24,8 @@ tags:
 ![[cor-indep-var-aleatorias-fn-medibles.pdf]]
 
 ## Referencias
-- [ejer-var-aleatorias-prod-suma](./ejer-var-aleatorias-prod-suma.md)
-- [fn-medible](./fn-medible.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [vec-aleatorio](./vec-aleatorio.md)
+- [Ejer var aleatorias prod suma](ejer-var-aleatorias-prod-suma)
+- [Función medible](fn-medible)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [Vector aleatorio](vec-aleatorio)
 

@@ -29,13 +29,13 @@ tags:
 ![[prop-estructura-diferenciable-inducida-homeomorfismo.pdf]]
 
 ## Referencias
-- [atlas](./atlas.md)
-- [atlas-diferenciable](./atlas-diferenciable.md)
-- [c-infty-compatibilidad](./c-infty-compatibilidad.md)
-- [carta](./carta.md)
-- [esp-topologico](./esp-topologico.md)
-- [estructura-diferenciable](./estructura-diferenciable.md)
-- [homeomorfismo](./homeomorfismo.md)
-- [teo-existencia-unicidad-estructura-diferenciable](./teo-existencia-unicidad-estructura-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Atlas](atlas)
+- [Atlas diferenciable](atlas-diferenciable)
+- [Compatibilidad $\mathcal{C}^\infty$ entre cartas](c-infty-compatibilidad)
+- [Carta](carta)
+- [Espacio topológico](esp-topologico)
+- [Estructura diferenciable](estructura-diferenciable)
+- [Homeomorfismo](homeomorfismo)
+- [Teorema de existencia y unicidad de una estructura diferenciable](teo-existencia-unicidad-estructura-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
 

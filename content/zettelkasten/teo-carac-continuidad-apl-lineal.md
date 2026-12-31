@@ -32,9 +32,9 @@ tags:
 ![[teo-carac-continuidad-apl-lineal.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [continuidad-uniforme](./continuidad-uniforme.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Continuidad uniforme](continuidad-uniforme)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
 

@@ -22,7 +22,7 @@ tags:
 ![[lem-carac-precompacidad-subsucesion-esp-metrico.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-metrico](./esp-metrico.md)
-- [precompacidad](./precompacidad.md)
+- [Convergencia](convergencia)
+- [Espacio métrico](esp-metrico)
+- [Precompacidad](precompacidad)
 

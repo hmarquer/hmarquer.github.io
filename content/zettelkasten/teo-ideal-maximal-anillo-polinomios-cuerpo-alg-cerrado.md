@@ -25,10 +25,10 @@ tags:
 ![[teo-ideal-maximal-anillo-polinomios-cuerpo-alg-cerrado.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [cuerpo](./cuerpo.md)
-- [cuerpo-algebraicamente-cerrado](./cuerpo-algebraicamente-cerrado.md)
-- [ideal-generado](./ideal-generado.md)
-- [ideal-maximal](./ideal-maximal.md)
-- [lem-normalizacion-noether](./lem-normalizacion-noether.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Cuerpo](cuerpo)
+- [Cuerpo algebraicamente cerrado](cuerpo-algebraicamente-cerrado)
+- [Ideal generado](ideal-generado)
+- [Ideal maximal](ideal-maximal)
+- [Lema de normalización de Noether](lem-normalizacion-noether)
 

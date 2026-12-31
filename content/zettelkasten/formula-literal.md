@@ -23,6 +23,6 @@ tags:
 ![[formula-literal.pdf]]
 
 ## Referencias
-- [formula](./formula.md)
-- [formula-atomica](./formula-atomica.md)
+- [Fórmula](formula)
+- [Fórmula atómica](formula-atomica)
 

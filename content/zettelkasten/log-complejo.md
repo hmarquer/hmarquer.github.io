@@ -23,6 +23,6 @@ tags:
 ![[log-complejo.pdf]]
 
 ## Referencias
-- [num-complejo-arg](./num-complejo-arg.md)
-- [num-complejos](./num-complejos.md)
+- [Argumento de un número complejo](num-complejo-arg)
+- [Números complejos](num-complejos)
 

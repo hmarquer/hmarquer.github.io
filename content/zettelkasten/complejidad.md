@@ -36,7 +36,7 @@ tags:
 ![[complejidad.pdf]]
 
 ## Referencias
-- [formula](./formula.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [termino](./termino.md)
+- [Fórmula](formula)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Término](termino)
 

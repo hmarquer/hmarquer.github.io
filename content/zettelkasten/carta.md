@@ -32,6 +32,6 @@ tags:
 ![[carta.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [homeomorfismo](./homeomorfismo.md)
+- [Espacio topológico](esp-topologico)
+- [Homeomorfismo](homeomorfismo)
 

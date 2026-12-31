@@ -24,8 +24,8 @@ tags:
 ![[prop-fn-convexa-imp-continua-interior.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-convexa](./fn-convexa.md)
-- [interior-con](./interior-con.md)
-- [prop-carac-fn-convexa](./prop-carac-fn-convexa.md)
+- [Continuidad](continuidad)
+- [Función convexa](fn-convexa)
+- [Interior con](interior-con)
+- [Caracterizaciones de una función convexa](prop-carac-fn-convexa)
 

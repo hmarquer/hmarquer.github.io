@@ -18,9 +18,9 @@ references:
 ![[prop-segundo-numerable-imp-lindelof.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [cubrimiento](./cubrimiento.md)
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-lindelof](./esp-topologico-lindelof.md)
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
+- [Base de una topología](base-topologia)
+- [Cubrimiento](cubrimiento)
+- [Espacio topológico](esp-topologico)
+- [Espacio topológico de Lindelöf](esp-topologico-lindelof)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
 

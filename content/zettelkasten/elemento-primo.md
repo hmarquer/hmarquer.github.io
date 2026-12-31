@@ -22,6 +22,6 @@ tags:
 ![[elemento-primo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [elemento-unidad](./elemento-unidad.md)
+- [Anillo](anillo)
+- [Elemento unidad](elemento-unidad)
 

@@ -24,7 +24,7 @@ tags:
 ![[sigma-algebra-tiempo-parada-continuo.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [$\sigma$-álgebra](sigma-algebra)
+- [Tiempo parada continuo](tiempo-parada-continuo)
 

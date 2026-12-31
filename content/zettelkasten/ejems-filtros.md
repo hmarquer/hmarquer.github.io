@@ -20,7 +20,7 @@ tags:
 ![[ejems-filtros.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [esp-topologico](./esp-topologico.md)
-- [filtro](./filtro.md)
+- [Espacio de medida](esp-medida)
+- [Espacio topológico](esp-topologico)
+- [Filtro](filtro)
 

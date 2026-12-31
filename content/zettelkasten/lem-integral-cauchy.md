@@ -21,8 +21,8 @@ tags:
 ![[lem-integral-cauchy.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [continuidad](./continuidad.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Camino](camino)
+- [Continuidad](continuidad)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
 

@@ -29,7 +29,7 @@ tags:
 ![[inmersion-estructuras.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [inclusion-estructuras](./inclusion-estructuras.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
+- [Estructura](estructura)
+- [Inclusión de estructuras](inclusion-estructuras)
+- [Lenguaje primer orden](lenguaje-primer-orden)
 

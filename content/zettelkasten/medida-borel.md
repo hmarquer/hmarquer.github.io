@@ -20,8 +20,8 @@ backlinks:
 ![[medida-borel.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [medida](./medida.md)
-- [prop-sigma-algebra-generada](./prop-sigma-algebra-generada.md)
-- [sigma-algebra-borel](./sigma-algebra-borel.md)
+- [Espacio topológico](esp-topologico)
+- [Medida](medida)
+- [Expresión de la $\sigma$-álgebra generada](prop-sigma-algebra-generada)
+- [$\sigma$-álgebra de Borel](sigma-algebra-borel)
 

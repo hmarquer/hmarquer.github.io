@@ -34,5 +34,5 @@ tags:
 ![[ejem-rotacion-disco-unidad.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
 

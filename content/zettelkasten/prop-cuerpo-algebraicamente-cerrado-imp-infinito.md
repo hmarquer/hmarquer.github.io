@@ -19,6 +19,6 @@ tags:
 ![[prop-cuerpo-algebraicamente-cerrado-imp-infinito.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [cuerpo-algebraicamente-cerrado](./cuerpo-algebraicamente-cerrado.md)
+- [Cuerpo](cuerpo)
+- [Cuerpo algebraicamente cerrado](cuerpo-algebraicamente-cerrado)
 

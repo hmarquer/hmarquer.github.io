@@ -23,6 +23,6 @@ tags:
 ![[morfismo-con-algebraicos-afines-dominante.pdf]]
 
 ## Referencias
-- [clausura-zariski](./clausura-zariski.md)
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
+- [Clausura de Zariski](clausura-zariski)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
 

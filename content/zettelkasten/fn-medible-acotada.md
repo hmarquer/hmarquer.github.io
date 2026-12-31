@@ -20,8 +20,8 @@ backlinks:
 ![[fn-medible-acotada.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [fn-acotada](./fn-acotada.md)
-- [fn-medible](./fn-medible.md)
-- [metrica](./metrica.md)
+- [Espacio medible](esp-medible)
+- [Función acotada](fn-acotada)
+- [Función medible](fn-medible)
+- [Métrica](metrica)
 

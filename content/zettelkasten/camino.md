@@ -44,6 +44,6 @@ tags:
 ![[camino.pdf]]
 
 ## Referencias
-- [curva-topologica](./curva-topologica.md)
-- [fn-clase-ck](./fn-clase-ck.md)
+- [Curva topológica](curva-topologica)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
 

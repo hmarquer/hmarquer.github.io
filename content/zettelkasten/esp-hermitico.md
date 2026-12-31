@@ -16,7 +16,7 @@ references:
 ![[esp-hermitico.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [num-complejos](./num-complejos.md)
-- [prod-hermitico](./prod-hermitico.md)
+- [Espacio vectorial](esp-vectorial)
+- [Números complejos](num-complejos)
+- [Producto hermítico](prod-hermitico)
 

@@ -14,5 +14,5 @@ references:
 ![[teo-formula-dalembert.pdf]]
 
 ## Referencias
-- [ecu-ondas-dim1](./ecu-ondas-dim1.md)
+- [Ecuación de ondas en dimensión $1$](ecu-ondas-dim1)
 

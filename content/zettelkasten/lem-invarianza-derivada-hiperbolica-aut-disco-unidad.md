@@ -24,8 +24,8 @@ tags:
 ![[lem-invarianza-derivada-hiperbolica-aut-disco-unidad.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-schwarz-pick](./teo-schwarz-pick.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de Schwarz-Pick](teo-schwarz-pick)
 

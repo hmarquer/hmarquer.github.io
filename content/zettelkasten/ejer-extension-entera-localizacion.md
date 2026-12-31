@@ -21,8 +21,8 @@ tags:
 ![[ejer-extension-entera-localizacion.pdf]]
 
 ## Referencias
-- [extension-anillos](./extension-anillos.md)
-- [extension-anillos-entera](./extension-anillos-entera.md)
-- [parte-multiplicativa-anillo](./parte-multiplicativa-anillo.md)
-- [prop-localizacion-anillo](./prop-localizacion-anillo.md)
+- [Extensión de anillos](extension-anillos)
+- [Extensión de anillos entera](extension-anillos-entera)
+- [Parte multiplicativa de un anillo](parte-multiplicativa-anillo)
+- [Prop localizacion anillo](prop-localizacion-anillo)
 

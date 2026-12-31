@@ -23,5 +23,5 @@ tags:
 ![[propiedad-escasez-p1.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
+- [Espacio de medida](esp-medida)
 

@@ -23,7 +23,7 @@ tags:
 ![[lem-linealidad-esperanza-condicional.pdf]]
 
 ## Referencias
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-integrable](./fn-integrable.md)
-- [obs-linealidad-esperanza](./obs-linealidad-esperanza.md)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función integrable](fn-integrable)
+- [Linealidad de la esperanza](obs-linealidad-esperanza)
 

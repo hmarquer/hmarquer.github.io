@@ -20,5 +20,5 @@ tags:
 ![[estado-recurrente-cadena-markov.pdf]]
 
 ## Referencias
-- [num-visitas-cadena-markov](./num-visitas-cadena-markov.md)
+- [Número de visitas a un estado en una cadena de Markov](num-visitas-cadena-markov)
 

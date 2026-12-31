@@ -22,7 +22,7 @@ tags:
 ![[lem-carac-continuidad-topologia-inicial.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
-- [topologia-inicial](./topologia-inicial.md)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
+- [Topología inicial](topologia-inicial)
 

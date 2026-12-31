@@ -21,6 +21,6 @@ tags:
 ![[prop-orden-total-num-complejos.pdf]]
 
 ## Referencias
-- [num-complejos](./num-complejos.md)
-- [relacion-orden](./relacion-orden.md)
+- [Números complejos](num-complejos)
+- [Relación de orden](relacion-orden)
 

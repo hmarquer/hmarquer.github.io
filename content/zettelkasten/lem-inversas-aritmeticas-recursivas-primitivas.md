@@ -19,6 +19,6 @@ tags:
 ![[lem-inversas-aritmeticas-recursivas-primitivas.pdf]]
 
 ## Referencias
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
-- [lem-minimizacion-acotada-recursiva-primitiva](./lem-minimizacion-acotada-recursiva-primitiva.md)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
+- [Lema de minimización acotada](lem-minimizacion-acotada-recursiva-primitiva)
 

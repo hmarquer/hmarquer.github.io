@@ -22,9 +22,9 @@ tags:
 ![[cor-fn-convexa-imp-derivable-salvo-con-numerable.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [derivadas-laterales](./derivadas-laterales.md)
-- [fn-convexa](./fn-convexa.md)
-- [fn-derivable](./fn-derivable.md)
-- [prop-fn-convexa-derivadas-laterales](./prop-fn-convexa-derivadas-laterales.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Derivadas laterales](derivadas-laterales)
+- [Función convexa](fn-convexa)
+- [Función derivable](fn-derivable)
+- [Prop fn convexa derivadas laterales](prop-fn-convexa-derivadas-laterales)
 

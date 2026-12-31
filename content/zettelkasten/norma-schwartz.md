@@ -22,6 +22,6 @@ tags:
 ![[norma-schwartz.pdf]]
 
 ## Referencias
-- [clase-schwartz](./clase-schwartz.md)
-- [relacion-orden](./relacion-orden.md)
+- [Clase schwartz](clase-schwartz)
+- [Relación de orden](relacion-orden)
 

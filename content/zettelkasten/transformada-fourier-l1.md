@@ -32,5 +32,5 @@ tags:
 ![[transformada-fourier-l1.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
 

@@ -21,8 +21,8 @@ tags:
 ![[prop-esperanza-condicionada-sigma-algebras-anidadas.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [lem-esperanza-condicionada](./lem-esperanza-condicionada.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Propiedades de la esperanza condicionada](lem-esperanza-condicionada)
+- [$\sigma$-álgebra](sigma-algebra)
 

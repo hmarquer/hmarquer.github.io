@@ -16,5 +16,5 @@ backlinks:
 ![[num-enteros.pdf]]
 
 ## Referencias
-- [num-naturales](./num-naturales.md)
+- [Números naturales](num-naturales)
 

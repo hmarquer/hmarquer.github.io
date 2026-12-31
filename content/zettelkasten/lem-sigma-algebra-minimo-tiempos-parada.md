@@ -21,8 +21,8 @@ tags:
 ![[lem-sigma-algebra-minimo-tiempos-parada.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas](./lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas.md)
-- [sigma-algebra-tiempo-parada-continuo](./sigma-algebra-tiempo-parada-continuo.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Lem tiempos parada ordenados imp sigma algebras encajadas](lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas)
+- [Sigma algebra tiempo parada continuo](sigma-algebra-tiempo-parada-continuo)
+- [Tiempo parada continuo](tiempo-parada-continuo)
 

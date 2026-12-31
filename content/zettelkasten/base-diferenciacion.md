@@ -19,6 +19,6 @@ tags:
 ![[base-diferenciacion.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-medida](./esp-medida.md)
+- [Convergencia](convergencia)
+- [Espacio de medida](esp-medida)
 

@@ -58,7 +58,7 @@ tags:
 ![[fn-integrable.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
 

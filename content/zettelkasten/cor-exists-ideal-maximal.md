@@ -22,7 +22,7 @@ tags:
 ![[cor-exists-ideal-maximal.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal-maximal](./ideal-maximal.md)
-- [teo-ideal-imp-exists-ideal-maximal-contiene](./teo-ideal-imp-exists-ideal-maximal-contiene.md)
+- [Anillo](anillo)
+- [Ideal maximal](ideal-maximal)
+- [Todo ideal propio está contenido en un ideal maximal](teo-ideal-imp-exists-ideal-maximal-contiene)
 

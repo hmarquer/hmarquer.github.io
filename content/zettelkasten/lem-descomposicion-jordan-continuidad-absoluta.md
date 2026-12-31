@@ -18,9 +18,9 @@ references:
 ![[lem-descomposicion-jordan-continuidad-absoluta.pdf]]
 
 ## Referencias
-- [continuidad-absoluta](./continuidad-absoluta.md)
-- [esp-medible](./esp-medible.md)
-- [medida](./medida.md)
-- [medida-signo](./medida-signo.md)
-- [teo-descomposicion-hahn-jordan](./teo-descomposicion-hahn-jordan.md)
+- [Continuidad absoluta](continuidad-absoluta)
+- [Espacio medible](esp-medible)
+- [Medida](medida)
+- [Medida con signo](medida-signo)
+- [Teorema de descomposición de Hahn y Jordan](teo-descomposicion-hahn-jordan)
 

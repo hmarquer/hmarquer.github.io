@@ -23,6 +23,6 @@ tags:
 ![[difeomorfismo-local.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [difeomorfismo](./difeomorfismo.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Difeomorfismo](difeomorfismo)
 

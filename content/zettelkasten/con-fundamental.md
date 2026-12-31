@@ -21,6 +21,6 @@ tags:
 ![[con-fundamental.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [esp-prehilbert](./esp-prehilbert.md)
+- [Clausura](clausura)
+- [Espacio prehilbert](esp-prehilbert)
 

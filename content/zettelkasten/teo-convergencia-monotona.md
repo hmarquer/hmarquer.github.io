@@ -38,7 +38,7 @@ tags:
 ![[teo-convergencia-monotona.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [medida](./medida.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Medida](medida)
 

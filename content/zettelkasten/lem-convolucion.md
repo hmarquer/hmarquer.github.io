@@ -25,9 +25,9 @@ tags:
 ![[lem-convolucion.pdf]]
 
 ## Referencias
-- [convolucion](./convolucion.md)
-- [fn-medible](./fn-medible.md)
-- [soporte-cerrado](./soporte-cerrado.md)
-- [teo-fubini](./teo-fubini.md)
-- [traslacion](./traslacion.md)
+- [Convolución de dos funciones](convolucion)
+- [Función medible](fn-medible)
+- [Soporte cerrado](soporte-cerrado)
+- [Teorema de Fubini](teo-fubini)
+- [Traslación](traslacion)
 

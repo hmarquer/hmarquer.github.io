@@ -29,7 +29,7 @@ tags:
 ![[lem-seleccion-cordoba-fefferman-bilateral.pdf]]
 
 ## Referencias
-- [lem-seleccion-cordoba-fefferman](./lem-seleccion-cordoba-fefferman.md)
-- [propiedad-escasez-bilateral-p2](./propiedad-escasez-bilateral-p2.md)
-- [propiedad-escasez-p1](./propiedad-escasez-p1.md)
+- [Algoritmo de selección de Córdoba--Fefferman](lem-seleccion-cordoba-fefferman)
+- [Propiedad escasez bilateral p2](propiedad-escasez-bilateral-p2)
+- [Propiedad escasez p1](propiedad-escasez-p1)
 

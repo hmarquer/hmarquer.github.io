@@ -27,6 +27,6 @@ tags:
 ![[con-algebraico-afin-irreducible.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [esp-afin](./esp-afin.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Espacio afín](esp-afin)
 

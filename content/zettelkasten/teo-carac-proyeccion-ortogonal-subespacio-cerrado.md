@@ -26,9 +26,9 @@ tags:
 ![[teo-carac-proyeccion-ortogonal-subespacio-cerrado.pdf]]
 
 ## Referencias
-- [esp-hilbert](./esp-hilbert.md)
-- [ortogonalidad](./ortogonalidad.md)
-- [prop-carac-proyeccion-ortogonal-convexo-cerrado](./prop-carac-proyeccion-ortogonal-convexo-cerrado.md)
-- [prop-proyeccion-ortogonal-convexo-cerrado](./prop-proyeccion-ortogonal-convexo-cerrado.md)
-- [subesp-vectorial](./subesp-vectorial.md)
+- [Espacio de Hilbert](esp-hilbert)
+- [Ortogonalidad](ortogonalidad)
+- [Prop carac proyeccion ortogonal convexo cerrado](prop-carac-proyeccion-ortogonal-convexo-cerrado)
+- [Prop proyeccion ortogonal convexo cerrado](prop-proyeccion-ortogonal-convexo-cerrado)
+- [Subespacio vectorial](subesp-vectorial)
 

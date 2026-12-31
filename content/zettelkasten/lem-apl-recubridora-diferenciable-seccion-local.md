@@ -22,9 +22,9 @@ tags:
 ![[lem-apl-recubridora-diferenciable-seccion-local.pdf]]
 
 ## Referencias
-- [apl-recubridora-diferenciable](./apl-recubridora-diferenciable.md)
-- [componente-conexa](./componente-conexa.md)
-- [conexion](./conexion.md)
-- [fibra](./fibra.md)
-- [seccion-local-apl-diferenciable](./seccion-local-apl-diferenciable.md)
+- [Aplicación recubridora diferenciable](apl-recubridora-diferenciable)
+- [Componente conexa](componente-conexa)
+- [Conexión](conexion)
+- [Fibra](fibra)
+- [Sección local de una aplicación diferenciable](seccion-local-apl-diferenciable)
 

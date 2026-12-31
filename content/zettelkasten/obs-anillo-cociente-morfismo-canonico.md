@@ -27,8 +27,8 @@ tags:
 ![[obs-anillo-cociente-morfismo-canonico.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [anillo-cociente](./anillo-cociente.md)
-- [ideal](./ideal.md)
-- [morfismo-anillos](./morfismo-anillos.md)
+- [Anillo](anillo)
+- [Anillo cociente](anillo-cociente)
+- [Ideal](ideal)
+- [Morfismo de anillos](morfismo-anillos)
 

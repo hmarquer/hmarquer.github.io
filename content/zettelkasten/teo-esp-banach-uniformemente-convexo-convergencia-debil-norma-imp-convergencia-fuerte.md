@@ -23,10 +23,10 @@ tags:
 ![[teo-esp-banach-uniformemente-convexo-convergencia-debil-norma-imp-convergencia-fuerte.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [convergencia-debil](./convergencia-debil.md)
-- [esp-banach](./esp-banach.md)
-- [lem-norma-uniformemente-convexa](./lem-norma-uniformemente-convexa.md)
-- [norma-uniformemente-convexa](./norma-uniformemente-convexa.md)
-- [prop-norma-semicontinua-inf-convergencia-debil](./prop-norma-semicontinua-inf-convergencia-debil.md)
+- [Convergencia](convergencia)
+- [Convergencia débil](convergencia-debil)
+- [Espacio de Banach](esp-banach)
+- [Lem norma uniformemente convexa](lem-norma-uniformemente-convexa)
+- [Norma uniformemente convexa](norma-uniformemente-convexa)
+- [La norma es semicontinua inferior para la convergencia débil](prop-norma-semicontinua-inf-convergencia-debil)
 

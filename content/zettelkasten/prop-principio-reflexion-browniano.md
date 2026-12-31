@@ -20,5 +20,5 @@ tags:
 ![[prop-principio-reflexion-browniano.pdf]]
 
 ## Referencias
-- [movimiento-browniano](./movimiento-browniano.md)
+- [Movimiento Browniano](movimiento-browniano)
 

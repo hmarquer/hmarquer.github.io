@@ -22,7 +22,7 @@ tags:
 ![[lem-subestructura-interseccion.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [lem-universos-subestructuras](./lem-universos-subestructuras.md)
-- [subestructura](./subestructura.md)
+- [Estructura](estructura)
+- [Lema de universos de subestructuras](lem-universos-subestructuras)
+- [Subestructura](subestructura)
 

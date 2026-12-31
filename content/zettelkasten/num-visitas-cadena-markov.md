@@ -20,5 +20,5 @@ tags:
 ![[num-visitas-cadena-markov.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
+- [Cadena de Markov](cadena-markov)
 

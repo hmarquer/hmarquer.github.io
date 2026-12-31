@@ -27,12 +27,12 @@ tags:
 ![[teo-cauchy-goursat.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [curva-simple](./curva-simple.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [interior-curva](./interior-curva.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
-- [teo-green](./teo-green.md)
+- [Camino](camino)
+- [Curva cerrada](curva-cerrada)
+- [Curva simple](curva-simple)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Interior de una curva](interior-curva)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
+- [Teorema de Green](teo-green)
 

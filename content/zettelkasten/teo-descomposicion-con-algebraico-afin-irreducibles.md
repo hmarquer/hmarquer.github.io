@@ -26,9 +26,9 @@ tags:
 ![[teo-descomposicion-con-algebraico-afin-irreducibles.pdf]]
 
 ## Referencias
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-algebraico-afin-irreducible](./con-algebraico-afin-irreducible.md)
-- [prop-carac-anillo-noetheriano](./prop-carac-anillo-noetheriano.md)
-- [relacion-orden](./relacion-orden.md)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto algebraico afín irreducible](con-algebraico-afin-irreducible)
+- [Caracterización de un anillo noetheriano](prop-carac-anillo-noetheriano)
+- [Relación de orden](relacion-orden)
 

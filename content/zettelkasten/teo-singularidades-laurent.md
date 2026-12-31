@@ -22,9 +22,9 @@ tags:
 ![[teo-singularidades-laurent.pdf]]
 
 ## Referencias
-- [polo](./polo.md)
-- [serie-laurent](./serie-laurent.md)
-- [singularidad-aislada](./singularidad-aislada.md)
-- [singularidad-evitable](./singularidad-evitable.md)
-- [supremo-esencial](./supremo-esencial.md)
+- [Polo](polo)
+- [Serie de Laurent](serie-laurent)
+- [Singularidad aislada](singularidad-aislada)
+- [Singularidad evitable](singularidad-evitable)
+- [Supremo esencial](supremo-esencial)
 

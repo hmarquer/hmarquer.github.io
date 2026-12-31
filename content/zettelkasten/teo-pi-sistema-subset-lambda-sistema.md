@@ -26,8 +26,8 @@ tags:
 ![[teo-pi-sistema-subset-lambda-sistema.pdf]]
 
 ## Referencias
-- [lambda-sistema](./lambda-sistema.md)
-- [lem-lambda-sistema-cerrado-interseccion-imp-sigma-algebra](./lem-lambda-sistema-cerrado-interseccion-imp-sigma-algebra.md)
-- [pi-sistema](./pi-sistema.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
+- [$\lambda$-sistema](lambda-sistema)
+- [Todo $\lambda$-sistema cerrado bajo intersecciones finitas es una $\sigma$-álgebra](lem-lambda-sistema-cerrado-interseccion-imp-sigma-algebra)
+- [$\pi$-sistema](pi-sistema)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
 

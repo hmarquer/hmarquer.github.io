@@ -20,5 +20,5 @@ tags:
 ![[ejem-fn-young.pdf]]
 
 ## Referencias
-- [fn-young](./fn-young.md)
+- [Fn young](fn-young)
 

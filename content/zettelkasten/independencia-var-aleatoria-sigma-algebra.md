@@ -20,9 +20,9 @@ backlinks:
 ![[independencia-var-aleatoria-sigma-algebra.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [independencia-sigma-algebras](./independencia-sigma-algebras.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de medida](esp-medida)
+- [Independencia de $\sigma$-álgebras](independencia-sigma-algebras)
+- [$\sigma$-álgebra](sigma-algebra)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
+- [Variable aleatoria](var-aleatoria)
 

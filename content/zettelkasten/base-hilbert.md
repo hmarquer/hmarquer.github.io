@@ -20,7 +20,7 @@ tags:
 ![[base-hilbert.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [sistema-ortogonal-completo](./sistema-ortogonal-completo.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Sistema ortogonal completo](sistema-ortogonal-completo)
+- [Sistema ortonormal](sistema-ortonormal)
 

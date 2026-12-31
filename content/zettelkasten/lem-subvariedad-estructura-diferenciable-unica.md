@@ -25,12 +25,12 @@ tags:
 ![[lem-subvariedad-estructura-diferenciable-unica.pdf]]
 
 ## Referencias
-- [difeomorfismo](./difeomorfismo.md)
-- [embebimiento](./embebimiento.md)
-- [estructura-diferenciable](./estructura-diferenciable.md)
-- [inmersion](./inmersion.md)
-- [lem-estructuras-diferenciables-iguales](./lem-estructuras-diferenciables-iguales.md)
-- [lem-subvariedad-diferenciable](./lem-subvariedad-diferenciable.md)
-- [subvariedad-diferenciable](./subvariedad-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Difeomorfismo](difeomorfismo)
+- [Embebimiento](embebimiento)
+- [Estructura diferenciable](estructura-diferenciable)
+- [Inmersión](inmersion)
+- [Lem estructuras diferenciables iguales](lem-estructuras-diferenciables-iguales)
+- [Lema subvariedad diferenciable](lem-subvariedad-diferenciable)
+- [Subvariedad](subvariedad-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
 

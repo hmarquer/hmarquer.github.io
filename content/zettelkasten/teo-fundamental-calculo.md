@@ -19,7 +19,7 @@ backlinks:
 ![[teo-fundamental-calculo.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-derivable](./fn-derivable.md)
-- [fn-integrable](./fn-integrable.md)
+- [Continuidad](continuidad)
+- [Función derivable](fn-derivable)
+- [Función integrable](fn-integrable)
 

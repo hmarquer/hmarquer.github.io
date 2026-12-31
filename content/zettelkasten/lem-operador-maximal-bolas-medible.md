@@ -23,10 +23,10 @@ tags:
 ![[lem-operador-maximal-bolas-medible.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [continuidad](./continuidad.md)
-- [desigualdad-holder](./desigualdad-holder.md)
-- [fn-medible](./fn-medible.md)
-- [operador-maximal](./operador-maximal.md)
+- [Bola abierta](bola-abierta)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Continuidad](continuidad)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Función medible](fn-medible)
+- [Operador maximal](operador-maximal)
 

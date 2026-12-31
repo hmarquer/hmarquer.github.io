@@ -21,8 +21,8 @@ tags:
 ![[prop-proceso-adaptado-imp-natural-iff-creciente-predecible.pdf]]
 
 ## Referencias
-- [filtracion](./filtracion.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-natural](./proceso-estocastico-natural.md)
-- [proceso-estocastico-predecible](./proceso-estocastico-predecible.md)
+- [Filtración](filtracion)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico natural](proceso-estocastico-natural)
+- [Proceso estocastico predecible](proceso-estocastico-predecible)
 

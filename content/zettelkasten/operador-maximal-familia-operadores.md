@@ -22,6 +22,6 @@ tags:
 ![[operador-maximal-familia-operadores.pdf]]
 
 ## Referencias
-- [fn-medible](./fn-medible.md)
-- [relacion-orden](./relacion-orden.md)
+- [Función medible](fn-medible)
+- [Relación de orden](relacion-orden)
 

@@ -21,9 +21,9 @@ backlinks:
 ![[teo-descomposicion-hahn-jordan.pdf]]
 
 ## Referencias
-- [con-negativo](./con-negativo.md)
-- [con-positivo](./con-positivo.md)
-- [esp-medible](./esp-medible.md)
-- [medida](./medida.md)
-- [medida-signo](./medida-signo.md)
+- [Conjunto negativo para una medida](con-negativo)
+- [Conjunto positivo para una medida](con-positivo)
+- [Espacio medible](esp-medible)
+- [Medida](medida)
+- [Medida con signo](medida-signo)
 

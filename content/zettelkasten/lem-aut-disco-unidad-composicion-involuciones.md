@@ -24,7 +24,7 @@ tags:
 ![[lem-aut-disco-unidad-composicion-involuciones.pdf]]
 
 ## Referencias
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [teo-aut-disco-unidad-parametros](./teo-aut-disco-unidad-parametros.md)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Parámetros de un automorfismo del disco unidad](teo-aut-disco-unidad-parametros)
 

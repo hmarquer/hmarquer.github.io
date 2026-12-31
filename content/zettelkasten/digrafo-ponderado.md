@@ -16,5 +16,5 @@ backlinks:
 ![[digrafo-ponderado.pdf]]
 
 ## Referencias
-- [grafo-dirigido](./grafo-dirigido.md)
+- [Grafo dirigido](grafo-dirigido)
 

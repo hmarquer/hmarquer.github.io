@@ -22,7 +22,7 @@ tags:
 ![[obs-con-ceros-ideal-generado-contenido-trivial.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [ideal-generado](./ideal-generado.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Ideal generado](ideal-generado)
 

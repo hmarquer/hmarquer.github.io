@@ -21,8 +21,8 @@ tags:
 ![[cor-desigualdad-chebyshev-varianza.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esperanza](./esperanza.md)
-- [var-aleatoria](./var-aleatoria.md)
-- [varianza](./varianza.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Esperanza](esperanza)
+- [Variable aleatoria](var-aleatoria)
+- [Varianza](varianza)
 

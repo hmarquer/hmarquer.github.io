@@ -24,7 +24,7 @@ tags:
 ![[medida-exterior-metrica.pdf]]
 
 ## Referencias
-- [distancia-conjuntos](./distancia-conjuntos.md)
-- [esp-metrico](./esp-metrico.md)
-- [medida-exterior](./medida-exterior.md)
+- [Distancia entre conjuntos](distancia-conjuntos)
+- [Espacio métrico](esp-metrico)
+- [Medida exterior](medida-exterior)
 

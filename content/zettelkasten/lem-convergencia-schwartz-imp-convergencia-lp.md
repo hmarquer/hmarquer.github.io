@@ -20,7 +20,7 @@ tags:
 ![[lem-convergencia-schwartz-imp-convergencia-lp.pdf]]
 
 ## Referencias
-- [clase-schwartz](./clase-schwartz.md)
-- [convergencia-lp](./convergencia-lp.md)
-- [convergencia-schwartz](./convergencia-schwartz.md)
+- [Clase schwartz](clase-schwartz)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Convergencia schwartz](convergencia-schwartz)
 

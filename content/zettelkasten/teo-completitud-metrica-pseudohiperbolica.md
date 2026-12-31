@@ -24,9 +24,9 @@ tags:
 ![[teo-completitud-metrica-pseudohiperbolica.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [esp-metrico](./esp-metrico.md)
-- [lem-cota-modulo-bola-pseudohiperbolica](./lem-cota-modulo-bola-pseudohiperbolica.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
-- [teo-metrica-pseudohiperbolica-desigualdad-triangular-generalizada](./teo-metrica-pseudohiperbolica-desigualdad-triangular-generalizada.md)
+- [Completitud métrica](completitud-metrica)
+- [Espacio métrico](esp-metrico)
+- [Lem Cota Modulo Bola Pseudohiperbolica](lem-cota-modulo-bola-pseudohiperbolica)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
+- [Teo Metrica Pseudohiperbolica Desigualdad Triangular Generalizada](teo-metrica-pseudohiperbolica-desigualdad-triangular-generalizada)
 

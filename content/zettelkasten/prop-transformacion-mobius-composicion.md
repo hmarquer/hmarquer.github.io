@@ -22,5 +22,5 @@ tags:
 ![[prop-transformacion-mobius-composicion.pdf]]
 
 ## Referencias
-- [transformacion-mobius](./transformacion-mobius.md)
+- [Transformación de Möbius](transformacion-mobius)
 

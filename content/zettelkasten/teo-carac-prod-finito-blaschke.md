@@ -27,12 +27,12 @@ tags:
 ![[teo-carac-prod-finito-blaschke.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [cor-continuacion-analitica](./cor-continuacion-analitica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [producto-finito-blaschke](./producto-finito-blaschke.md)
-- [singularidad-evitable](./singularidad-evitable.md)
-- [teo-apl-abierta-compleja](./teo-apl-abierta-compleja.md)
-- [teo-modulo-maximo](./teo-modulo-maximo.md)
-- [teo-singularidad-evitable-riemann](./teo-singularidad-evitable-riemann.md)
+- [Continuidad](continuidad)
+- [Principio de continuación analítica](cor-continuacion-analitica)
+- [Función holomorfa](fn-holomorfa)
+- [Producto finito de Blaschke](producto-finito-blaschke)
+- [Singularidad evitable](singularidad-evitable)
+- [Teorema de la aplicación abierta en variable compleja](teo-apl-abierta-compleja)
+- [Principio del módulo máximo](teo-modulo-maximo)
+- [Teorema de la singularidad evitable de Riemann](teo-singularidad-evitable-riemann)
 

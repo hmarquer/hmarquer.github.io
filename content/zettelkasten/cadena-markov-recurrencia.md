@@ -18,5 +18,5 @@ tags:
 ![[cadena-markov-recurrencia.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
+- [Cadena de Markov](cadena-markov)
 

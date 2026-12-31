@@ -23,8 +23,8 @@ tags:
 ![[cor-submersion-imp-abierta.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [seccion-local-apl-diferenciable](./seccion-local-apl-diferenciable.md)
-- [submersion](./submersion.md)
-- [teo-submersion-iff-exists-seccion-local](./teo-submersion-iff-exists-seccion-local.md)
+- [Aplicación abierta](apl-abierta)
+- [Sección local de una aplicación diferenciable](seccion-local-apl-diferenciable)
+- [Submersión](submersion)
+- [Teo submersion iff exists sección local](teo-submersion-iff-exists-seccion-local)
 

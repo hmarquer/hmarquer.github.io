@@ -23,8 +23,8 @@ tags:
 ![[acotacion-uniforme-compactos.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [compacidad](./compacidad.md)
-- [con-acotado](./con-acotado.md)
-- [esp-metrico](./esp-metrico.md)
+- [Bola abierta](bola-abierta)
+- [Compacidad](compacidad)
+- [Conjunto acotado](con-acotado)
+- [Espacio métrico](esp-metrico)
 

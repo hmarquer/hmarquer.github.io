@@ -20,5 +20,5 @@ backlinks:
 ![[morfismo-grupos.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
+- [Grupo](grupo)
 

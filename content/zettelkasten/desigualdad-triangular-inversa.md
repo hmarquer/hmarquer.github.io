@@ -20,5 +20,5 @@ tags:
 ![[desigualdad-triangular-inversa.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

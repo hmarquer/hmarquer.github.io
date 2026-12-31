@@ -25,5 +25,5 @@ tags:
 ![[con-caratheodory-medible.pdf]]
 
 ## Referencias
-- [medida-exterior](./medida-exterior.md)
+- [Medida exterior](medida-exterior)
 

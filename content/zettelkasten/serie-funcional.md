@@ -19,6 +19,6 @@ tags:
 ![[serie-funcional.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
-- [serie](./serie.md)
+- [Grupo](grupo)
+- [Serie (de sumas parciales)](serie)
 

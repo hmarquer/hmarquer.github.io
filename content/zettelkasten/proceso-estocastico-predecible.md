@@ -23,8 +23,8 @@ tags:
 ![[proceso-estocastico-predecible.pdf]]
 
 ## Referencias
-- [filtracion](./filtracion.md)
-- [fn-medible](./fn-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
+- [Filtración](filtracion)
+- [Función medible](fn-medible)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocástico adaptado](proceso-estocastico-adaptado)
 

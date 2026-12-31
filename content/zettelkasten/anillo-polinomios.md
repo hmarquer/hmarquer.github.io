@@ -55,5 +55,5 @@ tags:
 ![[anillo-polinomios.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
+- [Anillo](anillo)
 

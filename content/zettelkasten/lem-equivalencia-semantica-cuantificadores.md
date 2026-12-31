@@ -25,9 +25,9 @@ tags:
 ![[lem-equivalencia-semantica-cuantificadores.pdf]]
 
 ## Referencias
-- [equivalencia-semantica](./equivalencia-semantica.md)
-- [lem-independencia-variables-no-libres](./lem-independencia-variables-no-libres.md)
-- [lem-propiedades-equivalencia-semantica](./lem-propiedades-equivalencia-semantica.md)
-- [variable-simple-formula-libre-ligada](./variable-simple-formula-libre-ligada.md)
-- [variables](./variables.md)
+- [Equivalencia semantica](equivalencia-semantica)
+- [Lema de independencia de variables no libres](lem-independencia-variables-no-libres)
+- [Propiedades de la equivalencia semántica](lem-propiedades-equivalencia-semantica)
+- [Variable simple formula libre ligada](variable-simple-formula-libre-ligada)
+- [Variables](variables)
 

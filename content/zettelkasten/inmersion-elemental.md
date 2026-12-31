@@ -24,9 +24,9 @@ tags:
 ![[inmersion-elemental.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [inmersion-estructuras](./inmersion-estructuras.md)
-- [satisfaccion](./satisfaccion.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Inmersión de estructuras](inmersion-estructuras)
+- [Satisfacción](satisfaccion)
 

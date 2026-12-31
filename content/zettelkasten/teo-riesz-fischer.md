@@ -22,9 +22,9 @@ tags:
 ![[teo-riesz-fischer.pdf]]
 
 ## Referencias
-- [esp-hilbert](./esp-hilbert.md)
-- [prop-prod-interno-continua](./prop-prod-interno-continua.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
-- [teo-pitagoras](./teo-pitagoras.md)
-- [transformada-fourier](./transformada-fourier.md)
+- [Espacio de Hilbert](esp-hilbert)
+- [Continuidad del producto interno](prop-prod-interno-continua)
+- [Sistema ortonormal](sistema-ortonormal)
+- [Teorema de Pitágoras](teo-pitagoras)
+- [Transformada de Fourier](transformada-fourier)
 

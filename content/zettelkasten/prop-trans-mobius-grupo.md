@@ -21,6 +21,6 @@ tags:
 ![[prop-trans-mobius-grupo.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
-- [transformacion-mobius](./transformacion-mobius.md)
+- [Grupo](grupo)
+- [Transformación de Möbius](transformacion-mobius)
 

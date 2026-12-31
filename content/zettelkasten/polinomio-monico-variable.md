@@ -19,6 +19,6 @@ tags:
 ![[polinomio-monico-variable.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [cuerpo](./cuerpo.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Cuerpo](cuerpo)
 

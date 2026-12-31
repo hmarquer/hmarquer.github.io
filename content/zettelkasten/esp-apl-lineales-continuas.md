@@ -44,7 +44,7 @@ tags:
 ![[esp-apl-lineales-continuas.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [esp-vectorial-topologico](./esp-vectorial-topologico.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Espacio vectorial topológico](esp-vectorial-topologico)
 

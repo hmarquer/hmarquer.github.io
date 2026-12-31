@@ -22,7 +22,7 @@ tags:
 ![[formula-horn-basica.pdf]]
 
 ## Referencias
-- [equivalencia-semantica](./equivalencia-semantica.md)
-- [formula](./formula.md)
-- [formula-atomica](./formula-atomica.md)
+- [Equivalencia semantica](equivalencia-semantica)
+- [Fórmula](formula)
+- [Fórmula atómica](formula-atomica)
 

@@ -20,5 +20,5 @@ tags:
 ![[lem-fn-cubrimiento-landau-cota.pdf]]
 
 ## Referencias
-- [fn-cubrimiento-landau](./fn-cubrimiento-landau.md)
+- [Función del cubrimiento de Landau](fn-cubrimiento-landau)
 

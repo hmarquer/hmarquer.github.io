@@ -21,6 +21,6 @@ tags:
 ![[morfismo-modulos.pdf]]
 
 ## Referencias
-- [modulo](./modulo.md)
-- [morfismo-grupos](./morfismo-grupos.md)
+- [Módulo](modulo)
+- [Morfismo de grupos](morfismo-grupos)
 

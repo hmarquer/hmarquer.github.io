@@ -20,5 +20,5 @@ tags:
 ![[obs-derivada-hiperbolica-biholomorfismo-disco-semiplano-derecho.pdf]]
 
 ## Referencias
-- [prop-biholomorfismo-disco-semiplano-derecho](./prop-biholomorfismo-disco-semiplano-derecho.md)
+- [Prop Biholomorfismo Disco Semiplano Derecho](prop-biholomorfismo-disco-semiplano-derecho)
 

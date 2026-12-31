@@ -18,7 +18,7 @@ backlinks:
 ![[teo-carac-independencia-var-aleatorias-medida-inducida.pdf]]
 
 ## Referencias
-- [independencia-var-aleatorias](./independencia-var-aleatorias.md)
-- [medida-inducida](./medida-inducida.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Independencia de variables aleatorias](independencia-var-aleatorias)
+- [Medida inducida](medida-inducida)
+- [Variable aleatoria](var-aleatoria)
 

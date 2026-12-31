@@ -22,7 +22,7 @@ tags:
 ![[subestructura-elemental.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [inmersion-elemental](./inmersion-elemental.md)
-- [subestructura](./subestructura.md)
+- [Estructura](estructura)
+- [Inmersión elemental](inmersion-elemental)
+- [Subestructura](subestructura)
 

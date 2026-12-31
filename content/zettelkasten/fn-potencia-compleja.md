@@ -19,6 +19,6 @@ tags:
 ![[fn-potencia-compleja.pdf]]
 
 ## Referencias
-- [num-complejos](./num-complejos.md)
-- [rama-principal-log-complejo](./rama-principal-log-complejo.md)
+- [Números complejos](num-complejos)
+- [Rama principal del logaritmo complejo](rama-principal-log-complejo)
 

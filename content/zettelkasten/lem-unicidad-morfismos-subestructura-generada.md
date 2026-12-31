@@ -21,8 +21,8 @@ tags:
 ![[lem-unicidad-morfismos-subestructura-generada.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [lem-universos-subestructuras](./lem-universos-subestructuras.md)
-- [morfismo-estructuras](./morfismo-estructuras.md)
-- [subestructura-generada](./subestructura-generada.md)
+- [Estructura](estructura)
+- [Lema de universos de subestructuras](lem-universos-subestructuras)
+- [Morfismo estructuras](morfismo-estructuras)
+- [Subestructura generada](subestructura-generada)
 

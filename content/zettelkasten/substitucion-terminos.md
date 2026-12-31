@@ -25,7 +25,7 @@ tags:
 ![[substitucion-terminos.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Complejidad](complejidad)
+- [Término](termino)
+- [Variables](variables)
 

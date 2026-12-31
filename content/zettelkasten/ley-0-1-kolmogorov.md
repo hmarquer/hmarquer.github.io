@@ -26,11 +26,11 @@ tags:
 ![[ley-0-1-kolmogorov.pdf]]
 
 ## Referencias
-- [independencia-pi-sistemas](./independencia-pi-sistemas.md)
-- [independencia-sigma-algebras](./independencia-sigma-algebras.md)
-- [independencia-sucesos](./independencia-sucesos.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [pi-sistema](./pi-sistema.md)
-- [sigma-algebra-cola](./sigma-algebra-cola.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Independencia de $\pi$-sistemas](independencia-pi-sistemas)
+- [Independencia de $\sigma$-álgebras](independencia-sigma-algebras)
+- [Independencia de sucesos](independencia-sucesos)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [$\pi$-sistema](pi-sistema)
+- [$\sigma$-álgebra de cola](sigma-algebra-cola)
+- [Variable aleatoria](var-aleatoria)
 

@@ -27,7 +27,7 @@ tags:
 ![[esp-lp-debil.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [norma-lp-debil](./norma-lp-debil.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Norma $\mathcal{L}^{p, \infty}$](norma-lp-debil)
 

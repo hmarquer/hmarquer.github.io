@@ -23,8 +23,8 @@ tags:
 ![[sigma-algebra-cola.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [sigma-algebra-fn](./sigma-algebra-fn.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [$\sigma$-álgebra](sigma-algebra)
+- [$\sigma$-álgebra generada por una función](sigma-algebra-fn)
+- [Variable aleatoria](var-aleatoria)
 

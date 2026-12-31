@@ -26,11 +26,11 @@ tags:
 ![[teo-extension-entera-ideal-primo-maximal-iff-maximal.pdf]]
 
 ## Referencias
-- [ejer-extension-entera-cociente](./ejer-extension-entera-cociente.md)
-- [extension-anillos-entera](./extension-anillos-entera.md)
-- [ideal-maximal](./ideal-maximal.md)
-- [ideal-primo](./ideal-primo.md)
-- [prop-ideal-maximal-iff-cociente-cuerpo](./prop-ideal-maximal-iff-cociente-cuerpo.md)
-- [prop-ideal-primo-iff-cociente-di-integridad](./prop-ideal-primo-iff-cociente-di-integridad.md)
-- [teo-extension-entera-dominios-integridad-imp-cuerpo-iff-cuerpo](./teo-extension-entera-dominios-integridad-imp-cuerpo-iff-cuerpo.md)
+- [Ejer extension entera cociente](ejer-extension-entera-cociente)
+- [Extensión de anillos entera](extension-anillos-entera)
+- [Ideal maximal](ideal-maximal)
+- [Ideal primo](ideal-primo)
+- [Un ideal es maximal si y solo si el cociente es un cuerpo](prop-ideal-maximal-iff-cociente-cuerpo)
+- [Prop ideal primo iff cociente di integridad](prop-ideal-primo-iff-cociente-di-integridad)
+- [Para una extensión entera de dominios de integridad, $A$ es cuerpo si y solo si $B$ es cuerpo](teo-extension-entera-dominios-integridad-imp-cuerpo-iff-cuerpo)
 

@@ -46,8 +46,8 @@ tags:
 ![[termino.pdf]]
 
 ## Referencias
-- [constante](./constante.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [palabra](./palabra.md)
-- [variables](./variables.md)
+- [Constante](constante)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Palabra](palabra)
+- [Variables](variables)
 

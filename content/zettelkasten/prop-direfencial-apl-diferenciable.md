@@ -28,9 +28,9 @@ tags:
 ![[prop-direfencial-apl-diferenciable.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [difeomorfismo](./difeomorfismo.md)
-- [diferencial-apl-diferenciable](./diferencial-apl-diferenciable.md)
-- [isomorfismo-esp-vec](./isomorfismo-esp-vec.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Difeomorfismo](difeomorfismo)
+- [Diferencial de una aplicación diferenciable](diferencial-apl-diferenciable)
+- [Isomorfismo entre espacios vectoriales](isomorfismo-esp-vec)
+- [Variedad diferenciable](variedad-diferenciable)
 

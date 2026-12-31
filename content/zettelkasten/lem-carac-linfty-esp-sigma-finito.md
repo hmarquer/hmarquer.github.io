@@ -21,8 +21,8 @@ tags:
 ![[lem-carac-linfty-esp-sigma-finito.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Medida sigma finita](medida-sigma-finita)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

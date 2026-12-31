@@ -24,6 +24,6 @@ tags:
 ![[extension-anillos-algebraica.pdf]]
 
 ## Referencias
-- [elemento-algebraico-sobre-anillo](./elemento-algebraico-sobre-anillo.md)
-- [extension-anillos](./extension-anillos.md)
+- [Elemento algebraico sobre un anillo](elemento-algebraico-sobre-anillo)
+- [Extensión de anillos](extension-anillos)
 

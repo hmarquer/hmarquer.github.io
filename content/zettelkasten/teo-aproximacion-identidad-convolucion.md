@@ -34,13 +34,13 @@ tags:
 ![[teo-aproximacion-identidad-convolucion.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [continuidad-uniforme](./continuidad-uniforme.md)
-- [desigualdad-holder](./desigualdad-holder.md)
-- [esp-lp](./esp-lp.md)
-- [lem-convergencia-lp-traslacion](./lem-convergencia-lp-traslacion.md)
-- [norma-lp](./norma-lp.md)
-- [obs-propiedades-dilatacion-isotropica](./obs-propiedades-dilatacion-isotropica.md)
-- [teo-fubini](./teo-fubini.md)
-- [traslacion](./traslacion.md)
+- [Continuidad](continuidad)
+- [Continuidad uniforme](continuidad-uniforme)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [La traslación converge en $L^p$ a la función original](lem-convergencia-lp-traslacion)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Propiedades de la dilatación isotrópica](obs-propiedades-dilatacion-isotropica)
+- [Teorema de Fubini](teo-fubini)
+- [Traslación](traslacion)
 

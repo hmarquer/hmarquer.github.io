@@ -24,6 +24,6 @@ tags:
 ![[medida-hausdorff.pdf]]
 
 ## Referencias
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
-- [prop-sigma-algebra-caratheodory](./prop-sigma-algebra-caratheodory.md)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
+- [Prop sigma algebra caratheodory](prop-sigma-algebra-caratheodory)
 

@@ -23,10 +23,10 @@ tags:
 ![[lem-medida-hausdorff-invariante-isometrias.pdf]]
 
 ## Referencias
-- [con-caratheodory-medible](./con-caratheodory-medible.md)
-- [diametro-con](./diametro-con.md)
-- [isometria](./isometria.md)
-- [medida-hausdorff](./medida-hausdorff.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
-- [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
+- [Conjunto medible](con-caratheodory-medible)
+- [Diámetro de un conjunto](diametro-con)
+- [Isometría](isometria)
+- [Medida de Hausdorff](medida-hausdorff)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
+- [Medida exterior de Hausdorff con precisión](prop-medida-exterior-hausdorff-precision)
 

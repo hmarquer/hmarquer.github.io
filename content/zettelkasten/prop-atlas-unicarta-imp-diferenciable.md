@@ -17,8 +17,8 @@ references:
 ![[prop-atlas-unicarta-imp-diferenciable.pdf]]
 
 ## Referencias
-- [atlas](./atlas.md)
-- [atlas-diferenciable](./atlas-diferenciable.md)
-- [c-infty-compatibilidad](./c-infty-compatibilidad.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Atlas](atlas)
+- [Atlas diferenciable](atlas-diferenciable)
+- [Compatibilidad $\mathcal{C}^\infty$ entre cartas](c-infty-compatibilidad)
+- [Relación de equivalencia](relacion-equivalencia)
 

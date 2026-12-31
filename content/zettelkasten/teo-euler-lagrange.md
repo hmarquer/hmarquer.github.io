@@ -18,5 +18,5 @@ tags:
 ![[teo-euler-lagrange.pdf]]
 
 ## Referencias
-- [lem-dubois-reymond](./lem-dubois-reymond.md)
+- [Lema de DuBois Reymond](lem-dubois-reymond)
 

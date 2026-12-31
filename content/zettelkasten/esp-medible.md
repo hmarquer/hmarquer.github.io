@@ -15,7 +15,6 @@ backlinks:
   - esp-medida
   - esp-probabilidad
   - filtracion-tiempo-continuo
-  - fn-continua-soporte-compacto
   - fn-medible
   - fn-medible-acotada
   - fn-simple
@@ -48,5 +47,5 @@ tags:
 ![[esp-medible.pdf]]
 
 ## Referencias
-- [sigma-algebra](./sigma-algebra.md)
+- [$\sigma$-álgebra](sigma-algebra)
 

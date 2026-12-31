@@ -26,7 +26,7 @@ tags:
 ![[variable-simple-termino-real-ficticia.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Término](termino)
+- [Variables](variables)
 

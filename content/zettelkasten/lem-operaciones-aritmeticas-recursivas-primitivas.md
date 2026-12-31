@@ -20,5 +20,5 @@ tags:
 ![[lem-operaciones-aritmeticas-recursivas-primitivas.pdf]]
 
 ## Referencias
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
 

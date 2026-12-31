@@ -21,5 +21,5 @@ tags:
 ![[seccion-apl-diferenciable.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
 

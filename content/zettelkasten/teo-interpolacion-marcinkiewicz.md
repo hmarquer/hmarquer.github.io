@@ -25,9 +25,9 @@ tags:
 ![[teo-interpolacion-marcinkiewicz.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [lem-norma-lp-integral-fn-distribucion](./lem-norma-lp-integral-fn-distribucion.md)
-- [operador-tipo-debil](./operador-tipo-debil.md)
-- [operador-tipo-fuerte](./operador-tipo-fuerte.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Lem norma lp integral fn distribucion](lem-norma-lp-integral-fn-distribucion)
+- [Operador tipo débil](operador-tipo-debil)
+- [Operador tipo fuerte](operador-tipo-fuerte)
 

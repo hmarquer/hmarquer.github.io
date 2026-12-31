@@ -27,10 +27,10 @@ tags:
 ![[lem-con-ceros-ideal-generado.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [cuerpo](./cuerpo.md)
-- [ideal-generado](./ideal-generado.md)
-- [lem-ideal-generado](./lem-ideal-generado.md)
-- [obs-con-ceros-ideal-generado-contenido-trivial](./obs-con-ceros-ideal-generado-contenido-trivial.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Cuerpo](cuerpo)
+- [Ideal generado](ideal-generado)
+- [Lem ideal generado](lem-ideal-generado)
+- [Contenido trivial del conjunto de ceros de un ideal generado](obs-con-ceros-ideal-generado-contenido-trivial)
 

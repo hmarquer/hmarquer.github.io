@@ -26,9 +26,9 @@ tags:
 ![[primer-grupo-fundamental.pdf]]
 
 ## Referencias
-- [concatenacion-arcos](./concatenacion-arcos.md)
-- [esp-topologico](./esp-topologico.md)
-- [grupo](./grupo.md)
-- [lazo](./lazo.md)
-- [prop-clases-homotopia-arcos](./prop-clases-homotopia-arcos.md)
+- [Concatenación de arcos](concatenacion-arcos)
+- [Espacio topológico](esp-topologico)
+- [Grupo](grupo)
+- [Lazo](lazo)
+- [Prop clases homotopia arcos](prop-clases-homotopia-arcos)
 

@@ -30,6 +30,6 @@ tags:
 ![[singularidad-aislada.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [fn-holomorfa-pnt](./fn-holomorfa-pnt.md)
+- [Función holomorfa](fn-holomorfa)
+- [Función holomorfa en un punto](fn-holomorfa-pnt)
 

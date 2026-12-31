@@ -32,9 +32,9 @@ tags:
 ![[operador-tipo-debil.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [norma-lp](./norma-lp.md)
-- [norma-lp-debil](./norma-lp-debil.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Norma $\mathcal{L}^{p, \infty}$](norma-lp-debil)
 

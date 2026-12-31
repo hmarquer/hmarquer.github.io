@@ -26,9 +26,9 @@ tags:
 ![[teo-universal-anillo-cociente.pdf]]
 
 ## Referencias
-- [anillo-cociente](./anillo-cociente.md)
-- [ideal](./ideal.md)
-- [morfismo-anillos](./morfismo-anillos.md)
-- [nucleo-morfismo-anillos](./nucleo-morfismo-anillos.md)
-- [obs-anillo-cociente-morfismo-canonico](./obs-anillo-cociente-morfismo-canonico.md)
+- [Anillo cociente](anillo-cociente)
+- [Ideal](ideal)
+- [Morfismo de anillos](morfismo-anillos)
+- [Núcleo de un morfismo de anillos](nucleo-morfismo-anillos)
+- [Obs anillo cociente morfismo canonico](obs-anillo-cociente-morfismo-canonico)
 

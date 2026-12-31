@@ -19,6 +19,6 @@ tags:
 ![[prop-envolvente-convexa-combinacion-convexa.pdf]]
 
 ## Referencias
-- [combinacion-convexa](./combinacion-convexa.md)
-- [esp-vectorial](./esp-vectorial.md)
+- [Combinación convexa](combinacion-convexa)
+- [Espacio vectorial](esp-vectorial)
 

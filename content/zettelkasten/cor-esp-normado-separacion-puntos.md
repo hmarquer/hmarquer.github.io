@@ -22,7 +22,7 @@ tags:
 ![[cor-esp-normado-separacion-puntos.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
-- [teo-esp-normado-separacion-punto-cero](./teo-esp-normado-separacion-punto-cero.md)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
+- [Teorema de separación de un punto y el origen en un espacio normado](teo-esp-normado-separacion-punto-cero)
 

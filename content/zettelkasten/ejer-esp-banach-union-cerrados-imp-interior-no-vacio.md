@@ -25,8 +25,8 @@ tags:
 ![[ejer-esp-banach-union-cerrados-imp-interior-no-vacio.pdf]]
 
 ## Referencias
-- [cor-baire](./cor-baire.md)
-- [esp-banach](./esp-banach.md)
-- [prop-con-denso-ninguna-parte-carac](./prop-con-denso-ninguna-parte-carac.md)
-- [teo-baire](./teo-baire.md)
+- [Corolario del Teorema de Baire](cor-baire)
+- [Espacio de Banach](esp-banach)
+- [Caracterización de conjunto denso en ninguna parte](prop-con-denso-ninguna-parte-carac)
+- [Teorema de Baire](teo-baire)
 

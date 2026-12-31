@@ -21,8 +21,8 @@ tags:
 ![[pnts-racionales-con-algebraico-afin-definido-subcuerpo.pdf]]
 
 ## Referencias
-- [con-algebraico-afin-definido-subcuerpo](./con-algebraico-afin-definido-subcuerpo.md)
-- [cuerpo](./cuerpo.md)
-- [pnts-racionales-esp-afin](./pnts-racionales-esp-afin.md)
-- [subcuerpo](./subcuerpo.md)
+- [Con algebraico afín definido subcuerpo](con-algebraico-afin-definido-subcuerpo)
+- [Cuerpo](cuerpo)
+- [Pnts racionales esp afin](pnts-racionales-esp-afin)
+- [Subcuerpo](subcuerpo)
 

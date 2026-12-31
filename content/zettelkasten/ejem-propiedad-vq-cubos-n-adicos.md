@@ -20,7 +20,7 @@ tags:
 ![[ejem-propiedad-vq-cubos-n-adicos.pdf]]
 
 ## Referencias
-- [cubo-n-adico](./cubo-n-adico.md)
-- [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
-- [relacion-orden](./relacion-orden.md)
+- [Cubo $n$-ádico](cubo-n-adico)
+- [Propiedad cubridora $V_q$](propiedad-cubridora-vq)
+- [Relación de orden](relacion-orden)
 

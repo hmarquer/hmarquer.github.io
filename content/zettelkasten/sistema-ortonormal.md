@@ -35,7 +35,7 @@ tags:
 ![[sistema-ortonormal.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [norma-inducida](./norma-inducida.md)
-- [ortogonalidad](./ortogonalidad.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Norma inducida por producto interno](norma-inducida)
+- [Ortogonalidad](ortogonalidad)
 

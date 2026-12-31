@@ -21,6 +21,6 @@ tags:
 ![[esp-topologico-regular.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [esp-topologico](./esp-topologico.md)
+- [Clausura](clausura)
+- [Espacio topológico](esp-topologico)
 

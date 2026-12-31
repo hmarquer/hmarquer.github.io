@@ -24,7 +24,7 @@ tags:
 ![[lem-derivacion.pdf]]
 
 ## Referencias
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
-- [fn-diferenciable-variedad](./fn-diferenciable-variedad.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
+- [Función diferenciable en una variedad](fn-diferenciable-variedad)
+- [Variedad diferenciable](variedad-diferenciable)
 

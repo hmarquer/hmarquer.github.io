@@ -24,6 +24,6 @@ tags:
 ![[subesp-vectorial-generado.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [subesp-vectorial](./subesp-vectorial.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Subespacio vectorial](subesp-vectorial)
 

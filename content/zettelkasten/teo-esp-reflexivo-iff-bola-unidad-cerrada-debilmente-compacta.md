@@ -26,9 +26,9 @@ tags:
 ![[teo-esp-reflexivo-iff-bola-unidad-cerrada-debilmente-compacta.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [esp-normado-reflexivo](./esp-normado-reflexivo.md)
-- [teo-banach-alaoglu](./teo-banach-alaoglu.md)
-- [teo-esp-reflexivo-iff-dual-reflexivo](./teo-esp-reflexivo-iff-dual-reflexivo.md)
-- [topologia-debil](./topologia-debil.md)
+- [Compacidad](compacidad)
+- [Espacio normado reflexivo](esp-normado-reflexivo)
+- [Teorema de Banach-Alaoglu](teo-banach-alaoglu)
+- [Un espacio normado es reflexivo si y solo si su dual es reflexivo](teo-esp-reflexivo-iff-dual-reflexivo)
+- [Topología débil](topologia-debil)
 

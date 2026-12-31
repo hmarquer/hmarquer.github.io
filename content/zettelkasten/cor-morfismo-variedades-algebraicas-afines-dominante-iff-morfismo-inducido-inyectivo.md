@@ -23,8 +23,8 @@ tags:
 ![[cor-morfismo-variedades-algebraicas-afines-dominante-iff-morfismo-inducido-inyectivo.pdf]]
 
 ## Referencias
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
-- [morfismo-con-algebraicos-afines-dominante](./morfismo-con-algebraicos-afines-dominante.md)
-- [morfismo-inducido-variedades-algebraicas-afines](./morfismo-inducido-variedades-algebraicas-afines.md)
-- [teo-clausura-zariski-morfismo-variedades-algebraicas-afines](./teo-clausura-zariski-morfismo-variedades-algebraicas-afines.md)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
+- [Morfismo de variedades algebraicas afines dominante](morfismo-con-algebraicos-afines-dominante)
+- [Morfismo de $K$-álgebras inducido por un morfismo de variedades algebraicas afines](morfismo-inducido-variedades-algebraicas-afines)
+- [Fórmula para la clausura de Zariski de un morfismo de variedades algebraicas afines](teo-clausura-zariski-morfismo-variedades-algebraicas-afines)
 

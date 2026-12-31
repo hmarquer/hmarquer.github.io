@@ -25,10 +25,10 @@ tags:
 ![[teo-dim-hausdorff-con-autosemejante-semejanzas-separadas.pdf]]
 
 ## Referencias
-- [con-autosemejante](./con-autosemejante.md)
-- [cor-dim-hausdorff](./cor-dim-hausdorff.md)
-- [esp-metrico](./esp-metrico.md)
-- [semejanzas](./semejanzas.md)
-- [semejanzas-separadas](./semejanzas-separadas.md)
-- [teo-semejanzas-imp-existencia-unicidad-con-autosemejante](./teo-semejanzas-imp-existencia-unicidad-con-autosemejante.md)
+- [Conjunto autosemejante](con-autosemejante)
+- [Dimensión de Hausdorff](cor-dim-hausdorff)
+- [Espacio métrico](esp-metrico)
+- [semejanzas](semejanzas)
+- [Semejanzas separadas](semejanzas-separadas)
+- [Teo semejanzas imp existencia unicidad con autosemejante](teo-semejanzas-imp-existencia-unicidad-con-autosemejante)
 

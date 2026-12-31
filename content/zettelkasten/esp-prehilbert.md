@@ -45,6 +45,6 @@ tags:
 ![[esp-prehilbert.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [prod-interno](./prod-interno.md)
+- [Espacio vectorial](esp-vectorial)
+- [Producto interno](prod-interno)
 

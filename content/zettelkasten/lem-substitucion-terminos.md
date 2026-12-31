@@ -24,9 +24,9 @@ tags:
 ![[lem-substitucion-terminos.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [substitucion-terminos](./substitucion-terminos.md)
-- [teo-lectura-unica](./teo-lectura-unica.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Complejidad](complejidad)
+- [Substitución en términos](substitucion-terminos)
+- [Teorema de lectura única](teo-lectura-unica)
+- [Término](termino)
+- [Variables](variables)
 

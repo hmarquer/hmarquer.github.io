@@ -21,8 +21,8 @@ tags:
 ![[lem-aprox-operador-dual-localizaciones-finitas.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-medida](./esp-medida.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
-- [prop-fn-simples-denso-lp](./prop-fn-simples-denso-lp.md)
+- [Dual topológico](dual-topologico)
+- [Espacio de medida](esp-medida)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
+- [Densidad de las funciones simples en $L^p$](prop-fn-simples-denso-lp)
 

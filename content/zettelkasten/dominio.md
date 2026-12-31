@@ -67,6 +67,6 @@ tags:
 ![[dominio.pdf]]
 
 ## Referencias
-- [conexion](./conexion.md)
-- [topologia](./topologia.md)
+- [Conexión](conexion)
+- [Topología](topologia)
 

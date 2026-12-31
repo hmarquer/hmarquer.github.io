@@ -43,15 +43,15 @@ tags:
 ![[teo-esp-lp-banach.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [desigualdad-minkowski](./desigualdad-minkowski.md)
-- [esp-banach](./esp-banach.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [lem-esp-lp-normado](./lem-esp-lp-normado.md)
-- [lem-fatou](./lem-fatou.md)
-- [norma](./norma.md)
-- [norma-lp](./norma-lp.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
+- [Completitud métrica](completitud-metrica)
+- [Desigualdad de Minkowski](desigualdad-minkowski)
+- [Espacio de Banach](esp-banach)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Todo espacio $L^p$ es un espacio normado](lem-esp-lp-normado)
+- [Lema de Fatou](lem-fatou)
+- [Norma](norma)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Sucesión de Cauchy](sucesion-cauchy)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
 

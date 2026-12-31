@@ -18,5 +18,5 @@ tags:
 ![[estructura-tuplas-finitas.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
+- [Estructura](estructura)
 

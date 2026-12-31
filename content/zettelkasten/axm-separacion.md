@@ -14,7 +14,7 @@ references:
 ![[axm-separacion.pdf]]
 
 ## Referencias
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [frechet-topologia](./frechet-topologia.md)
-- [kolmogorov-topologia](./kolmogorov-topologia.md)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Topología de Fréchet](frechet-topologia)
+- [Topología de Kolmogorov](kolmogorov-topologia)
 

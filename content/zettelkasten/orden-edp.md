@@ -27,5 +27,5 @@ tags:
 ![[orden-edp.pdf]]
 
 ## Referencias
-- [ecu-derivadas-parciales](./ecu-derivadas-parciales.md)
+- [Ecuación en derivadas parciales](ecu-derivadas-parciales)
 

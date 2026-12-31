@@ -28,8 +28,8 @@ tags:
 ![[teo-hardy-littlewood.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [fn-medible](./fn-medible.md)
-- [norma-lp](./norma-lp.md)
-- [operador-hardy-littlewood](./operador-hardy-littlewood.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Función medible](fn-medible)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Operador maximal de Hardy-Littlewood](operador-hardy-littlewood)
 

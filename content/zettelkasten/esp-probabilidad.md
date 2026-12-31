@@ -77,8 +77,8 @@ tags:
 ![[esp-probabilidad.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [esp-medida](./esp-medida.md)
-- [esp-medida-finito](./esp-medida-finito.md)
-- [medida-probabilidad](./medida-probabilidad.md)
+- [Espacio medible](esp-medible)
+- [Espacio de medida](esp-medida)
+- [Espacio medida finito](esp-medida-finito)
+- [Medida probabilidad](medida-probabilidad)
 

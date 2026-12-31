@@ -20,7 +20,7 @@ tags:
 ![[prop-complemento-ortogonal-cerrado.pdf]]
 
 ## Referencias
-- [complemento-ortogonal](./complemento-ortogonal.md)
-- [esp-prehilbert](./esp-prehilbert.md)
-- [subesp-vectorial](./subesp-vectorial.md)
+- [Complemento ortogonal](complemento-ortogonal)
+- [Espacio prehilbert](esp-prehilbert)
+- [Subespacio vectorial](subesp-vectorial)
 

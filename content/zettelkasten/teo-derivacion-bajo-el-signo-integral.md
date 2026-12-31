@@ -24,9 +24,9 @@ tags:
 ![[teo-derivacion-bajo-el-signo-integral.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-diferenciable](./fn-diferenciable.md)
-- [integral](./integral.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función diferenciable](fn-diferenciable)
+- [Integral](integral)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
 

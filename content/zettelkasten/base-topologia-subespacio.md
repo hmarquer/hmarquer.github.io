@@ -18,7 +18,7 @@ backlinks:
 ![[base-topologia-subespacio.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [topologia](./topologia.md)
-- [topologia-subespacio](./topologia-subespacio.md)
+- [Base de una topología](base-topologia)
+- [Topología](topologia)
+- [Topología del subespacio](topologia-subespacio)
 

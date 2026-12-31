@@ -50,5 +50,5 @@ tags:
 ![[bola-abierta.pdf]]
 
 ## Referencias
-- [esp-metrico](./esp-metrico.md)
+- [Espacio métrico](esp-metrico)
 

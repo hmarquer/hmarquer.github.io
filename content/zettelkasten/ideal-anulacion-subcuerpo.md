@@ -25,10 +25,10 @@ tags:
 ![[ideal-anulacion-subcuerpo.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-algebraico-afin-definido-subcuerpo](./con-algebraico-afin-definido-subcuerpo.md)
-- [cuerpo](./cuerpo.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [subcuerpo](./subcuerpo.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Con algebraico afín definido subcuerpo](con-algebraico-afin-definido-subcuerpo)
+- [Cuerpo](cuerpo)
+- [Ideal de anulación](ideal-anulacion)
+- [Subcuerpo](subcuerpo)
 

@@ -25,9 +25,9 @@ tags:
 ![[ejer-anillo-noetheriano-imp-localizacion-noetheriana.pdf]]
 
 ## Referencias
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [parte-multiplicativa-anillo](./parte-multiplicativa-anillo.md)
-- [prop-ideales-extendidos-contraidos-localizacion](./prop-ideales-extendidos-contraidos-localizacion.md)
-- [prop-inclusion-localizacion-morfismo-anillos](./prop-inclusion-localizacion-morfismo-anillos.md)
-- [prop-localizacion-anillo](./prop-localizacion-anillo.md)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Parte multiplicativa de un anillo](parte-multiplicativa-anillo)
+- [Prop Ideales Extendidos Contraidos Localizacion](prop-ideales-extendidos-contraidos-localizacion)
+- [La inclusión en una localización es un morfismo de anillos](prop-inclusion-localizacion-morfismo-anillos)
+- [Prop localizacion anillo](prop-localizacion-anillo)
 

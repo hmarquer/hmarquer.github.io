@@ -27,10 +27,10 @@ tags:
 ![[lem-normalizacion-noether.pdf]]
 
 ## Referencias
-- [algebra](./algebra.md)
-- [algebra-finitamente-generada](./algebra-finitamente-generada.md)
-- [cuerpo](./cuerpo.md)
-- [extension-anillos-algebraica](./extension-anillos-algebraica.md)
-- [extension-anillos-entera](./extension-anillos-entera.md)
-- [independencia-algebraica](./independencia-algebraica.md)
+- [Álgebra](algebra)
+- [Ralgebra finitamente generada](algebra-finitamente-generada)
+- [Cuerpo](cuerpo)
+- [Extensión de anillos algebraica](extension-anillos-algebraica)
+- [Extensión de anillos entera](extension-anillos-entera)
+- [Independencia algebraica](independencia-algebraica)
 

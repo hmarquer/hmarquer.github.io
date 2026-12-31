@@ -23,6 +23,6 @@ tags:
 ![[lem-ideal-imagen-preimagen-morfismo-anillos.pdf]]
 
 ## Referencias
-- [ideal](./ideal.md)
-- [morfismo-anillos](./morfismo-anillos.md)
+- [Ideal](ideal)
+- [Morfismo de anillos](morfismo-anillos)
 

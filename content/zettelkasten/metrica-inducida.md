@@ -25,6 +25,6 @@ tags:
 ![[metrica-inducida.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
-- [norma](./norma.md)
+- [Métrica](metrica)
+- [Norma](norma)
 

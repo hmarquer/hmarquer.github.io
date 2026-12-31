@@ -21,8 +21,8 @@ tags:
 ![[lem-suma-ideales.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
-- [lem-ideal](./lem-ideal.md)
-- [suma-ideales](./suma-ideales.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
+- [Caracterización de ideal](lem-ideal)
+- [Suma de ideales](suma-ideales)
 

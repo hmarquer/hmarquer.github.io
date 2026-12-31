@@ -24,9 +24,9 @@ tags:
 ![[ejems-dim-hausdorff.pdf]]
 
 ## Referencias
-- [cor-dim-hausdorff](./cor-dim-hausdorff.md)
-- [ejer-medida-hausdorff-comparacion-medida-lebesgue](./ejer-medida-hausdorff-comparacion-medida-lebesgue.md)
-- [medida-exterior-lebesgue](./medida-exterior-lebesgue.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
-- [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
+- [Dimensión de Hausdorff](cor-dim-hausdorff)
+- [Ejer medida hausdorff comparacion medida lebesgue](ejer-medida-hausdorff-comparacion-medida-lebesgue)
+- [Medida exterior de Lebesgue](medida-exterior-lebesgue)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
+- [Medida exterior de Hausdorff con precisión](prop-medida-exterior-hausdorff-precision)
 

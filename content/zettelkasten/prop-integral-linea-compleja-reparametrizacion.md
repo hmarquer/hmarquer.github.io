@@ -20,7 +20,7 @@ tags:
 ![[prop-integral-linea-compleja-reparametrizacion.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
+- [Camino](camino)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Integral linea compleja](integral-linea-compleja)
 

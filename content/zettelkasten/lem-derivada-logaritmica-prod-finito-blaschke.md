@@ -22,7 +22,7 @@ tags:
 ![[lem-derivada-logaritmica-prod-finito-blaschke.pdf]]
 
 ## Referencias
-- [derivada-logaritmica](./derivada-logaritmica.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [producto-finito-blaschke](./producto-finito-blaschke.md)
+- [Derivada logarítmica](derivada-logaritmica)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Producto finito de Blaschke](producto-finito-blaschke)
 

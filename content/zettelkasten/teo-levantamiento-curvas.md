@@ -19,6 +19,6 @@ tags:
 ![[teo-levantamiento-curvas.pdf]]
 
 ## Referencias
-- [apl-recubridora-diferenciable](./apl-recubridora-diferenciable.md)
-- [curva-diferenciable](./curva-diferenciable.md)
+- [Aplicación recubridora diferenciable](apl-recubridora-diferenciable)
+- [Curva diferenciable](curva-diferenciable)
 

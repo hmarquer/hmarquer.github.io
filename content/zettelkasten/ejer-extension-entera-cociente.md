@@ -23,8 +23,8 @@ tags:
 ![[ejer-extension-entera-cociente.pdf]]
 
 ## Referencias
-- [anillo-cociente](./anillo-cociente.md)
-- [extension-anillos-entera](./extension-anillos-entera.md)
-- [ideal](./ideal.md)
-- [lem-ideal-imagen-preimagen-morfismo-anillos](./lem-ideal-imagen-preimagen-morfismo-anillos.md)
+- [Anillo cociente](anillo-cociente)
+- [Extensión de anillos entera](extension-anillos-entera)
+- [Ideal](ideal)
+- [Lem ideal imagen preimagen morfismo anillos](lem-ideal-imagen-preimagen-morfismo-anillos)
 

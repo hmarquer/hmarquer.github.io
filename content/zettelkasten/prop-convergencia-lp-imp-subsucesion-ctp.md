@@ -23,10 +23,10 @@ tags:
 ![[prop-convergencia-lp-imp-subsucesion-ctp.pdf]]
 
 ## Referencias
-- [convergencia-lp](./convergencia-lp.md)
-- [convergencia-puntual](./convergencia-puntual.md)
-- [desigualdad-minkowski](./desigualdad-minkowski.md)
-- [esp-medida](./esp-medida.md)
-- [norma-lp](./norma-lp.md)
-- [teo-esp-lp-banach](./teo-esp-lp-banach.md)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Convergencia puntual de funciones](convergencia-puntual)
+- [Desigualdad de Minkowski](desigualdad-minkowski)
+- [Espacio de medida](esp-medida)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Todo espacio $\mathcal{L}^p$ es de Banach](teo-esp-lp-banach)
 

@@ -29,14 +29,14 @@ tags:
 ![[teo-convergencia-martingalas-tiempo-continuo.pdf]]
 
 ## Referencias
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [convergencia-lp](./convergencia-lp.md)
-- [esperanza](./esperanza.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [fn-integrable](./fn-integrable.md)
-- [integrabilidad-uniforme](./integrabilidad-uniforme.md)
-- [martingala-tiempo-continuo](./martingala-tiempo-continuo.md)
-- [submartingala-tiempo-continuo](./submartingala-tiempo-continuo.md)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Esperanza](esperanza)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Fn continua derecha](fn-continua-derecha)
+- [Función integrable](fn-integrable)
+- [Integrabilidad uniforme](integrabilidad-uniforme)
+- [Martingala tiempo continuo](martingala-tiempo-continuo)
+- [Submartingala tiempo continuo](submartingala-tiempo-continuo)
 

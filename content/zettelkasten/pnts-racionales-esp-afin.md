@@ -24,7 +24,7 @@ tags:
 ![[pnts-racionales-esp-afin.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [esp-afin](./esp-afin.md)
-- [subcuerpo](./subcuerpo.md)
+- [Cuerpo](cuerpo)
+- [Espacio afín](esp-afin)
+- [Subcuerpo](subcuerpo)
 

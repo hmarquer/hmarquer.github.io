@@ -26,10 +26,10 @@ tags:
 ![[teo-lectura-unica.pdf]]
 
 ## Referencias
-- [constante](./constante.md)
-- [formula](./formula.md)
-- [lem-complejidad-univoca](./lem-complejidad-univoca.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Constante](constante)
+- [Fórmula](formula)
+- [Lem complejidad univoca](lem-complejidad-univoca)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Término](termino)
+- [Variables](variables)
 

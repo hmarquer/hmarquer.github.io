@@ -29,14 +29,14 @@ tags:
 ![[lem-preservacion-formulas-existenciales.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [formula-existencial](./formula-existencial.md)
-- [formula-literal](./formula-literal.md)
-- [inmersion-estructuras](./inmersion-estructuras.md)
-- [lem-preservacion-formulas-sin-cuantificadores-inmersion](./lem-preservacion-formulas-sin-cuantificadores-inmersion.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [satisfaccion](./satisfaccion.md)
+- [Complejidad](complejidad)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Fórmula existencial](formula-existencial)
+- [Fórmula literal](formula-literal)
+- [Inmersión de estructuras](inmersion-estructuras)
+- [Preservación de fórmulas sin cuantificadores por una inmersión](lem-preservacion-formulas-sin-cuantificadores-inmersion)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Satisfacción](satisfaccion)
 

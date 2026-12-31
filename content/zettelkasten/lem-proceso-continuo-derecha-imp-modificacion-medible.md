@@ -22,9 +22,9 @@ tags:
 ![[lem-proceso-continuo-derecha-imp-modificacion-medible.pdf]]
 
 ## Referencias
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [lem-proceso-trayectorias-continuas-imp-medible](./lem-proceso-trayectorias-continuas-imp-medible.md)
-- [lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles](./lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-medible](./proceso-estocastico-medible.md)
+- [Fn continua derecha](fn-continua-derecha)
+- [Lem proceso trayectorias continuas imp medible](lem-proceso-trayectorias-continuas-imp-medible)
+- [Lem procesos estocasticos modificados trayectorias continuas imp indistinguibles](lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico medible](proceso-estocastico-medible)
 

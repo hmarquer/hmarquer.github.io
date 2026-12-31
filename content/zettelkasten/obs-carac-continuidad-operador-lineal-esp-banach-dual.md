@@ -23,10 +23,10 @@ tags:
 ![[obs-carac-continuidad-operador-lineal-esp-banach-dual.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [cor-esp-normado-separacion-puntos](./cor-esp-normado-separacion-puntos.md)
-- [dual-topologico](./dual-topologico.md)
-- [esp-banach](./esp-banach.md)
-- [teo-carac-continuidad-operador-lineal-esp-banach](./teo-carac-continuidad-operador-lineal-esp-banach.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Corolario de separación de puntos en un espacio normado](cor-esp-normado-separacion-puntos)
+- [Dual topológico](dual-topologico)
+- [Espacio de Banach](esp-banach)
+- [Caracterización de la continuidad de un operador lineal entre espacios de Banach](teo-carac-continuidad-operador-lineal-esp-banach)
 

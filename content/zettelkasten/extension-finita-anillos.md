@@ -19,6 +19,6 @@ tags:
 ![[extension-finita-anillos.pdf]]
 
 ## Referencias
-- [extension-anillos](./extension-anillos.md)
-- [modulo-finitamente-generado](./modulo-finitamente-generado.md)
+- [Extensión de anillos](extension-anillos)
+- [Modulo finitamente generado](modulo-finitamente-generado)
 

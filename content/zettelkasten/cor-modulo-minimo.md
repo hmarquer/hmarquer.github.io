@@ -21,8 +21,8 @@ tags:
 ![[cor-modulo-minimo.pdf]]
 
 ## Referencias
-- [cor-continuacion-analitica](./cor-continuacion-analitica.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-modulo-maximo](./teo-modulo-maximo.md)
+- [Principio de continuación analítica](cor-continuacion-analitica)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Principio del módulo máximo](teo-modulo-maximo)
 

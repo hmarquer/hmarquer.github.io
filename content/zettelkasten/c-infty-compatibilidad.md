@@ -28,7 +28,7 @@ tags:
 ![[c-infty-compatibilidad.pdf]]
 
 ## Referencias
-- [carta](./carta.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Carta](carta)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Relación de equivalencia](relacion-equivalencia)
 

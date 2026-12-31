@@ -31,8 +31,8 @@ tags:
 ![[prop-metrica-poincare.pdf]]
 
 ## Referencias
-- [lem-desigualdad-triangular-producto-hiperbolico](./lem-desigualdad-triangular-producto-hiperbolico.md)
-- [metrica](./metrica.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
-- [teo-metrica-pseudohiperbolica-desigualdad-triangular-generalizada](./teo-metrica-pseudohiperbolica-desigualdad-triangular-generalizada.md)
+- [Lem Desigualdad Triangular Producto Hiperbolico](lem-desigualdad-triangular-producto-hiperbolico)
+- [Métrica](metrica)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
+- [Teo Metrica Pseudohiperbolica Desigualdad Triangular Generalizada](teo-metrica-pseudohiperbolica-desigualdad-triangular-generalizada)
 

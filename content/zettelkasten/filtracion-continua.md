@@ -22,7 +22,7 @@ tags:
 ![[filtracion-continua.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [sigma-algebra-limite-derecha](./sigma-algebra-limite-derecha.md)
-- [sigma-algebra-limite-izquierda](./sigma-algebra-limite-izquierda.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Sigma algebra limite derecha](sigma-algebra-limite-derecha)
+- [Sigma algebra limite izquierda](sigma-algebra-limite-izquierda)
 

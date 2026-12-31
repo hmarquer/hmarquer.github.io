@@ -19,6 +19,6 @@ tags:
 ![[esp-topologicos-homotopicamente-equivalentes.pdf]]
 
 ## Referencias
-- [equivalencia-homotopica](./equivalencia-homotopica.md)
-- [esp-topologico](./esp-topologico.md)
+- [Equivalencia homotópica](equivalencia-homotopica)
+- [Espacio topológico](esp-topologico)
 

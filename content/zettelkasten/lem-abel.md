@@ -18,5 +18,5 @@ tags:
 ![[lem-abel.pdf]]
 
 ## Referencias
-- [serie-formal-potencias](./serie-formal-potencias.md)
+- [Serie formal de potencias](serie-formal-potencias)
 

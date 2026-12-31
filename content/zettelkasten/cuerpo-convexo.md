@@ -16,5 +16,5 @@ backlinks:
 ![[cuerpo-convexo.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
+- [Conjunto convexo](con-convexo)
 

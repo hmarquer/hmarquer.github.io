@@ -14,5 +14,5 @@ references:
 ![[gradiente.pdf]]
 
 ## Referencias
-- [fn-diferenciable](./fn-diferenciable.md)
+- [Función diferenciable](fn-diferenciable)
 

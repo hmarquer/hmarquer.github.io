@@ -14,5 +14,5 @@ references:
 ![[nucleo-morfismo-grupos.pdf]]
 
 ## Referencias
-- [morfismo-grupos](./morfismo-grupos.md)
+- [Morfismo de grupos](morfismo-grupos)
 

@@ -22,6 +22,6 @@ tags:
 ![[lem-convergencia-uniforme-compactos-imp-continuidad.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [convergencia-uniforme-compactos](./convergencia-uniforme-compactos.md)
+- [Continuidad](continuidad)
+- [Convergencia Uniforme Compactos](convergencia-uniforme-compactos)
 

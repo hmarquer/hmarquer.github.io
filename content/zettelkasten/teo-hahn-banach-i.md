@@ -28,11 +28,11 @@ tags:
 ![[teo-hahn-banach-i.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [funcional-minkowski](./funcional-minkowski.md)
-- [lem-apl-lineal-complejo-reduccion-real](./lem-apl-lineal-complejo-reduccion-real.md)
-- [seminorma](./seminorma.md)
-- [subesp-vectorial](./subesp-vectorial.md)
-- [teo-extension-apl-lineal-minkowski](./teo-extension-apl-lineal-minkowski.md)
+- [Aplicación lineal](apl-lineal)
+- [Espacio vectorial](esp-vectorial)
+- [Funcional de Minkowski](funcional-minkowski)
+- [Lema de reducción a la parte real para aplicaciones lineales complejas](lem-apl-lineal-complejo-reduccion-real)
+- [Seminorma](seminorma)
+- [Subespacio vectorial](subesp-vectorial)
+- [Teorema de extensión de una aplicación lineal según un funcional de Minkowski](teo-extension-apl-lineal-minkowski)
 

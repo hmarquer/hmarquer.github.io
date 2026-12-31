@@ -19,6 +19,6 @@ tags:
 ![[teo-desigualdad-cauchy.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-formula-integral-cauchy-derivadas](./teo-formula-integral-cauchy-derivadas.md)
+- [Función holomorfa](fn-holomorfa)
+- [Fórmula integral de Cauchy para derivadas de orden arbitrario](teo-formula-integral-cauchy-derivadas)
 

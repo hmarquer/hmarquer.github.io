@@ -24,6 +24,6 @@ tags:
 ![[seminorma.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
 

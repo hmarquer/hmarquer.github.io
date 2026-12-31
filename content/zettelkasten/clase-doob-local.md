@@ -24,9 +24,9 @@ tags:
 ![[clase-doob-local.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [integrabilidad-uniforme](./integrabilidad-uniforme.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Fn continua derecha](fn-continua-derecha)
+- [Integrabilidad uniforme](integrabilidad-uniforme)
+- [Proceso estocástico](proceso-estocastico)
+- [Tiempo parada continuo](tiempo-parada-continuo)
 

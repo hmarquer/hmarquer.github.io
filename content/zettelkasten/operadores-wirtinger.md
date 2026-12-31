@@ -28,5 +28,5 @@ tags:
 ![[operadores-wirtinger.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
+- [Dominio](dominio)
 

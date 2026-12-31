@@ -20,5 +20,5 @@ tags:
 ![[sigma-algebra-limite-derecha.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
 

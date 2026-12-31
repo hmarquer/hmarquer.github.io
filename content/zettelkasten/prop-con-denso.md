@@ -26,6 +26,6 @@ tags:
 ![[prop-con-denso.pdf]]
 
 ## Referencias
-- [con-denso](./con-denso.md)
-- [esp-topologico](./esp-topologico.md)
+- [Conjunto denso](con-denso)
+- [Espacio topológico](esp-topologico)
 

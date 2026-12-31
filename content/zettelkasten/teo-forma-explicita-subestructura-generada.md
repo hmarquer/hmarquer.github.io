@@ -22,9 +22,9 @@ tags:
 ![[teo-forma-explicita-subestructura-generada.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [subestructura-generada](./subestructura-generada.md)
-- [termino](./termino.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Interpretación de términos](interpretacion-terminos)
+- [Subestructura generada](subestructura-generada)
+- [Término](termino)
 

@@ -22,7 +22,7 @@ tags:
 ![[clausura-universal.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [formula](./formula.md)
-- [variable-simple-formula-libre-ligada](./variable-simple-formula-libre-ligada.md)
+- [Enunciado](enunciado)
+- [Fórmula](formula)
+- [Variable simple formula libre ligada](variable-simple-formula-libre-ligada)
 

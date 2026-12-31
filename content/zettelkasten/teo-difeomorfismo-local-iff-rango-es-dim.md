@@ -24,11 +24,11 @@ tags:
 ![[teo-difeomorfismo-local-iff-rango-es-dim.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [difeomorfismo](./difeomorfismo.md)
-- [difeomorfismo-local](./difeomorfismo-local.md)
-- [isomorfismo-esp-vec](./isomorfismo-esp-vec.md)
-- [rango-apl-diferenciable](./rango-apl-diferenciable.md)
-- [teo-fn-inversa](./teo-fn-inversa.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Difeomorfismo](difeomorfismo)
+- [Difeomorfismo local](difeomorfismo-local)
+- [Isomorfismo entre espacios vectoriales](isomorfismo-esp-vec)
+- [Rango-apl-diferenciable](rango-apl-diferenciable)
+- [Teorema de la función inversa](teo-fn-inversa)
+- [Variedad diferenciable](variedad-diferenciable)
 

@@ -19,8 +19,8 @@ backlinks:
 ![[fn-holomorfa-dentro-camino.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [conexion-simple](./conexion-simple.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Camino](camino)
+- [Conexión simple](conexion-simple)
+- [Curva cerrada](curva-cerrada)
+- [Función holomorfa](fn-holomorfa)
 

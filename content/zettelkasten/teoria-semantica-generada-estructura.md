@@ -28,11 +28,11 @@ tags:
 ![[teoria-semantica-generada-estructura.pdf]]
 
 ## Referencias
-- [consecuencia-semantica](./consecuencia-semantica.md)
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [modelo](./modelo.md)
-- [satisfaccion](./satisfaccion.md)
-- [satisfacibilidad](./satisfacibilidad.md)
-- [teoria-semantica](./teoria-semantica.md)
+- [Consecuencia semántica](consecuencia-semantica)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Modelo](modelo)
+- [Satisfacción](satisfaccion)
+- [Satisfacibilidad](satisfacibilidad)
+- [Teoría semántica](teoria-semantica)
 

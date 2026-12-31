@@ -21,8 +21,8 @@ tags:
 ![[lem-aut-disco-unidad-grupo.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [grupo](./grupo.md)
-- [lem-localmente-inyectiva-implica-inversa-no-nula](./lem-localmente-inyectiva-implica-inversa-no-nula.md)
-- [teo-fn-inversa-holomorfas](./teo-fn-inversa-holomorfas.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Grupo](grupo)
+- [Lem localmente inyectiva implica inversa no nula](lem-localmente-inyectiva-implica-inversa-no-nula)
+- [Teorema de la función inversa para funciones holomorfas](teo-fn-inversa-holomorfas)
 

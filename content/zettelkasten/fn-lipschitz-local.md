@@ -16,7 +16,7 @@ references:
 ![[fn-lipschitz-local.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [esp-metrico](./esp-metrico.md)
-- [fn-lipschitz](./fn-lipschitz.md)
+- [Compacidad](compacidad)
+- [Espacio métrico](esp-metrico)
+- [Función Lipschitz](fn-lipschitz)
 

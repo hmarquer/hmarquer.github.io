@@ -26,7 +26,7 @@ tags:
 ![[varianza.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [fn-integrable](./fn-integrable.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Esperanza](esperanza)
+- [Función integrable](fn-integrable)
+- [Variable aleatoria](var-aleatoria)
 

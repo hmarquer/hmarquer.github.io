@@ -26,7 +26,7 @@ tags:
 ![[satisfacibilidad.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [modelo](./modelo.md)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Modelo](modelo)
 

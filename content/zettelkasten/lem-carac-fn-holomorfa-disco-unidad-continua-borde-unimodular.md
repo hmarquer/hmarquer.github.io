@@ -21,8 +21,8 @@ tags:
 ![[lem-carac-fn-holomorfa-disco-unidad-continua-borde-unimodular.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
-- [teo-modulo-maximo](./teo-modulo-maximo.md)
+- [Continuidad](continuidad)
+- [Función holomorfa](fn-holomorfa)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
+- [Principio del módulo máximo](teo-modulo-maximo)
 

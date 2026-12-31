@@ -25,6 +25,6 @@ tags:
 ![[prop-base-alguna-topologia.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [topologia](./topologia.md)
+- [Base de una topología](base-topologia)
+- [Topología](topologia)
 

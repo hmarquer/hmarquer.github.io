@@ -52,6 +52,6 @@ tags:
 ![[apl-lineal.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [esp-vectorial](./esp-vectorial.md)
+- [Cuerpo](cuerpo)
+- [Espacio vectorial](esp-vectorial)
 

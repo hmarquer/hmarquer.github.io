@@ -18,5 +18,5 @@ tags:
 ![[propiedad-local.pdf]]
 
 ## Referencias
-- [topologia](./topologia.md)
+- [Topología](topologia)
 

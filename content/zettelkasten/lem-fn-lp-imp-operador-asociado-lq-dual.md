@@ -31,15 +31,15 @@ tags:
 ![[lem-fn-lp-imp-operador-asociado-lq-dual.pdf]]
 
 ## Referencias
-- [desigualdad-holder](./desigualdad-holder.md)
-- [dual-topologico](./dual-topologico.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [esp-medida-semifinito](./esp-medida-semifinito.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [integral](./integral.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [norma-lp](./norma-lp.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
-- [signo-complejo](./signo-complejo.md)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Dual topológico](dual-topologico)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Esp medida semifinito](esp-medida-semifinito)
+- [Exponente conjugado](exponente-conjugado)
+- [Integral](integral)
+- [Linealidad de la integral](linealidad-integral)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
+- [Signo complejo](signo-complejo)
 

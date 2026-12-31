@@ -20,7 +20,7 @@ tags:
 ![[cor-fn-holomorfa-acotada-no-anula-cota-derivada.pdf]]
 
 ## Referencias
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-fn-holomorfa-disco-unidad-no-anula-cota-derivada](./teo-fn-holomorfa-disco-unidad-no-anula-cota-derivada.md)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
+- [Teo Fn Holomorfa Disco Unidad No Anula Cota Derivada](teo-fn-holomorfa-disco-unidad-no-anula-cota-derivada)
 

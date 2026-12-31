@@ -22,7 +22,7 @@ tags:
 ![[ejer-adjunto-identidad.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
-- [operador-adjunto](./operador-adjunto.md)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
+- [Operador adjunto](operador-adjunto)
 

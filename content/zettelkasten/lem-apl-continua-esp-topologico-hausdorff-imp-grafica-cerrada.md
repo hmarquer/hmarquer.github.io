@@ -23,8 +23,8 @@ tags:
 ![[lem-apl-continua-esp-topologico-hausdorff-imp-grafica-cerrada.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [topologia-producto](./topologia-producto.md)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Topología producto](topologia-producto)
 

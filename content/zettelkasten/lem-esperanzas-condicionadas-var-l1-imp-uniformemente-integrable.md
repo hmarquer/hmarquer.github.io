@@ -23,12 +23,12 @@ backlinks:
 ![[lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable.pdf]]
 
 ## Referencias
-- [desigualdad-jensen-condicional](./desigualdad-jensen-condicional.md)
-- [desigualdad-markov](./desigualdad-markov.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-integrable](./fn-integrable.md)
-- [integrabilidad-uniforme](./integrabilidad-uniforme.md)
-- [lem-integral-absolutamente-continua](./lem-integral-absolutamente-continua.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Desigualdad jensen condicional](desigualdad-jensen-condicional)
+- [Desigualdad de Markov](desigualdad-markov)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función integrable](fn-integrable)
+- [Integrabilidad uniforme](integrabilidad-uniforme)
+- [Lem integral absolutamente continua](lem-integral-absolutamente-continua)
+- [$\sigma$-álgebra](sigma-algebra)
 

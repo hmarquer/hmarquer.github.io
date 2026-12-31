@@ -23,8 +23,8 @@ tags:
 ![[teo-gram-schmidt.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [indep-lineal](./indep-lineal.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
-- [subesp-vectorial-generado](./subesp-vectorial-generado.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Independencia lineal](indep-lineal)
+- [Sistema ortonormal](sistema-ortonormal)
+- [Subespacio vectorial generado](subesp-vectorial-generado)
 

@@ -19,6 +19,6 @@ tags:
 ![[teo-extension-tietze.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-metrizable](./esp-metrizable.md)
+- [Continuidad](continuidad)
+- [Espacio topológico metrizable](esp-metrizable)
 

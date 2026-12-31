@@ -25,8 +25,8 @@ tags:
 ![[apl-recubridora-diferenciable.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [componente-conexa](./componente-conexa.md)
-- [difeomorfismo](./difeomorfismo.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Componente conexa](componente-conexa)
+- [Difeomorfismo](difeomorfismo)
+- [Variedad diferenciable](variedad-diferenciable)
 

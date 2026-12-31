@@ -23,5 +23,5 @@ tags:
 ![[premedida.pdf]]
 
 ## Referencias
-- [algebra-conjuntos](./algebra-conjuntos.md)
+- [Álgebra de conjuntos](algebra-conjuntos)
 

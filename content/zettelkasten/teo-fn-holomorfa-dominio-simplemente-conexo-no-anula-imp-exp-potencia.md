@@ -26,8 +26,8 @@ tags:
 ![[teo-fn-holomorfa-dominio-simplemente-conexo-no-anula-imp-exp-potencia.pdf]]
 
 ## Referencias
-- [conexion-simple](./conexion-simple.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-fn-holomorfa-imp-exists-primitiva](./teo-fn-holomorfa-imp-exists-primitiva.md)
+- [Conexión simple](conexion-simple)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Toda función holomorfa tiene primitiva holomorfa](teo-fn-holomorfa-imp-exists-primitiva)
 

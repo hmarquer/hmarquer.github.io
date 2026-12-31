@@ -23,8 +23,8 @@ tags:
 ![[lem-relacion-equivalencia-abierta-hausdorff.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [relacion-equivalencia-abierta](./relacion-equivalencia-abierta.md)
-- [topologia](./topologia.md)
+- [Aplicación abierta](apl-abierta)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Relación de equivalencia abierta](relacion-equivalencia-abierta)
+- [Topología](topologia)
 

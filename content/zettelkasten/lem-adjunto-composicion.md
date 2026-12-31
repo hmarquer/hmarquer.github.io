@@ -22,7 +22,7 @@ tags:
 ![[lem-adjunto-composicion.pdf]]
 
 ## Referencias
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [norma](./norma.md)
-- [operador-adjunto](./operador-adjunto.md)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Norma](norma)
+- [Operador adjunto](operador-adjunto)
 

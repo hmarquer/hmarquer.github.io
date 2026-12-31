@@ -25,9 +25,9 @@ tags:
 ![[teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados.pdf]]
 
 ## Referencias
-- [con-acotado](./con-acotado.md)
-- [con-cerrado](./con-cerrado.md)
-- [distancia-hausdorff](./distancia-hausdorff.md)
-- [esp-metrico](./esp-metrico.md)
-- [metrica](./metrica.md)
+- [Conjunto acotado](con-acotado)
+- [Conjunto cerrado](con-cerrado)
+- [Distancia de Hausdorff](distancia-hausdorff)
+- [Espacio métrico](esp-metrico)
+- [Métrica](metrica)
 

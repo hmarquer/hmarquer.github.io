@@ -18,5 +18,5 @@ tags:
 ![[lem-tiempos-parada-imp-min-max-suma-tiempo-parada.pdf]]
 
 ## Referencias
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [Tiempo parada continuo](tiempo-parada-continuo)
 

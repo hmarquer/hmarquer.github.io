@@ -20,7 +20,7 @@ tags:
 ![[cor-3-puntos-recta-hiperbolica.pdf]]
 
 ## Referencias
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
-- [recta-hiperbolica](./recta-hiperbolica.md)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
+- [Recta Hiperbolica](recta-hiperbolica)
 

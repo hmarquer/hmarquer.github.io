@@ -18,7 +18,7 @@ backlinks:
 ![[teo-cambio-variables-integral-rn.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-medible](./fn-medible.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función medible](fn-medible)
 

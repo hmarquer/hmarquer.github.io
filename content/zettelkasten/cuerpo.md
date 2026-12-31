@@ -72,6 +72,6 @@ tags:
 ![[cuerpo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [cuerpo](./cuerpo.md)
+- [Anillo](anillo)
+- [Cuerpo](cuerpo)
 

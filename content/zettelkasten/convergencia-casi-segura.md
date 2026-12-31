@@ -29,6 +29,6 @@ tags:
 ![[convergencia-casi-segura.pdf]]
 
 ## Referencias
-- [convergencia-puntual](./convergencia-puntual.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Convergencia puntual de funciones](convergencia-puntual)
+- [Variable aleatoria](var-aleatoria)
 

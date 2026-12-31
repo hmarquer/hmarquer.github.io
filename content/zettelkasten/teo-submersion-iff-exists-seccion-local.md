@@ -25,9 +25,9 @@ tags:
 ![[teo-submersion-iff-exists-seccion-local.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [seccion-apl-diferenciable](./seccion-apl-diferenciable.md)
-- [seccion-local-apl-diferenciable](./seccion-local-apl-diferenciable.md)
-- [submersion](./submersion.md)
-- [teo-cartas-adaptadas-submersion](./teo-cartas-adaptadas-submersion.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Sección de una aplicación diferenciable](seccion-apl-diferenciable)
+- [Sección local de una aplicación diferenciable](seccion-local-apl-diferenciable)
+- [Submersión](submersion)
+- [Teo-cartas-adaptadas-submersion](teo-cartas-adaptadas-submersion)
 

@@ -26,9 +26,9 @@ tags:
 ![[teo-aut-disco-unidad-parametros.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
-- [obs-aut-disco-unidad-fija-origen-imp-rotacion](./obs-aut-disco-unidad-fija-origen-imp-rotacion.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
+- [Obs aut disco unidad fija origen imp rotacion](obs-aut-disco-unidad-fija-origen-imp-rotacion)
 

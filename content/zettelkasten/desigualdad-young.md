@@ -23,5 +23,5 @@ tags:
 ![[desigualdad-young.pdf]]
 
 ## Referencias
-- [exponente-conjugado](./exponente-conjugado.md)
+- [Exponente conjugado](exponente-conjugado)
 

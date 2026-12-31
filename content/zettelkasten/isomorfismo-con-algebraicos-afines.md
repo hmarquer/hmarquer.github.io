@@ -23,5 +23,5 @@ tags:
 ![[isomorfismo-con-algebraicos-afines.pdf]]
 
 ## Referencias
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
 

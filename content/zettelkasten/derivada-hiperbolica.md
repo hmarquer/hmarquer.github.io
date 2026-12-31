@@ -31,8 +31,8 @@ tags:
 ![[derivada-hiperbolica.pdf]]
 
 ## Referencias
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [lem-comparacion-metricas-pseudohiperbolica-poincare-euclidea](./lem-comparacion-metricas-pseudohiperbolica-poincare-euclidea.md)
-- [prop-metrica-poincare](./prop-metrica-poincare.md)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
+- [Lem comparacion metricas pseudohiperbolica poincare euclidea](lem-comparacion-metricas-pseudohiperbolica-poincare-euclidea)
+- [Prop metrica poincare](prop-metrica-poincare)
 

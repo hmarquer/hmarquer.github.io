@@ -28,7 +28,7 @@ tags:
 ![[embebimiento.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [homeomorfismo](./homeomorfismo.md)
-- [inmersion](./inmersion.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Homeomorfismo](homeomorfismo)
+- [Inmersión](inmersion)
 

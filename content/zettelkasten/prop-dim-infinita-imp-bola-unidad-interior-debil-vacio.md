@@ -20,7 +20,7 @@ tags:
 ![[prop-dim-infinita-imp-bola-unidad-interior-debil-vacio.pdf]]
 
 ## Referencias
-- [esp-banach](./esp-banach.md)
-- [prop-dim-infinita-imp-clausura-debil-esfera-bola](./prop-dim-infinita-imp-clausura-debil-esfera-bola.md)
-- [topologia-debil](./topologia-debil.md)
+- [Espacio de Banach](esp-banach)
+- [En dimensión infinita, la clausura débil de la esfera es la bola cerrada](prop-dim-infinita-imp-clausura-debil-esfera-bola)
+- [Topología débil](topologia-debil)
 

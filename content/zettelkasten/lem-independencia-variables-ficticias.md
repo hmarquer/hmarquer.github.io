@@ -26,11 +26,11 @@ tags:
 ![[lem-independencia-variables-ficticias.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Complejidad](complejidad)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Término](termino)
+- [Variables](variables)
 

@@ -21,8 +21,8 @@ tags:
 ![[prop-comparacion-topologias-bases.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [comparacion-topologias](./comparacion-topologias.md)
-- [prop-base-topologia](./prop-base-topologia.md)
-- [topologia](./topologia.md)
+- [Base de una topología](base-topologia)
+- [Comparación de topologías](comparacion-topologias)
+- [Condición necesaria y suficiente para ser base de una topología concreta](prop-base-topologia)
+- [Topología](topologia)
 

@@ -28,10 +28,10 @@ tags:
 ![[prop-inclusion-lp-esp-finito.pdf]]
 
 ## Referencias
-- [desigualdad-holder](./desigualdad-holder.md)
-- [desigualdad-jensen](./desigualdad-jensen.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida-finito](./esp-medida-finito.md)
-- [fn-convexa](./fn-convexa.md)
-- [norma-lp](./norma-lp.md)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Desigualdad de Jensen](desigualdad-jensen)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio medida finito](esp-medida-finito)
+- [Función convexa](fn-convexa)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

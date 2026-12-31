@@ -25,11 +25,11 @@ tags:
 ![[obs-cambio-variables.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [formula](./formula.md)
-- [substitucion-formulas](./substitucion-formulas.md)
-- [substitucion-terminos](./substitucion-terminos.md)
-- [termino](./termino.md)
-- [variable-simple-formula-libre-ligada](./variable-simple-formula-libre-ligada.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Fórmula](formula)
+- [Substitución en fórmulas](substitucion-formulas)
+- [Substitución en términos](substitucion-terminos)
+- [Término](termino)
+- [Variable simple formula libre ligada](variable-simple-formula-libre-ligada)
+- [Variables](variables)
 

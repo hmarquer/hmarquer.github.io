@@ -20,7 +20,7 @@ tags:
 ![[polinomio-homogeneo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [grado-polinomio](./grado-polinomio.md)
-- [monomio](./monomio.md)
+- [Anillo](anillo)
+- [Grado polinomio](grado-polinomio)
+- [Monomio](monomio)
 

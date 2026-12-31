@@ -33,6 +33,6 @@ tags:
 ![[morfismo-con-algebraicos-afines.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [fn-regular-con-algebraico-afin](./fn-regular-con-algebraico-afin.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Función regular de variedad algebraica afín](fn-regular-con-algebraico-afin)
 

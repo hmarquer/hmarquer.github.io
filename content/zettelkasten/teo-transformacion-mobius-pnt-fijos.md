@@ -22,7 +22,7 @@ tags:
 ![[teo-transformacion-mobius-pnt-fijos.pdf]]
 
 ## Referencias
-- [plano-complejo-extendido](./plano-complejo-extendido.md)
-- [pnt-fijo](./pnt-fijo.md)
-- [transformacion-mobius](./transformacion-mobius.md)
+- [Plano complejo extendido](plano-complejo-extendido)
+- [Punto fijo](pnt-fijo)
+- [Transformación de Möbius](transformacion-mobius)
 

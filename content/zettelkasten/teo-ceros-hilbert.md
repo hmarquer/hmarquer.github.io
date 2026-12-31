@@ -26,11 +26,11 @@ tags:
 ![[teo-ceros-hilbert.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [cuerpo](./cuerpo.md)
-- [cuerpo-algebraicamente-cerrado](./cuerpo-algebraicamente-cerrado.md)
-- [ideal](./ideal.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [radical-ideal](./radical-ideal.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Cuerpo](cuerpo)
+- [Cuerpo algebraicamente cerrado](cuerpo-algebraicamente-cerrado)
+- [Ideal](ideal)
+- [Ideal de anulación](ideal-anulacion)
+- [Radical de un ideal](radical-ideal)
 

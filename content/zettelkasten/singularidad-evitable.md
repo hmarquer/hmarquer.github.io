@@ -29,6 +29,6 @@ tags:
 ![[singularidad-evitable.pdf]]
 
 ## Referencias
-- [limite-fn](./limite-fn.md)
-- [singularidad-aislada](./singularidad-aislada.md)
+- [Límite de una función](limite-fn)
+- [Singularidad aislada](singularidad-aislada)
 

@@ -22,7 +22,7 @@ tags:
 ![[cor-transformacion-mobius-3-pnt-fijos.pdf]]
 
 ## Referencias
-- [pnt-fijo](./pnt-fijo.md)
-- [teo-transformacion-mobius-pnt-fijos](./teo-transformacion-mobius-pnt-fijos.md)
-- [transformacion-mobius](./transformacion-mobius.md)
+- [Punto fijo](pnt-fijo)
+- [Teorema de puntos fijos de una transformación de Möbius](teo-transformacion-mobius-pnt-fijos)
+- [Transformación de Möbius](transformacion-mobius)
 

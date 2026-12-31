@@ -33,11 +33,11 @@ tags:
 ![[teo-cubrimiento-bloch-invariante.pdf]]
 
 ## Referencias
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [dominio](./dominio.md)
-- [fn-cubrimiento-landau](./fn-cubrimiento-landau.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [lem-distorsion-hiperbolica-euclidea-global](./lem-distorsion-hiperbolica-euclidea-global.md)
-- [lem-invarianza-derivada-hiperbolica-aut-disco-unidad](./lem-invarianza-derivada-hiperbolica-aut-disco-unidad.md)
-- [teo-cubrimiento-landau](./teo-cubrimiento-landau.md)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Dominio](dominio)
+- [Función del cubrimiento de Landau](fn-cubrimiento-landau)
+- [Función holomorfa](fn-holomorfa)
+- [Lem Distorsion Hiperbolica Euclidea Global](lem-distorsion-hiperbolica-euclidea-global)
+- [Lem Invarianza Derivada Hiperbolica Aut Disco Unidad](lem-invarianza-derivada-hiperbolica-aut-disco-unidad)
+- [Teorema del cubrimiento de Landau](teo-cubrimiento-landau)
 

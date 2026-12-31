@@ -30,7 +30,7 @@ tags:
 ![[lem-fatou.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
 

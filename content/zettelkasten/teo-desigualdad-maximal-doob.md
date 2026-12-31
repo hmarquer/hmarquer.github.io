@@ -18,5 +18,5 @@ tags:
 ![[teo-desigualdad-maximal-doob.pdf]]
 
 ## Referencias
-- [submartingala](./submartingala.md)
+- [Submartingala](submartingala)
 

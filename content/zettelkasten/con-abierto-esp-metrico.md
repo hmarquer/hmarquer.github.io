@@ -13,6 +13,7 @@ backlinks:
   - cor-fn-convexa-imp-derivable-salvo-con-numerable
   - cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica
   - ejem-topologia-metrica
+  - lem-aprox-indicatriz-compacto-abierto-continua
   - lem-operador-maximal-bolas-medible
   - prop-carac-con-abiertos-esp-metrico
   - prop-con-abiertos-esp-metrico
@@ -32,6 +33,6 @@ tags:
 ![[con-abierto-esp-metrico.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [esp-metrico](./esp-metrico.md)
+- [Bola abierta](bola-abierta)
+- [Espacio métrico](esp-metrico)
 

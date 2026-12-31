@@ -30,11 +30,11 @@ tags:
 ![[teo-esp-lp-debil-esp-cuasinormado.pdf]]
 
 ## Referencias
-- [cuasinorma](./cuasinorma.md)
-- [esp-lp-debil](./esp-lp-debil.md)
-- [esp-medida](./esp-medida.md)
-- [fn-distribucion](./fn-distribucion.md)
-- [lem-esp-lp-debil-esp-vectorial](./lem-esp-lp-debil-esp-vectorial.md)
-- [lem-esp-lp-normado](./lem-esp-lp-normado.md)
-- [prop-fn-distribucion](./prop-fn-distribucion.md)
+- [Cuasinorma](cuasinorma)
+- [Esp lp debil](esp-lp-debil)
+- [Espacio de medida](esp-medida)
+- [Fn distribucion](fn-distribucion)
+- [Todo espacio $\mathcal{L}^{p, \infty}$ es un espacio vectorial](lem-esp-lp-debil-esp-vectorial)
+- [Todo espacio $L^p$ es un espacio normado](lem-esp-lp-normado)
+- [Prop fn distribucion](prop-fn-distribucion)
 

@@ -84,5 +84,5 @@ tags:
 ![[anillo.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
+- [Grupo](grupo)
 

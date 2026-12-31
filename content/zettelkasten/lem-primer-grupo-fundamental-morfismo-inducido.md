@@ -20,7 +20,7 @@ tags:
 ![[lem-primer-grupo-fundamental-morfismo-inducido.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [morfismo-grupos](./morfismo-grupos.md)
-- [primer-grupo-fundamental](./primer-grupo-fundamental.md)
+- [Continuidad](continuidad)
+- [Morfismo de grupos](morfismo-grupos)
+- [Primer grupo fundamental](primer-grupo-fundamental)
 

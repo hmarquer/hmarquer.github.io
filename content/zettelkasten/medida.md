@@ -36,5 +36,5 @@ tags:
 ![[medida.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
+- [Espacio medible](esp-medible)
 

@@ -23,8 +23,8 @@ tags:
 ![[teoria-semantica-universal.pdf]]
 
 ## Referencias
-- [axiomatizacion-teoria-semantica](./axiomatizacion-teoria-semantica.md)
-- [enunciado](./enunciado.md)
-- [formula-universal](./formula-universal.md)
-- [teoria-semantica](./teoria-semantica.md)
+- [Axiomatización de una teoría](axiomatizacion-teoria-semantica)
+- [Enunciado](enunciado)
+- [Fórmula universal](formula-universal)
+- [Teoría semántica](teoria-semantica)
 

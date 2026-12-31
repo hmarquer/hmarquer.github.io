@@ -23,10 +23,10 @@ tags:
 ![[teo-preservacion-formulas-horn-producto.pdf]]
 
 ## Referencias
-- [equivalencia-semantica](./equivalencia-semantica.md)
-- [estructura](./estructura.md)
-- [estructura-producto](./estructura-producto.md)
-- [evaluacion](./evaluacion.md)
-- [formula-horn](./formula-horn.md)
-- [satisfaccion](./satisfaccion.md)
+- [Equivalencia semantica](equivalencia-semantica)
+- [Estructura](estructura)
+- [Estructura producto](estructura-producto)
+- [Evaluación](evaluacion)
+- [Fórmula de Horn](formula-horn)
+- [Satisfacción](satisfaccion)
 

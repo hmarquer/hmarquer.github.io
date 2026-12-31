@@ -24,10 +24,10 @@ tags:
 ![[prop-clase-ck-velocidad-convergencia-uniforme-fourier.pdf]]
 
 ## Referencias
-- [desigualdad-cauchy-schwarz](./desigualdad-cauchy-schwarz.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [lem-serie-fourier-derivada](./lem-serie-fourier-derivada.md)
-- [norma-lp](./norma-lp.md)
-- [prop-criterio-dini](./prop-criterio-dini.md)
-- [teo-identidad-plancherel](./teo-identidad-plancherel.md)
+- [Desigualdad cauchy schwarz](desigualdad-cauchy-schwarz)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Lem serie fourier derivada](lem-serie-fourier-derivada)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Criterio de Dini](prop-criterio-dini)
+- [Identidad de Plancherel](teo-identidad-plancherel)
 

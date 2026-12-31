@@ -23,6 +23,6 @@ tags:
 ![[lem-lambda-sistema-cerrado-interseccion-imp-sigma-algebra.pdf]]
 
 ## Referencias
-- [lambda-sistema](./lambda-sistema.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [$\lambda$-sistema](lambda-sistema)
+- [$\sigma$-álgebra](sigma-algebra)
 

@@ -27,12 +27,12 @@ tags:
 ![[teo-grafica-cerrada.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [esp-banach](./esp-banach.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [lem-apl-continua-esp-topologico-hausdorff-imp-grafica-cerrada](./lem-apl-continua-esp-topologico-hausdorff-imp-grafica-cerrada.md)
-- [lem-apl-lineal-iff-grafica-subesp-vectorial](./lem-apl-lineal-iff-grafica-subesp-vectorial.md)
-- [teo-isomorfismos-banach](./teo-isomorfismos-banach.md)
-- [topologia-producto](./topologia-producto.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Espacio de Banach](esp-banach)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Toda aplicación continua de un espacio topológico a un espacio de Hausdorff tiene gráfica cerrada](lem-apl-continua-esp-topologico-hausdorff-imp-grafica-cerrada)
+- [Una aplicación entre espacios vectoriales es lineal si y solo si su gráfica es un subespacio vectorial](lem-apl-lineal-iff-grafica-subesp-vectorial)
+- [Teorema de Isomorfismos de Banach](teo-isomorfismos-banach)
+- [Topología producto](topologia-producto)
 

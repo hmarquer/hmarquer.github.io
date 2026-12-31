@@ -21,8 +21,8 @@ tags:
 ![[lem-sim-abierta-iff-pi-abierta.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [esp-topologico](./esp-topologico.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
-- [relacion-equivalencia-abierta](./relacion-equivalencia-abierta.md)
+- [Aplicación abierta](apl-abierta)
+- [Espacio topológico](esp-topologico)
+- [Relación de equivalencia](relacion-equivalencia)
+- [Relación de equivalencia abierta](relacion-equivalencia-abierta)
 

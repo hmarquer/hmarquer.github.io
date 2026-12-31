@@ -29,5 +29,5 @@ tags:
 ![[parte-multiplicativa-anillo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
+- [Anillo](anillo)
 

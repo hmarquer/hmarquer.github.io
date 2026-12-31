@@ -22,9 +22,9 @@ tags:
 ![[teo-equivalencia-radio-interno-sup-derivada-hiperbolica.pdf]]
 
 ## Referencias
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [radio-interno](./radio-interno.md)
-- [teo-cubrimiento-bloch-invariante](./teo-cubrimiento-bloch-invariante.md)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Radio Interno](radio-interno)
+- [Teorema del cubrimiento de Bloch invariante](teo-cubrimiento-bloch-invariante)
 

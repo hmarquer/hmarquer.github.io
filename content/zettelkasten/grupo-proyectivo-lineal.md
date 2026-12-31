@@ -17,8 +17,8 @@ references:
 ![[grupo-proyectivo-lineal.pdf]]
 
 ## Referencias
-- [centro-grupo](./centro-grupo.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [grupo-cociente](./grupo-cociente.md)
-- [grupo-lineal](./grupo-lineal.md)
+- [Centro grupo](centro-grupo)
+- [Espacio vectorial](esp-vectorial)
+- [Grupo cociente](grupo-cociente)
+- [Grupo lineal](grupo-lineal)
 

@@ -26,9 +26,9 @@ tags:
 ![[teo-cauchy-goursat-convexo.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [con-convexo](./con-convexo.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
+- [Camino](camino)
+- [Conjunto convexo](con-convexo)
+- [Curva cerrada](curva-cerrada)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
 

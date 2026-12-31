@@ -36,11 +36,11 @@ tags:
 ![[lem-esperanza-condicionada.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Linealidad de la integral](linealidad-integral)
+- [$\sigma$-álgebra](sigma-algebra)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
+- [Variable aleatoria](var-aleatoria)
 

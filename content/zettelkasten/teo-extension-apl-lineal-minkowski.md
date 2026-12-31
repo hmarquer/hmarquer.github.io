@@ -25,9 +25,9 @@ tags:
 ![[teo-extension-apl-lineal-minkowski.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [funcional-minkowski](./funcional-minkowski.md)
-- [lem-zorn](./lem-zorn.md)
-- [subesp-vectorial](./subesp-vectorial.md)
+- [Aplicación lineal](apl-lineal)
+- [Espacio vectorial](esp-vectorial)
+- [Funcional de Minkowski](funcional-minkowski)
+- [Lema de Zorn](lem-zorn)
+- [Subespacio vectorial](subesp-vectorial)
 

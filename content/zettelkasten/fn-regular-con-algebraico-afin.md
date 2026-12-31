@@ -23,6 +23,6 @@ tags:
 ![[fn-regular-con-algebraico-afin.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto algebraico afín](con-algebraico-afin)
 

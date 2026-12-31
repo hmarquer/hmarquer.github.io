@@ -24,9 +24,9 @@ tags:
 ![[lem-estructuras-diferenciables-iguales.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [c-infty-compatibilidad](./c-infty-compatibilidad.md)
-- [difeomorfismo](./difeomorfismo.md)
-- [estructura-diferenciable](./estructura-diferenciable.md)
-- [variedad-topologica](./variedad-topologica.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Compatibilidad $\mathcal{C}^\infty$ entre cartas](c-infty-compatibilidad)
+- [Difeomorfismo](difeomorfismo)
+- [Estructura diferenciable](estructura-diferenciable)
+- [Variedad topológica](variedad-topologica)
 

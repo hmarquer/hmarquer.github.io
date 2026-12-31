@@ -20,5 +20,5 @@ tags:
 ![[ejem-metrica-discreta.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

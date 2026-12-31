@@ -21,6 +21,6 @@ tags:
 ![[obs-propiedades-dilatacion-isotropica.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
 

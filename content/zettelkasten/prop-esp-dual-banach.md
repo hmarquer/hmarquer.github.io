@@ -27,10 +27,10 @@ tags:
 ![[prop-esp-dual-banach.pdf]]
 
 ## Referencias
-- [esp-banach](./esp-banach.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [prop-apl-lineales-continuas-esp-vectorial](./prop-apl-lineales-continuas-esp-vectorial.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
+- [Espacio de Banach](esp-banach)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [Las aplicaciones lineales continuas forman un espacio vectorial](prop-apl-lineales-continuas-esp-vectorial)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
+- [Sucesión de Cauchy](sucesion-cauchy)
 

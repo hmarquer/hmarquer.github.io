@@ -26,7 +26,7 @@ tags:
 ![[soporte-cerrado.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
+- [Clausura](clausura)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
 

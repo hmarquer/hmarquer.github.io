@@ -24,6 +24,6 @@ tags:
 ![[funcional-minkowski.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [seminorma](./seminorma.md)
+- [Espacio vectorial](esp-vectorial)
+- [Seminorma](seminorma)
 

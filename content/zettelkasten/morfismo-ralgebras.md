@@ -26,7 +26,7 @@ tags:
 ![[morfismo-ralgebras.pdf]]
 
 ## Referencias
-- [algebra](./algebra.md)
-- [morfismo-anillos](./morfismo-anillos.md)
-- [morfismo-modulos](./morfismo-modulos.md)
+- [Álgebra](algebra)
+- [Morfismo de anillos](morfismo-anillos)
+- [Morfismo de módulos](morfismo-modulos)
 

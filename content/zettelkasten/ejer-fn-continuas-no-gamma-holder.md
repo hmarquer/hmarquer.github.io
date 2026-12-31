@@ -19,6 +19,6 @@ tags:
 ![[ejer-fn-continuas-no-gamma-holder.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-gamma-holder](./fn-gamma-holder.md)
+- [Continuidad](continuidad)
+- [Función $\gamma$-Hölder](fn-gamma-holder)
 

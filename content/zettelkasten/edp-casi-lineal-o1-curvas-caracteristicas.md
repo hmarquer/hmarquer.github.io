@@ -20,7 +20,7 @@ tags:
 ![[edp-casi-lineal-o1-curvas-caracteristicas.pdf]]
 
 ## Referencias
-- [edp-casi-lineal](./edp-casi-lineal.md)
-- [edp-casi-lineal-o1-sistema-caracteristico](./edp-casi-lineal-o1-sistema-caracteristico.md)
-- [orden-edp](./orden-edp.md)
+- [Ecuación en derivadas parciales casi-lineal](edp-casi-lineal)
+- [Edp casi lineal o1 sistema caracteristico](edp-casi-lineal-o1-sistema-caracteristico)
+- [Orden de una EDP](orden-edp)
 

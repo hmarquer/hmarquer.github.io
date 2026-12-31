@@ -2,25 +2,23 @@
 title: 'Teo fn continua soporte compacto denso lp'
 filename: 'teo-fn-continua-soporte-compacto-denso-lp'
 created: '2025-11-01 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.750446652+00:00'
-last_build_date_pdf: '2026-09-15T23:12:53.332987005+00:00'
+last_edit_date: '2026-12-31T19:51:07.429027736+00:00'
+last_build_date_pdf: '2026-12-31T20:33:07.571135329+00:00'
 labels:
   - teo:fn-continua-soporte-compacto-denso-lp
 references:
-  - con-denso
-  - desigualdad-minkowski
-  - esp-lp
-  - fn-continua-soporte-compacto
-  - fn-simple
   - lem-aprox-indicatriz-continua-norma-lp
   - prop-fn-simples-denso-lp
 backlinks:
   - lem-convergencia-lp-traslacion
   - lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte
+  - teo-diferenciacion-lebesgue-rn
   - teo-fn-suave-soporte-compacto-denso-lp
 projects:
   - 4.1-variable-real
+  - m.1-fundamentos-de-analisis-matematico
 tags:
+  - fundamentos-de-analisis-matematico/tema2
   - variable-real/tema1
 ---
 
@@ -28,11 +26,6 @@ tags:
 ![[teo-fn-continua-soporte-compacto-denso-lp.pdf]]
 
 ## Referencias
-- [con-denso](./con-denso.md)
-- [desigualdad-minkowski](./desigualdad-minkowski.md)
-- [esp-lp](./esp-lp.md)
-- [fn-continua-soporte-compacto](./fn-continua-soporte-compacto.md)
-- [fn-simple](./fn-simple.md)
-- [lem-aprox-indicatriz-continua-norma-lp](./lem-aprox-indicatriz-continua-norma-lp.md)
-- [prop-fn-simples-denso-lp](./prop-fn-simples-denso-lp.md)
+- [Aproximación en norma $L^p$ de la indicatriz por funciones continuas con soporte compacto en $\R^n$](lem-aprox-indicatriz-continua-norma-lp)
+- [Densidad de las funciones simples en $L^p$](prop-fn-simples-denso-lp)
 

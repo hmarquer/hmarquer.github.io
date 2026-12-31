@@ -24,9 +24,9 @@ tags:
 ![[teo-representacion-riesz.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [isometria](./isometria.md)
-- [prop-funcional-lineal-continuo-prod-interno](./prop-funcional-lineal-continuo-prod-interno.md)
-- [teo-proyeccion-ortogonal](./teo-proyeccion-ortogonal.md)
+- [Dual topológico](dual-topologico)
+- [Espacio de Hilbert](esp-hilbert)
+- [Isometría](isometria)
+- [El funcional definido por el producto interno es lineal y continuo](prop-funcional-lineal-continuo-prod-interno)
+- [Teorema de la proyección ortogonal](teo-proyeccion-ortogonal)
 

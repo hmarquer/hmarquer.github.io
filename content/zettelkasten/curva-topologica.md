@@ -30,6 +30,6 @@ tags:
 ![[curva-topologica.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
 

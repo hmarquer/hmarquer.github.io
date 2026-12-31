@@ -24,7 +24,7 @@ tags:
 ![[esp-bidual.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [Dual topológico](dual-topologico)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
 

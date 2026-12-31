@@ -23,7 +23,7 @@ tags:
 ![[operador-unitario.pdf]]
 
 ## Referencias
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [prop-funcional-lineal-continuo-prod-interno](./prop-funcional-lineal-continuo-prod-interno.md)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio de Hilbert](esp-hilbert)
+- [El funcional definido por el producto interno es lineal y continuo](prop-funcional-lineal-continuo-prod-interno)
 

@@ -23,9 +23,9 @@ tags:
 ![[prop-borel-cantelli-iii.pdf]]
 
 ## Referencias
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [convergencia-probabilidad-imp-subsucesion-casi-segura](./convergencia-probabilidad-imp-subsucesion-casi-segura.md)
-- [desigualdad-chebyshev](./desigualdad-chebyshev.md)
-- [independencia-2a2-sucesos](./independencia-2a2-sucesos.md)
-- [lem-borel-cantelli-i](./lem-borel-cantelli-i.md)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Convergencia en probabilidad implica la existencia de una subsucesión que converge casi seguro](convergencia-probabilidad-imp-subsucesion-casi-segura)
+- [Desigualdad de Chebyshev](desigualdad-chebyshev)
+- [Independencia dos a dos de sucesos](independencia-2a2-sucesos)
+- [Lema de Borel-Cantelli I](lem-borel-cantelli-i)
 

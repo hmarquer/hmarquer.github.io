@@ -21,6 +21,6 @@ tags:
 ![[tiempo-retorno-cadena-markov.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
-- [relacion-orden](./relacion-orden.md)
+- [Cadena de Markov](cadena-markov)
+- [Relación de orden](relacion-orden)
 

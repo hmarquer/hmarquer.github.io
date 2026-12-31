@@ -25,10 +25,10 @@ tags:
 ![[prop-ideal-anulacion-ideal-radical.pdf]]
 
 ## Referencias
-- [dominio-integridad](./dominio-integridad.md)
-- [esp-afin](./esp-afin.md)
-- [ideal](./ideal.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [ideal-radical](./ideal-radical.md)
-- [lem-ideal](./lem-ideal.md)
+- [Dominio integridad](dominio-integridad)
+- [Espacio afín](esp-afin)
+- [Ideal](ideal)
+- [Ideal de anulación](ideal-anulacion)
+- [Ideal radical](ideal-radical)
+- [Caracterización de ideal](lem-ideal)
 

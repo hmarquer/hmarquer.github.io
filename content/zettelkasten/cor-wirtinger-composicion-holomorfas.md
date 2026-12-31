@@ -22,7 +22,7 @@ tags:
 ![[cor-wirtinger-composicion-holomorfas.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [operadores-wirtinger](./operadores-wirtinger.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función holomorfa](fn-holomorfa)
+- [Operadores de Wirtinger](operadores-wirtinger)
 

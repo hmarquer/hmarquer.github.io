@@ -23,7 +23,7 @@ tags:
 ![[teo-cartas-adaptadas-submersion.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [carta](./carta.md)
-- [submersion](./submersion.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Carta](carta)
+- [Submersión](submersion)
 

@@ -24,5 +24,5 @@ tags:
 ![[transformada-legendre.pdf]]
 
 ## Referencias
-- [relacion-orden](./relacion-orden.md)
+- [Relación de orden](relacion-orden)
 

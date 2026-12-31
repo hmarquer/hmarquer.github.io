@@ -34,15 +34,15 @@ tags:
 ![[teo-convergencia-operadores-maximal-tipo-debil.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [con-denso](./con-denso.md)
-- [convergencia](./convergencia.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [norma-lp](./norma-lp.md)
-- [norma-lp-debil](./norma-lp-debil.md)
-- [operador-maximal-familia-operadores](./operador-maximal-familia-operadores.md)
-- [operador-tipo-debil](./operador-tipo-debil.md)
-- [teo-operador-maximal-familia-operadores-con-convergencia-cerrados](./teo-operador-maximal-familia-operadores-con-convergencia-cerrados.md)
+- [Aplicación lineal](apl-lineal)
+- [Conjunto denso](con-denso)
+- [Convergencia](convergencia)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Norma $\mathcal{L}^{p, \infty}$](norma-lp-debil)
+- [Operador maximal familia operadores](operador-maximal-familia-operadores)
+- [Operador tipo débil](operador-tipo-debil)
+- [Teo operador maximal familia operadores con convergencia cerrados](teo-operador-maximal-familia-operadores-con-convergencia-cerrados)
 

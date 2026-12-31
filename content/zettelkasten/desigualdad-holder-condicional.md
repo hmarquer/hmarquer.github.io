@@ -20,7 +20,7 @@ tags:
 ![[desigualdad-holder-condicional.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Exponente conjugado](exponente-conjugado)
+- [$\sigma$-álgebra](sigma-algebra)
 

@@ -23,7 +23,7 @@ tags:
 ![[prop-esperanza-prod-var-aleatorias-indep.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [fn-integrable](./fn-integrable.md)
-- [independencia-var-aleatorias](./independencia-var-aleatorias.md)
+- [Esperanza](esperanza)
+- [Función integrable](fn-integrable)
+- [Independencia de variables aleatorias](independencia-var-aleatorias)
 

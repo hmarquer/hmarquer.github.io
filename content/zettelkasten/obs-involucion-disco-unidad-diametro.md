@@ -21,6 +21,6 @@ tags:
 ![[obs-involucion-disco-unidad-diametro.pdf]]
 
 ## Referencias
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
 

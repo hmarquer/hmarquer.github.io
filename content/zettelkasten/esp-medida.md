@@ -117,6 +117,6 @@ tags:
 ![[esp-medida.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [medida](./medida.md)
+- [Espacio medible](esp-medible)
+- [Medida](medida)
 

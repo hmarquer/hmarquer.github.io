@@ -24,9 +24,9 @@ tags:
 ![[prop-anillo-noetheriano-imp-cociente-noetheriano.pdf]]
 
 ## Referencias
-- [anillo-cociente](./anillo-cociente.md)
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [ideal](./ideal.md)
-- [ideal-finitamente-generado](./ideal-finitamente-generado.md)
-- [teo-correspondencia-ideales-cociente](./teo-correspondencia-ideales-cociente.md)
+- [Anillo cociente](anillo-cociente)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Ideal](ideal)
+- [Ideal finitamente generado](ideal-finitamente-generado)
+- [Teo correspacioondencia ideales cociente](teo-correspondencia-ideales-cociente)
 

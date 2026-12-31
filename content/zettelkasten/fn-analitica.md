@@ -24,6 +24,6 @@ tags:
 ![[fn-analitica.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [dominio](./dominio.md)
+- [Convergencia-serie](convergencia-serie)
+- [Dominio](dominio)
 

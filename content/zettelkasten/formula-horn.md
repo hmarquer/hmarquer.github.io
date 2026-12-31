@@ -22,6 +22,6 @@ tags:
 ![[formula-horn.pdf]]
 
 ## Referencias
-- [formula](./formula.md)
-- [formula-horn-basica](./formula-horn-basica.md)
+- [Fórmula](formula)
+- [Fórmula de Horn básica](formula-horn-basica)
 

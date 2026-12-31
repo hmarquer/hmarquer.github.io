@@ -19,6 +19,6 @@ tags:
 ![[envolvente-convexa.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [esp-vectorial](./esp-vectorial.md)
+- [Conjunto convexo](con-convexo)
+- [Espacio vectorial](esp-vectorial)
 

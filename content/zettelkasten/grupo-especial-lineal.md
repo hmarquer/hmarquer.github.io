@@ -16,7 +16,7 @@ references:
 ![[grupo-especial-lineal.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [grupo](./grupo.md)
-- [grupo-lineal](./grupo-lineal.md)
+- [Cuerpo](cuerpo)
+- [Grupo](grupo)
+- [Grupo lineal](grupo-lineal)
 

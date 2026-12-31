@@ -23,6 +23,6 @@ tags:
 ![[convergencia-distribucion.pdf]]
 
 ## Referencias
-- [fn-distribucion-var-aleatoria](./fn-distribucion-var-aleatoria.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Función de distribución](fn-distribucion-var-aleatoria)
+- [Variable aleatoria](var-aleatoria)
 

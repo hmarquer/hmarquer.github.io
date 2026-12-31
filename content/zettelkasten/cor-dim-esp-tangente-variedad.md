@@ -26,11 +26,11 @@ tags:
 ![[cor-dim-esp-tangente-variedad.pdf]]
 
 ## Referencias
-- [carta](./carta.md)
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [prop-direfencial-apl-diferenciable](./prop-direfencial-apl-diferenciable.md)
-- [prop-esp-tangente-abierto-isomorfismo](./prop-esp-tangente-abierto-isomorfismo.md)
-- [teo-esp-tangente-rn-isomorfo-rn](./teo-esp-tangente-rn-isomorfo-rn.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Carta](carta)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
+- [Espacio vectorial](esp-vectorial)
+- [Propiedades del direfencial de una aplicación diferenciable](prop-direfencial-apl-diferenciable)
+- [El espacio tangente de un abierto es isomorfo al espacio tangente de la variedad](prop-esp-tangente-abierto-isomorfismo)
+- [$T_p \R^n$ es isomorfo a $\R^n$](teo-esp-tangente-rn-isomorfo-rn)
+- [Variedad diferenciable](variedad-diferenciable)
 

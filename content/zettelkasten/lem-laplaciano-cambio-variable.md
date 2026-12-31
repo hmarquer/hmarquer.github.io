@@ -23,10 +23,10 @@ tags:
 ![[lem-laplaciano-cambio-variable.pdf]]
 
 ## Referencias
-- [cor-wirtinger-composicion-holomorfas](./cor-wirtinger-composicion-holomorfas.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [laplaciano](./laplaciano.md)
-- [lem-laplaciano-wirtinger](./lem-laplaciano-wirtinger.md)
-- [prop-fn-holomorfa-iff-wirtinger](./prop-fn-holomorfa-iff-wirtinger.md)
-- [prop-regla-cadena-wirtinger](./prop-regla-cadena-wirtinger.md)
+- [Derivada de Wirtinger para la composición de funciones](cor-wirtinger-composicion-holomorfas)
+- [Función holomorfa](fn-holomorfa)
+- [Laplaciano](laplaciano)
+- [Fórmula para el laplaciano en función de las derivadas de Wirtinger](lem-laplaciano-wirtinger)
+- [(Anti)holomorfía en términos de las derivadas de Wirtinger](prop-fn-holomorfa-iff-wirtinger)
+- [Regla de la cadena para derivadas de Wirtinger](prop-regla-cadena-wirtinger)
 

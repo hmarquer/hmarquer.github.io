@@ -14,5 +14,5 @@ references:
 ![[lem-arbol-diadico.pdf]]
 
 ## Referencias
-- [cubo-n-adico](./cubo-n-adico.md)
+- [Cubo $n$-ádico](cubo-n-adico)
 

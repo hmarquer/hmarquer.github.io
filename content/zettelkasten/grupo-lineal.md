@@ -20,8 +20,8 @@ backlinks:
 ![[grupo-lineal.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [grupo](./grupo.md)
-- [isomorfismo-esp-vec](./isomorfismo-esp-vec.md)
-- [isomorfismo-grupos](./isomorfismo-grupos.md)
+- [Espacio vectorial](esp-vectorial)
+- [Grupo](grupo)
+- [Isomorfismo entre espacios vectoriales](isomorfismo-esp-vec)
+- [Isomorfismo de grupos](isomorfismo-grupos)
 

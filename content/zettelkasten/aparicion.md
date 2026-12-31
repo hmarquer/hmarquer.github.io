@@ -33,5 +33,5 @@ tags:
 ![[aparicion.pdf]]
 
 ## Referencias
-- [palabra](./palabra.md)
+- [Palabra](palabra)
 

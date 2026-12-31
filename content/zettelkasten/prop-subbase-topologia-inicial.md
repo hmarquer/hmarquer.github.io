@@ -20,7 +20,7 @@ tags:
 ![[prop-subbase-topologia-inicial.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [subbase-topologia](./subbase-topologia.md)
-- [topologia-inicial](./topologia-inicial.md)
+- [Espacio topológico](esp-topologico)
+- [Subbase de una topología](subbase-topologia)
+- [Topología inicial](topologia-inicial)
 

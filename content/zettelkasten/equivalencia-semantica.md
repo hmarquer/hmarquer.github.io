@@ -30,9 +30,9 @@ tags:
 ![[equivalencia-semantica.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [satisfaccion](./satisfaccion.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Satisfacción](satisfaccion)
 

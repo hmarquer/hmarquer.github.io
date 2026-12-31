@@ -23,7 +23,7 @@ tags:
 ![[lem-universos-subestructuras.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [subestructura](./subestructura.md)
+- [Estructura](estructura)
+- [Interpretación de términos](interpretacion-terminos)
+- [Subestructura](subestructura)
 

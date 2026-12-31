@@ -25,6 +25,6 @@ tags:
 ![[lem-aditividad-imp-homogeneidad-racionales.pdf]]
 
 ## Referencias
-- [aditividad](./aditividad.md)
-- [homogeneidad](./homogeneidad.md)
+- [Aditividad](aditividad)
+- [Homogeneidad](homogeneidad)
 

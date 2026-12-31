@@ -20,7 +20,7 @@ tags:
 ![[ejem-topologia-discreta.pdf]]
 
 ## Referencias
-- [ejem-metrica-discreta](./ejem-metrica-discreta.md)
-- [ejem-topologia-metrica](./ejem-topologia-metrica.md)
-- [topologia](./topologia.md)
+- [Métrica discreta](ejem-metrica-discreta)
+- [Ejem Topologia Metrica](ejem-topologia-metrica)
+- [Topología](topologia)
 

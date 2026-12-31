@@ -22,7 +22,7 @@ tags:
 ![[lem-apl-lineal-iff-grafica-subesp-vectorial.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [subesp-vectorial](./subesp-vectorial.md)
+- [Aplicación lineal](apl-lineal)
+- [Espacio vectorial](esp-vectorial)
+- [Subespacio vectorial](subesp-vectorial)
 

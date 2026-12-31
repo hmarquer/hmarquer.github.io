@@ -36,6 +36,6 @@ tags:
 ![[sucesion-cauchy.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
-- [sucesion](./sucesion.md)
+- [Métrica](metrica)
+- [Sucesión](sucesion)
 

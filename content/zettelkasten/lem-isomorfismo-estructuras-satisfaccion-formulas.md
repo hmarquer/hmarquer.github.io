@@ -23,10 +23,10 @@ tags:
 ![[lem-isomorfismo-estructuras-satisfaccion-formulas.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [isomorfismo-estructuras](./isomorfismo-estructuras.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [satisfaccion](./satisfaccion.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Isomorfismo estructuras](isomorfismo-estructuras)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Satisfacción](satisfaccion)
 

@@ -26,7 +26,7 @@ tags:
 ![[lem-involucion-disco-unidad-rho.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [Involución del disco unidad](involucion-disco-unidad)
 

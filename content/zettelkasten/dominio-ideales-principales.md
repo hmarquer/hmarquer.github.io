@@ -29,7 +29,7 @@ tags:
 ![[dominio-ideales-principales.pdf]]
 
 ## Referencias
-- [dominio-integridad](./dominio-integridad.md)
-- [ideal](./ideal.md)
-- [ideal-principal](./ideal-principal.md)
+- [Dominio integridad](dominio-integridad)
+- [Ideal](ideal)
+- [Ideal principal](ideal-principal)
 

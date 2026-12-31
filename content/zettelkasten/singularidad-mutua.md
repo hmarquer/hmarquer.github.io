@@ -24,7 +24,7 @@ tags:
 ![[singularidad-mutua.pdf]]
 
 ## Referencias
-- [con-nulo](./con-nulo.md)
-- [esp-medible](./esp-medible.md)
-- [medida-signo](./medida-signo.md)
+- [Conjunto nulo para una medida](con-nulo)
+- [Espacio medible](esp-medible)
+- [Medida con signo](medida-signo)
 

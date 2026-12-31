@@ -32,9 +32,9 @@ tags:
 ![[convolucion.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [integral](./integral.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Integral](integral)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

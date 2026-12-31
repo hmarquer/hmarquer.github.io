@@ -26,13 +26,13 @@ tags:
 ![[teo-forma-prenexa.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [complejidad](./complejidad.md)
-- [equivalencia-semantica](./equivalencia-semantica.md)
-- [formula](./formula.md)
-- [formula-atomica](./formula-atomica.md)
-- [formula-prenexa](./formula-prenexa.md)
-- [formula-sin-cuantificadores](./formula-sin-cuantificadores.md)
-- [lem-equivalencia-semantica-cuantificadores](./lem-equivalencia-semantica-cuantificadores.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Complejidad](complejidad)
+- [Equivalencia semantica](equivalencia-semantica)
+- [Fórmula](formula)
+- [Fórmula atómica](formula-atomica)
+- [Formula prenexa](formula-prenexa)
+- [Fórmula sin cuantificadores](formula-sin-cuantificadores)
+- [Lema de equivalencia semántica de cuantificadores](lem-equivalencia-semantica-cuantificadores)
+- [Variables](variables)
 

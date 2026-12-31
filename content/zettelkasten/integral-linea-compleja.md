@@ -37,7 +37,7 @@ tags:
 ![[integral-linea-compleja.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [continuidad](./continuidad.md)
-- [integral](./integral.md)
+- [Camino](camino)
+- [Continuidad](continuidad)
+- [Integral](integral)
 

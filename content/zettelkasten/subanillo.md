@@ -21,5 +21,5 @@ tags:
 ![[subanillo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
+- [Anillo](anillo)
 

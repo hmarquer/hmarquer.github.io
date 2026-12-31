@@ -21,6 +21,6 @@ tags:
 ![[prop-fn-convexa.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-convexa](./fn-convexa.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función convexa](fn-convexa)
 

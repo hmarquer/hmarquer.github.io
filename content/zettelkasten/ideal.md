@@ -70,6 +70,6 @@ tags:
 ![[ideal.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [grupo](./grupo.md)
+- [Anillo](anillo)
+- [Grupo](grupo)
 

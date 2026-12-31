@@ -22,6 +22,6 @@ tags:
 ![[d-rebanada.pdf]]
 
 ## Referencias
-- [carta](./carta.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Carta](carta)
+- [Variedad diferenciable](variedad-diferenciable)
 

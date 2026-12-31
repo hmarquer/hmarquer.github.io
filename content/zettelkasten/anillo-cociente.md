@@ -34,8 +34,8 @@ tags:
 ![[anillo-cociente.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [con-cociente](./con-cociente.md)
-- [ideal](./ideal.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Anillo](anillo)
+- [Conjunto cociente](con-cociente)
+- [Ideal](ideal)
+- [Relación de equivalencia](relacion-equivalencia)
 

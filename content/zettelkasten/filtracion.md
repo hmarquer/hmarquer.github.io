@@ -38,6 +38,6 @@ tags:
 ![[filtracion.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [$\sigma$-álgebra](sigma-algebra)
 

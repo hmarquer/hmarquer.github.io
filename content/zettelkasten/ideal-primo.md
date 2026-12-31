@@ -38,6 +38,6 @@ tags:
 ![[ideal-primo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
 

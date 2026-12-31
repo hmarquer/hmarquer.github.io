@@ -35,7 +35,7 @@ tags:
 ![[prop-medida-exterior-hausdorff.pdf]]
 
 ## Referencias
-- [medida-exterior](./medida-exterior.md)
-- [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
-- [relacion-orden](./relacion-orden.md)
+- [Medida exterior](medida-exterior)
+- [Medida exterior de Hausdorff con precisión](prop-medida-exterior-hausdorff-precision)
+- [Relación de orden](relacion-orden)
 

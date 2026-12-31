@@ -24,9 +24,9 @@ tags:
 ![[prop-con-algebraico-afin-irreducible-iff-ideal-primo.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-algebraico-afin-irreducible](./con-algebraico-afin-irreducible.md)
-- [esp-afin](./esp-afin.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [ideal-primo](./ideal-primo.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto algebraico afín irreducible](con-algebraico-afin-irreducible)
+- [Espacio afín](esp-afin)
+- [Ideal de anulación](ideal-anulacion)
+- [Ideal primo](ideal-primo)
 

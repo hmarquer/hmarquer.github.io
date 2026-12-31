@@ -22,13 +22,13 @@ references:
 ![[teo-residuos.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [curva-simple](./curva-simple.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [interior-curva](./interior-curva.md)
-- [polo](./polo.md)
-- [residuo](./residuo.md)
+- [Camino](camino)
+- [Curva cerrada](curva-cerrada)
+- [Curva simple](curva-simple)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Interior de una curva](interior-curva)
+- [Polo](polo)
+- [Residuo](residuo)
 

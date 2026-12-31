@@ -17,6 +17,6 @@ backlinks:
 ![[esp-topologico-lindelof.pdf]]
 
 ## Referencias
-- [cubrimiento](./cubrimiento.md)
-- [esp-topologico](./esp-topologico.md)
+- [Cubrimiento](cubrimiento)
+- [Espacio topológico](esp-topologico)
 

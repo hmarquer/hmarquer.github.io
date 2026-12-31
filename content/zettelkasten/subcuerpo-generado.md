@@ -19,6 +19,6 @@ tags:
 ![[subcuerpo-generado.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [subcuerpo](./subcuerpo.md)
+- [Cuerpo](cuerpo)
+- [Subcuerpo](subcuerpo)
 

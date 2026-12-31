@@ -21,6 +21,6 @@ tags:
 ![[cadena-markov-irreducible.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
-- [estado-accesible-cadena-markov](./estado-accesible-cadena-markov.md)
+- [Cadena de Markov](cadena-markov)
+- [Estado accesible cadena markov](estado-accesible-cadena-markov)
 

@@ -22,6 +22,6 @@ tags:
 ![[lem-seleccion-cordoba-fefferman.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [propiedad-escasez-p1](./propiedad-escasez-p1.md)
+- [Espacio de medida](esp-medida)
+- [Propiedad escasez p1](propiedad-escasez-p1)
 

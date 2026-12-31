@@ -24,6 +24,6 @@ tags:
 ![[deduccion.pdf]]
 
 ## Referencias
-- [axiomas-logicos](./axiomas-logicos.md)
-- [enunciado](./enunciado.md)
+- [Axiomas lógicos](axiomas-logicos)
+- [Enunciado](enunciado)
 

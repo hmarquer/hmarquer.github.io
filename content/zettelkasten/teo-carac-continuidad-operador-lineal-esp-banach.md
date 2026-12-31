@@ -24,9 +24,9 @@ tags:
 ![[teo-carac-continuidad-operador-lineal-esp-banach.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [dual-topologico](./dual-topologico.md)
-- [esp-banach](./esp-banach.md)
-- [teo-grafica-cerrada](./teo-grafica-cerrada.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Dual topológico](dual-topologico)
+- [Espacio de Banach](esp-banach)
+- [Teorema de la gráfica cerrada](teo-grafica-cerrada)
 

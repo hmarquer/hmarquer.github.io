@@ -21,6 +21,6 @@ tags:
 ![[fn-bump.pdf]]
 
 ## Referencias
-- [fn-diferenciable-variedad](./fn-diferenciable-variedad.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Función diferenciable en una variedad](fn-diferenciable-variedad)
+- [Variedad diferenciable](variedad-diferenciable)
 

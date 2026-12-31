@@ -22,6 +22,6 @@ tags:
 ![[distancia-hausdorff.pdf]]
 
 ## Referencias
-- [distancia-pnt-con](./distancia-pnt-con.md)
-- [esp-metrico](./esp-metrico.md)
+- [Distancia de un punto a un conjunto](distancia-pnt-con)
+- [Espacio métrico](esp-metrico)
 

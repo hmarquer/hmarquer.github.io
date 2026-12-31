@@ -21,5 +21,5 @@ tags:
 ![[con-decidible-primitivo.pdf]]
 
 ## Referencias
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
 

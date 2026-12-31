@@ -21,8 +21,8 @@ tags:
 ![[teo-diferenciacion-lebesgue.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [fn-integrable-localmente](./fn-integrable-localmente.md)
-- [lem-diferenciacion-lebesgue-l1-imp-loc-l1](./lem-diferenciacion-lebesgue-l1-imp-loc-l1.md)
-- [teo-diferenciacion-lebesgue-l1](./teo-diferenciacion-lebesgue-l1.md)
+- [Convergencia](convergencia)
+- [Función integrable localmente](fn-integrable-localmente)
+- [Lem diferenciacion lebesgue l1 imp loc l1](lem-diferenciacion-lebesgue-l1-imp-loc-l1)
+- [Teorema de diferenciación de Lebesgue en $\mathcal{L}^1$](teo-diferenciacion-lebesgue-l1)
 

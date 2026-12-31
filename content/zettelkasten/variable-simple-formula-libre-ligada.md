@@ -28,8 +28,8 @@ tags:
 ![[variable-simple-formula-libre-ligada.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [aparicion-variable-simple-formula-libre-ligada](./aparicion-variable-simple-formula-libre-ligada.md)
-- [formula](./formula.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Tipo de aparición de variable simple en fórmula: libre o ligada](aparicion-variable-simple-formula-libre-ligada)
+- [Fórmula](formula)
+- [Variables](variables)
 

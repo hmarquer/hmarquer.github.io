@@ -40,13 +40,13 @@ tags:
 ![[interpretacion-terminos.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [constante](./constante.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [teo-lectura-unica](./teo-lectura-unica.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Complejidad](complejidad)
+- [Constante](constante)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Teorema de lectura única](teo-lectura-unica)
+- [Término](termino)
+- [Variables](variables)
 

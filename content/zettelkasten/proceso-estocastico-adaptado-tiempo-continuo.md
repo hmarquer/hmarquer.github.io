@@ -28,7 +28,7 @@ tags:
 ![[proceso-estocastico-adaptado-tiempo-continuo.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-medible](./fn-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Función medible](fn-medible)
+- [Proceso estocástico](proceso-estocastico)
 

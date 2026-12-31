@@ -19,6 +19,6 @@ tags:
 ![[ejem-operador-hardy-littlewood-no-acotado-l1-l1.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [operador-hardy-littlewood](./operador-hardy-littlewood.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Operador maximal de Hardy-Littlewood](operador-hardy-littlewood)
 

@@ -21,8 +21,8 @@ tags:
 ![[prop-orbita-accion-grupo-relacion-equivalencia.pdf]]
 
 ## Referencias
-- [accion-grupo](./accion-grupo.md)
-- [grupo](./grupo.md)
-- [orbita-accion-grupo](./orbita-accion-grupo.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Acción de grupo](accion-grupo)
+- [Grupo](grupo)
+- [órbita de una acción de grupo](orbita-accion-grupo)
+- [Relación de equivalencia](relacion-equivalencia)
 

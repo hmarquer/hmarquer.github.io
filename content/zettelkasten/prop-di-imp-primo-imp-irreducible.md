@@ -19,8 +19,8 @@ backlinks:
 ![[prop-di-imp-primo-imp-irreducible.pdf]]
 
 ## Referencias
-- [dominio-integridad](./dominio-integridad.md)
-- [elemento-irreducible](./elemento-irreducible.md)
-- [elemento-primo](./elemento-primo.md)
-- [elemento-unidad](./elemento-unidad.md)
+- [Dominio integridad](dominio-integridad)
+- [Elemento irreducible](elemento-irreducible)
+- [Elemento primo](elemento-primo)
+- [Elemento unidad](elemento-unidad)
 

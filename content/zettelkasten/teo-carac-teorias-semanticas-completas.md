@@ -26,13 +26,13 @@ tags:
 ![[teo-carac-teorias-semanticas-completas.pdf]]
 
 ## Referencias
-- [consecuencia-semantica](./consecuencia-semantica.md)
-- [enunciado](./enunciado.md)
-- [equivalencia-elemental-estructuras](./equivalencia-elemental-estructuras.md)
-- [modelo](./modelo.md)
-- [relacion-orden](./relacion-orden.md)
-- [satisfacibilidad](./satisfacibilidad.md)
-- [teoria-semantica](./teoria-semantica.md)
-- [teoria-semantica-completa](./teoria-semantica-completa.md)
-- [teoria-semantica-generada-estructura](./teoria-semantica-generada-estructura.md)
+- [Consecuencia semántica](consecuencia-semantica)
+- [Enunciado](enunciado)
+- [Equivalencia elemental estructuras](equivalencia-elemental-estructuras)
+- [Modelo](modelo)
+- [Relación de orden](relacion-orden)
+- [Satisfacibilidad](satisfacibilidad)
+- [Teoría semántica](teoria-semantica)
+- [Teoría completa](teoria-semantica-completa)
+- [Prop teoria generada estructura](teoria-semantica-generada-estructura)
 

@@ -29,8 +29,8 @@ tags:
 ![[convergencia-absoluta-serie.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [serie](./serie.md)
+- [Convergencia-serie](convergencia-serie)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [Serie (de sumas parciales)](serie)
 

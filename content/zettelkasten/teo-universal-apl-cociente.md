@@ -23,8 +23,8 @@ tags:
 ![[teo-universal-apl-cociente.pdf]]
 
 ## Referencias
-- [apl-cociente](./apl-cociente.md)
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
-- [fibra](./fibra.md)
+- [Aplicación cociente](apl-cociente)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
+- [Fibra](fibra)
 

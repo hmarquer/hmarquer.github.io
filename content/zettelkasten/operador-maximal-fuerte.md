@@ -25,7 +25,7 @@ tags:
 ![[operador-maximal-fuerte.pdf]]
 
 ## Referencias
-- [medida-lebesgue](./medida-lebesgue.md)
-- [operador-maximal](./operador-maximal.md)
-- [rectangulo-coordenado](./rectangulo-coordenado.md)
+- [Medida de Lebesgue](medida-lebesgue)
+- [Operador maximal](operador-maximal)
+- [$d$-prisma coordenado](rectangulo-coordenado)
 

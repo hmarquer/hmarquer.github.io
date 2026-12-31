@@ -23,8 +23,8 @@ tags:
 ![[lem-carac-fn-semicontinua-inferior-topologia-debil.pdf]]
 
 ## Referencias
-- [fn-semicontinua-inferior](./fn-semicontinua-inferior.md)
-- [norma](./norma.md)
-- [prop-convergencia-fuerte-imp-debil](./prop-convergencia-fuerte-imp-debil.md)
-- [topologia-debil](./topologia-debil.md)
+- [Función semicontinua inferior](fn-semicontinua-inferior)
+- [Norma](norma)
+- [Convergencia fuerte implica débil](prop-convergencia-fuerte-imp-debil)
+- [Topología débil](topologia-debil)
 

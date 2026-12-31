@@ -30,6 +30,6 @@ tags:
 ![[esp-tangente-variedad.pdf]]
 
 ## Referencias
-- [derivacion](./derivacion.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Derivación](derivacion)
+- [Variedad diferenciable](variedad-diferenciable)
 

@@ -19,6 +19,6 @@ tags:
 ![[sol-clasica-edp.pdf]]
 
 ## Referencias
-- [ecu-derivadas-parciales](./ecu-derivadas-parciales.md)
-- [orden-edp](./orden-edp.md)
+- [Ecuación en derivadas parciales](ecu-derivadas-parciales)
+- [Orden de una EDP](orden-edp)
 

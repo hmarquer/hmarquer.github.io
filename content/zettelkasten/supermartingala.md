@@ -25,7 +25,7 @@ tags:
 ![[supermartingala.pdf]]
 
 ## Referencias
-- [filtracion](./filtracion.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [submartingala](./submartingala.md)
+- [Filtración](filtracion)
+- [Proceso estocástico](proceso-estocastico)
+- [Submartingala](submartingala)
 

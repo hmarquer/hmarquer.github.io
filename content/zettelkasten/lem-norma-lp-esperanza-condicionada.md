@@ -25,10 +25,10 @@ tags:
 ![[lem-norma-lp-esperanza-condicionada.pdf]]
 
 ## Referencias
-- [desigualdad-jensen-condicional](./desigualdad-jensen-condicional.md)
-- [esp-lp](./esp-lp.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [lem-ley-esperanza-total](./lem-ley-esperanza-total.md)
-- [norma-lp](./norma-lp.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Desigualdad jensen condicional](desigualdad-jensen-condicional)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Ley de la esperanza total](lem-ley-esperanza-total)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [$\sigma$-álgebra](sigma-algebra)
 

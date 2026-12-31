@@ -20,7 +20,7 @@ tags:
 ![[prop-esp-hilbert-convergencia-debil-norma-imp-convergencia-fuerte.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [convergencia-debil](./convergencia-debil.md)
-- [esp-hilbert](./esp-hilbert.md)
+- [Convergencia](convergencia)
+- [Convergencia débil](convergencia-debil)
+- [Espacio de Hilbert](esp-hilbert)
 

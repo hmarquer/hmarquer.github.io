@@ -23,6 +23,6 @@ tags:
 ![[anillo-reducido.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [nilpotencia-anillos](./nilpotencia-anillos.md)
+- [Anillo](anillo)
+- [Nilpotencia en anillos](nilpotencia-anillos)
 

@@ -21,6 +21,6 @@ tags:
 ![[arcos-homotopos.pdf]]
 
 ## Referencias
-- [arco](./arco.md)
-- [homotopia-arcos](./homotopia-arcos.md)
+- [Arco](arco)
+- [Homotopía de arcos](homotopia-arcos)
 

@@ -33,11 +33,11 @@ tags:
 ![[prop-carac-anillo-noetheriano.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [cadena](./cadena.md)
-- [ejer-union-ideales-encajados](./ejer-union-ideales-encajados.md)
-- [ideal](./ideal.md)
-- [ideal-finitamente-generado](./ideal-finitamente-generado.md)
-- [relacion-orden](./relacion-orden.md)
+- [Anillo](anillo)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Cadena](cadena)
+- [La unión de ideales encajados es un ideal](ejer-union-ideales-encajados)
+- [Ideal](ideal)
+- [Ideal finitamente generado](ideal-finitamente-generado)
+- [Relación de orden](relacion-orden)
 

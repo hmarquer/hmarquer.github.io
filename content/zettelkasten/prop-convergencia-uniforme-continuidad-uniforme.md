@@ -21,8 +21,8 @@ tags:
 ![[prop-convergencia-uniforme-continuidad-uniforme.pdf]]
 
 ## Referencias
-- [continuidad-uniforme](./continuidad-uniforme.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [esp-metrico](./esp-metrico.md)
-- [metrica](./metrica.md)
+- [Continuidad uniforme](continuidad-uniforme)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Espacio métrico](esp-metrico)
+- [Métrica](metrica)
 

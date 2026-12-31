@@ -21,8 +21,8 @@ tags:
 ![[lem-aditiva-no-homogenea-imp-grafica-densa.pdf]]
 
 ## Referencias
-- [aditividad](./aditividad.md)
-- [con-denso](./con-denso.md)
-- [homogeneidad](./homogeneidad.md)
-- [lem-aditividad-imp-homogeneidad-racionales](./lem-aditividad-imp-homogeneidad-racionales.md)
+- [Aditividad](aditividad)
+- [Conjunto denso](con-denso)
+- [Homogeneidad](homogeneidad)
+- [Lem aditividad imp homogeneidad racionales](lem-aditividad-imp-homogeneidad-racionales)
 

@@ -44,7 +44,7 @@ tags:
 ![[con-algebraico-afin.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [esp-afin](./esp-afin.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Espacio afín](esp-afin)
 

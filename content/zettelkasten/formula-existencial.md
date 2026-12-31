@@ -22,7 +22,7 @@ tags:
 ![[formula-existencial.pdf]]
 
 ## Referencias
-- [formula](./formula.md)
-- [formula-literal](./formula-literal.md)
-- [formula-sin-cuantificadores](./formula-sin-cuantificadores.md)
+- [Fórmula](formula)
+- [Fórmula literal](formula-literal)
+- [Fórmula sin cuantificadores](formula-sin-cuantificadores)
 

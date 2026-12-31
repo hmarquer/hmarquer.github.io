@@ -26,7 +26,7 @@ tags:
 ![[prop-fn-distribucion-var-aleatoria.pdf]]
 
 ## Referencias
-- [fn-distribucion-var-aleatoria](./fn-distribucion-var-aleatoria.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Función de distribución](fn-distribucion-var-aleatoria)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
+- [Variable aleatoria](var-aleatoria)
 

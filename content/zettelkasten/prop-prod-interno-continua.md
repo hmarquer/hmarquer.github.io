@@ -25,10 +25,10 @@ tags:
 ![[prop-prod-interno-continua.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [desigualdad-cauchy-schwarz](./desigualdad-cauchy-schwarz.md)
-- [esp-prehilbert](./esp-prehilbert.md)
-- [esp-secuencial](./esp-secuencial.md)
-- [metrica](./metrica.md)
-- [norma-inducida](./norma-inducida.md)
+- [Continuidad](continuidad)
+- [Desigualdad cauchy schwarz](desigualdad-cauchy-schwarz)
+- [Espacio prehilbert](esp-prehilbert)
+- [Espacio secuencial (de sucesiones)](esp-secuencial)
+- [Métrica](metrica)
+- [Norma inducida por producto interno](norma-inducida)
 

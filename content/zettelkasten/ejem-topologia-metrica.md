@@ -25,9 +25,9 @@ tags:
 ![[ejem-topologia-metrica.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [esp-metrico](./esp-metrico.md)
-- [metrica](./metrica.md)
-- [prop-con-abiertos-esp-metrico](./prop-con-abiertos-esp-metrico.md)
-- [topologia](./topologia.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Espacio métrico](esp-metrico)
+- [Métrica](metrica)
+- [Propiedades de los conjuntos abiertos en un espacio métrico](prop-con-abiertos-esp-metrico)
+- [Topología](topologia)
 

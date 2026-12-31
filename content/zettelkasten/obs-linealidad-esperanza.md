@@ -25,7 +25,7 @@ tags:
 ![[obs-linealidad-esperanza.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [prop-esperanza-fn](./prop-esperanza-fn.md)
+- [Esperanza](esperanza)
+- [Linealidad de la integral](linealidad-integral)
+- [Esperanza de una función de una variable aleatoria](prop-esperanza-fn)
 

@@ -23,7 +23,7 @@ tags:
 ![[teoria-semantica-completa.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [teoria-semantica](./teoria-semantica.md)
-- [teoria-semantica-generada-estructura](./teoria-semantica-generada-estructura.md)
+- [Estructura](estructura)
+- [Teoría semántica](teoria-semantica)
+- [Prop teoria generada estructura](teoria-semantica-generada-estructura)
 

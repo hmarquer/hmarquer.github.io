@@ -21,8 +21,8 @@ tags:
 ![[teo-modulo-maximo-global.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-apl-abierta-compleja](./teo-apl-abierta-compleja.md)
+- [Aplicación abierta](apl-abierta)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de la aplicación abierta en variable compleja](teo-apl-abierta-compleja)
 

@@ -21,8 +21,8 @@ tags:
 ![[esp-orlicz.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [fn-young](./fn-young.md)
-- [norma-luxemburgo](./norma-luxemburgo.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Fn young](fn-young)
+- [Norma de Luxemburgo](norma-luxemburgo)
 

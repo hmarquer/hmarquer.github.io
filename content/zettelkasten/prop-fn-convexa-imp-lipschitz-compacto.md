@@ -23,10 +23,10 @@ tags:
 ![[prop-fn-convexa-imp-lipschitz-compacto.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [fn-convexa](./fn-convexa.md)
-- [fn-lipschitz](./fn-lipschitz.md)
-- [prop-fn-convexa-imp-continua-interior](./prop-fn-convexa-imp-continua-interior.md)
-- [prop:carac-fn-convexa](./prop:carac-fn-convexa.md)
+- [Compacidad](compacidad)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Función convexa](fn-convexa)
+- [Función Lipschitz](fn-lipschitz)
+- [Prop fn convexa imp continua interior](prop-fn-convexa-imp-continua-interior)
+- [prop:carac-fn-convexa](prop:carac-fn-convexa)
 

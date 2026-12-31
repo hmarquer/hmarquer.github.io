@@ -23,5 +23,5 @@ tags:
 ![[accion-grupo.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
+- [Grupo](grupo)
 

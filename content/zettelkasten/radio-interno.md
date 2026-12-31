@@ -26,5 +26,5 @@ tags:
 ![[radio-interno.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
+- [Dominio](dominio)
 

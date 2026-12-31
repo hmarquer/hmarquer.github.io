@@ -18,5 +18,5 @@ backlinks:
 ![[entorno.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
+- [Espacio topológico](esp-topologico)
 

@@ -38,11 +38,11 @@ tags:
 ![[axiomas-logicos.pdf]]
 
 ## Referencias
-- [axiomas-logicos](./axiomas-logicos.md)
-- [clausura-universal](./clausura-universal.md)
-- [formula](./formula.md)
-- [formula-atomica](./formula-atomica.md)
-- [termino](./termino.md)
-- [variable-simple-formula-libre-ligada](./variable-simple-formula-libre-ligada.md)
-- [variables](./variables.md)
+- [Axiomas lógicos](axiomas-logicos)
+- [Clausura universal](clausura-universal)
+- [Fórmula](formula)
+- [Fórmula atómica](formula-atomica)
+- [Término](termino)
+- [Variable simple formula libre ligada](variable-simple-formula-libre-ligada)
+- [Variables](variables)
 

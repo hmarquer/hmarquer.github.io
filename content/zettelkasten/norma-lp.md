@@ -21,7 +21,6 @@ backlinks:
   - ejem-norma-lp-p01-imp-no-norma
   - esp-lp
   - esp-lp-sucesiones
-  - lem-aprox-indicatriz-continua-norma-lp
   - lem-carac-dual-norma-lp-fn-simple
   - lem-carac-linfty-esp-sigma-finito
   - lem-esp-lp-normado
@@ -66,7 +65,7 @@ tags:
 ![[norma-lp.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [supremo-esencial](./supremo-esencial.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Supremo esencial](supremo-esencial)
 

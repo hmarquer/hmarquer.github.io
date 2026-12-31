@@ -28,10 +28,10 @@ tags:
 ![[teo-prod-interno-iff-identidad-paralelogramo.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [identidad-paralelogramo](./identidad-paralelogramo.md)
-- [identidad-polarizacion](./identidad-polarizacion.md)
-- [norma](./norma.md)
-- [norma-inducida](./norma-inducida.md)
-- [prod-interno](./prod-interno.md)
+- [Espacio vectorial](esp-vectorial)
+- [Identidad paralelogramo](identidad-paralelogramo)
+- [Identidad de polarización](identidad-polarizacion)
+- [Norma](norma)
+- [Norma inducida por producto interno](norma-inducida)
+- [Producto interno](prod-interno)
 

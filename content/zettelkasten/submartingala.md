@@ -32,9 +32,9 @@ tags:
 ![[submartingala.pdf]]
 
 ## Referencias
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [filtracion](./filtracion.md)
-- [fn-integrable](./fn-integrable.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Filtración](filtracion)
+- [Función integrable](fn-integrable)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocástico adaptado](proceso-estocastico-adaptado)
 

@@ -23,8 +23,8 @@ tags:
 ![[lem-relacion-equivalencia-abierta-segundo-numerable.pdf]]
 
 ## Referencias
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
-- [relacion-equivalencia-abierta](./relacion-equivalencia-abierta.md)
-- [topologia](./topologia.md)
-- [topologia-cociente](./topologia-cociente.md)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
+- [Relación de equivalencia abierta](relacion-equivalencia-abierta)
+- [Topología](topologia)
+- [Topología cociente](topologia-cociente)
 

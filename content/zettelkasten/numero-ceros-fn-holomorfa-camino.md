@@ -18,7 +18,7 @@ backlinks:
 ![[numero-ceros-fn-holomorfa-camino.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [fn-holomorfa-dentro-camino](./fn-holomorfa-dentro-camino.md)
-- [orden-cero-fn-holomorfa](./orden-cero-fn-holomorfa.md)
+- [Camino](camino)
+- [Función holomorfa dentro de un camino cerrado](fn-holomorfa-dentro-camino)
+- [Orden de un cero de una función holomorfa](orden-cero-fn-holomorfa)
 

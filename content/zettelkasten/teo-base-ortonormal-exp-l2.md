@@ -20,7 +20,7 @@ tags:
 ![[teo-base-ortonormal-exp-l2.pdf]]
 
 ## Referencias
-- [base-ortonormal](./base-ortonormal.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [esp-lp](./esp-lp.md)
+- [Base ortonormal](base-ortonormal)
+- [Espacio de Hilbert](esp-hilbert)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
 

@@ -32,11 +32,11 @@ tags:
 ![[teo-radon-nikodym.pdf]]
 
 ## Referencias
-- [continuidad-absoluta](./continuidad-absoluta.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medible](./esp-medible.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
-- [medida-signo](./medida-signo.md)
-- [singularidad-mutua](./singularidad-mutua.md)
-- [teo-descomposicion-hahn-jordan](./teo-descomposicion-hahn-jordan.md)
+- [Continuidad absoluta](continuidad-absoluta)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio medible](esp-medible)
+- [Medida sigma finita](medida-sigma-finita)
+- [Medida con signo](medida-signo)
+- [Singularidad mutua](singularidad-mutua)
+- [Teorema de descomposición de Hahn y Jordan](teo-descomposicion-hahn-jordan)
 

@@ -21,6 +21,6 @@ tags:
 ![[prop-tranformada-legendre-fn-orlicz-cota-exponencial.pdf]]
 
 ## Referencias
-- [fn-orlicz](./fn-orlicz.md)
-- [transformada-legendre](./transformada-legendre.md)
+- [Fn orlicz](fn-orlicz)
+- [Transformada legendre](transformada-legendre)
 

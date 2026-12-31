@@ -21,8 +21,8 @@ tags:
 ![[lem-tiempo-parada-tiempo-opcional-filtracion-continua-derecha.pdf]]
 
 ## Referencias
-- [filtracion-continua](./filtracion-continua.md)
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
-- [tiempo-parada-opcional](./tiempo-parada-opcional.md)
+- [Filtracion continua](filtracion-continua)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Tiempo parada continuo](tiempo-parada-continuo)
+- [Tiempo parada opcional](tiempo-parada-opcional)
 

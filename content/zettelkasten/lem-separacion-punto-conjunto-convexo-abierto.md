@@ -27,12 +27,12 @@ tags:
 ![[lem-separacion-punto-conjunto-convexo-abierto.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [con-convexo](./con-convexo.md)
-- [dual-topologico](./dual-topologico.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [lem-funcional-minkowski-conjunto-convexo](./lem-funcional-minkowski-conjunto-convexo.md)
-- [norma](./norma.md)
-- [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
-- [teo-hahn-banach-ii](./teo-hahn-banach-ii.md)
+- [Clausura](clausura)
+- [Conjunto convexo](con-convexo)
+- [Dual topológico](dual-topologico)
+- [Espacio vectorial](esp-vectorial)
+- [Funcional de Minkowski asociado a un conjunto convexo](lem-funcional-minkowski-conjunto-convexo)
+- [Norma](norma)
+- [Caracterización de la continuidad de una aplicación lineal](teo-carac-continuidad-apl-lineal)
+- [Teorema de Hahn-Banach II](teo-hahn-banach-ii)
 

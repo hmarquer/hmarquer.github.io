@@ -19,6 +19,6 @@ tags:
 ![[grafo-asociado-cadena-markov-homogenea.pdf]]
 
 ## Referencias
-- [cadena-markov-homogenea](./cadena-markov-homogenea.md)
-- [digrafo-ponderado](./digrafo-ponderado.md)
+- [Cadena de Markov homogénea](cadena-markov-homogenea)
+- [Digrafo ponderado](digrafo-ponderado)
 

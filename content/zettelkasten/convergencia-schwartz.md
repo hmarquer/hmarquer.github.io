@@ -22,7 +22,7 @@ tags:
 ![[convergencia-schwartz.pdf]]
 
 ## Referencias
-- [clase-schwartz](./clase-schwartz.md)
-- [convergencia](./convergencia.md)
-- [norma-schwartz](./norma-schwartz.md)
+- [Clase schwartz](clase-schwartz)
+- [Convergencia](convergencia)
+- [Norma schwartz](norma-schwartz)
 

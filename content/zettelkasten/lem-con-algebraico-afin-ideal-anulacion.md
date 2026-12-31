@@ -23,8 +23,8 @@ tags:
 ![[lem-con-algebraico-afin-ideal-anulacion.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [prop-con-algebraico-afin-ideal](./prop-con-algebraico-afin-ideal.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Ideal de anulación](ideal-anulacion)
+- [Todo conjunto algebraico afín es el conjunto de ceros de un ideal](prop-con-algebraico-afin-ideal)
 

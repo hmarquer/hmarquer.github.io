@@ -26,9 +26,9 @@ tags:
 ![[teo-convexo-imp-cerrado-debil-iff-fuerte.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [lem-cerrado-debil-imp-cerrado-fuerte](./lem-cerrado-debil-imp-cerrado-fuerte.md)
-- [lem-separacion-punto-conjunto-convexo-abierto](./lem-separacion-punto-conjunto-convexo-abierto.md)
-- [norma](./norma.md)
-- [topologia-debil](./topologia-debil.md)
+- [Conjunto convexo](con-convexo)
+- [Todo cerrado débil es cerrado fuerte](lem-cerrado-debil-imp-cerrado-fuerte)
+- [Lema de separación de un punto y un conjunto convexo abierto](lem-separacion-punto-conjunto-convexo-abierto)
+- [Norma](norma)
+- [Topología débil](topologia-debil)
 

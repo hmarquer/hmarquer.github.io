@@ -26,11 +26,11 @@ tags:
 ![[lem-integrabilidad-uniforme-imp-acotacion-l1.pdf]]
 
 ## Referencias
-- [con-acotado](./con-acotado.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [integrabilidad-uniforme](./integrabilidad-uniforme.md)
-- [integral](./integral.md)
-- [relacion-orden](./relacion-orden.md)
+- [Conjunto acotado](con-acotado)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Integrabilidad uniforme](integrabilidad-uniforme)
+- [Integral](integral)
+- [Relación de orden](relacion-orden)
 

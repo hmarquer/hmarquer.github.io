@@ -19,10 +19,10 @@ references:
 ![[prop-ideales-primos-dominio-ideales-principales.pdf]]
 
 ## Referencias
-- [dominio-ideales-principales](./dominio-ideales-principales.md)
-- [elemento-primo](./elemento-primo.md)
-- [ideal-generado](./ideal-generado.md)
-- [ideal-maximal](./ideal-maximal.md)
-- [ideal-primo](./ideal-primo.md)
-- [prop-di-imp-primo-imp-irreducible](./prop-di-imp-primo-imp-irreducible.md)
+- [Dominio de ideales principales](dominio-ideales-principales)
+- [Elemento primo](elemento-primo)
+- [Ideal generado](ideal-generado)
+- [Ideal maximal](ideal-maximal)
+- [Ideal primo](ideal-primo)
+- [Prop di imp primo imp irreducible](prop-di-imp-primo-imp-irreducible)
 

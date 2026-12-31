@@ -27,10 +27,10 @@ tags:
 ![[sigma-algebra-tiempo-parada.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [filtracion](./filtracion.md)
-- [lem-carac-tiempo-parada](./lem-carac-tiempo-parada.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
-- [tiempo-parada](./tiempo-parada.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Filtración](filtracion)
+- [Lem carac tiempo parada](lem-carac-tiempo-parada)
+- [$\sigma$-álgebra](sigma-algebra)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
+- [Tiempo parada](tiempo-parada)
 

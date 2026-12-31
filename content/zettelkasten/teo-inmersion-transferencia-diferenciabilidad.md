@@ -23,8 +23,8 @@ tags:
 ![[teo-inmersion-transferencia-diferenciabilidad.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [continuidad](./continuidad.md)
-- [inmersion](./inmersion.md)
-- [teo-cartas-adaptadas-inmersion](./teo-cartas-adaptadas-inmersion.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Continuidad](continuidad)
+- [Inmersión](inmersion)
+- [Existencia de cartas adaptadas a una inmersion](teo-cartas-adaptadas-inmersion)
 

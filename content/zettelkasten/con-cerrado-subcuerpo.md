@@ -22,9 +22,9 @@ tags:
 ![[con-cerrado-subcuerpo.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-ceros-polinomios-pnts-racionales-esp-afin](./con-ceros-polinomios-pnts-racionales-esp-afin.md)
-- [cuerpo](./cuerpo.md)
-- [pnts-racionales-esp-afin](./pnts-racionales-esp-afin.md)
-- [subcuerpo](./subcuerpo.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Con ceros polinomios pnts racionales esp afin](con-ceros-polinomios-pnts-racionales-esp-afin)
+- [Cuerpo](cuerpo)
+- [Pnts racionales esp afin](pnts-racionales-esp-afin)
+- [Subcuerpo](subcuerpo)
 

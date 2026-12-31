@@ -25,10 +25,10 @@ references:
 ![[ejer-desigualdad-isodiametrica-r2.pdf]]
 
 ## Referencias
-- [con-cerrado](./con-cerrado.md)
-- [cuerpo-convexo](./cuerpo-convexo.md)
-- [diametro-con](./diametro-con.md)
-- [frontera](./frontera.md)
-- [teo-cambio-variables-integral-rn](./teo-cambio-variables-integral-rn.md)
-- [teo-con-convexo-rn-imp-hiperplano-soporte](./teo-con-convexo-rn-imp-hiperplano-soporte.md)
+- [Conjunto cerrado](con-cerrado)
+- [Cuerpo convexo](cuerpo-convexo)
+- [Diámetro de un conjunto](diametro-con)
+- [Frontera](frontera)
+- [Teo cambio variables integral rn](teo-cambio-variables-integral-rn)
+- [Teo con convexo rn imp hiperplano soporte](teo-con-convexo-rn-imp-hiperplano-soporte)
 

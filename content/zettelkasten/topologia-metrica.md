@@ -24,8 +24,8 @@ tags:
 ![[topologia-metrica.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [bola-abierta](./bola-abierta.md)
-- [esp-metrico](./esp-metrico.md)
-- [topologia](./topologia.md)
+- [Base de una topología](base-topologia)
+- [Bola abierta](bola-abierta)
+- [Espacio métrico](esp-metrico)
+- [Topología](topologia)
 

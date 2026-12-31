@@ -15,6 +15,6 @@ references:
 ![[teo-di-finito-imp-cuerpo.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [dominio-integridad](./dominio-integridad.md)
+- [Cuerpo](cuerpo)
+- [Dominio integridad](dominio-integridad)
 

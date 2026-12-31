@@ -23,6 +23,6 @@ tags:
 ![[procesos-estocasticos-modificados.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [proceso-estocastico](./proceso-estocastico.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Proceso estocástico](proceso-estocastico)
 

@@ -29,12 +29,12 @@ tags:
 ![[lem-factores-medibles-esperanza-condicional.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [lem-aprox-fn-simple](./lem-aprox-fn-simple.md)
-- [lem-convergencia-monotona-esperanza-condicionada](./lem-convergencia-monotona-esperanza-condicionada.md)
-- [lem-linealidad-esperanza-condicional](./lem-linealidad-esperanza-condicional.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Lema de aproximación por funciones simples](lem-aprox-fn-simple)
+- [Convergencia monótona para la esperanza condicionada](lem-convergencia-monotona-esperanza-condicionada)
+- [Linealidad de la esperanza condicional](lem-linealidad-esperanza-condicional)
+- [$\sigma$-álgebra](sigma-algebra)
 

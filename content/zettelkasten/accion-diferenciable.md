@@ -24,8 +24,8 @@ tags:
 ![[accion-diferenciable.pdf]]
 
 ## Referencias
-- [accion-grupo](./accion-grupo.md)
-- [apl-diferenciable](./apl-diferenciable.md)
-- [grupo](./grupo.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Acción de grupo](accion-grupo)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Grupo](grupo)
+- [Variedad diferenciable](variedad-diferenciable)
 

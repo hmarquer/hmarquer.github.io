@@ -26,11 +26,11 @@ tags:
 ![[lem-convergencia-uniforme-compactos-imp-convergencia-sucesion.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [continuidad](./continuidad.md)
-- [convergencia](./convergencia.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [convergencia-uniforme-compactos](./convergencia-uniforme-compactos.md)
-- [dominio](./dominio.md)
-- [lem-convergencia-uniforme-compactos-imp-continuidad](./lem-convergencia-uniforme-compactos-imp-continuidad.md)
+- [Compacidad](compacidad)
+- [Continuidad](continuidad)
+- [Convergencia](convergencia)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Convergencia Uniforme Compactos](convergencia-uniforme-compactos)
+- [Dominio](dominio)
+- [Lem Convergencia Uniforme Compactos Imp Continuidad](lem-convergencia-uniforme-compactos-imp-continuidad)
 

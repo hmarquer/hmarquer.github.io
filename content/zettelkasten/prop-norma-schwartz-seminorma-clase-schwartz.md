@@ -20,7 +20,7 @@ tags:
 ![[prop-norma-schwartz-seminorma-clase-schwartz.pdf]]
 
 ## Referencias
-- [clase-schwartz](./clase-schwartz.md)
-- [norma-schwartz](./norma-schwartz.md)
-- [seminorma](./seminorma.md)
+- [Clase schwartz](clase-schwartz)
+- [Norma schwartz](norma-schwartz)
+- [Seminorma](seminorma)
 

@@ -24,11 +24,11 @@ tags:
 ![[teo-l2-unico-esp-hilbert.pdf]]
 
 ## Referencias
-- [esp-hilbert](./esp-hilbert.md)
-- [esp-lp](./esp-lp.md)
-- [identidad-paralelogramo](./identidad-paralelogramo.md)
-- [medida-lebesgue](./medida-lebesgue.md)
-- [sigma-algebra-lebesgue](./sigma-algebra-lebesgue.md)
-- [teo-esp-l2-hilbert](./teo-esp-l2-hilbert.md)
-- [teo-prod-interno-iff-identidad-paralelogramo](./teo-prod-interno-iff-identidad-paralelogramo.md)
+- [Espacio de Hilbert](esp-hilbert)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Identidad paralelogramo](identidad-paralelogramo)
+- [Medida de Lebesgue](medida-lebesgue)
+- [$\sigma$-álgebra de Lebesgue](sigma-algebra-lebesgue)
+- [Todo espacio $L^2$ es un espacio de Hilbert](teo-esp-l2-hilbert)
+- [La norma viene de un producto interno si y solo si satisface la identidad del paralelogramo](teo-prod-interno-iff-identidad-paralelogramo)
 

@@ -26,8 +26,8 @@ tags:
 ![[teo-correspondencia-ideales-cociente.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [anillo-cociente](./anillo-cociente.md)
-- [ideal](./ideal.md)
-- [obs-anillo-cociente-morfismo-canonico](./obs-anillo-cociente-morfismo-canonico.md)
+- [Anillo](anillo)
+- [Anillo cociente](anillo-cociente)
+- [Ideal](ideal)
+- [Obs anillo cociente morfismo canonico](obs-anillo-cociente-morfismo-canonico)
 

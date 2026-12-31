@@ -20,7 +20,7 @@ tags:
 ![[prop-segundo-numerable-imp-separable.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
-- [esp-topologico-separable](./esp-topologico-separable.md)
+- [Espacio topológico](esp-topologico)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
+- [Espacio topológico separable](esp-topologico-separable)
 

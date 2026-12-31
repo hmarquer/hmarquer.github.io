@@ -23,8 +23,8 @@ tags:
 ![[lem-continuidad-creciente-medida-exterior-metrica.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [distancia-conjuntos](./distancia-conjuntos.md)
-- [esp-metrico](./esp-metrico.md)
-- [medida-exterior-metrica](./medida-exterior-metrica.md)
+- [Convergencia](convergencia)
+- [Distancia entre conjuntos](distancia-conjuntos)
+- [Espacio métrico](esp-metrico)
+- [Medida exterior métrica](medida-exterior-metrica)
 

@@ -28,7 +28,7 @@ tags:
 ![[cuerpo-algebraicamente-cerrado.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [cuerpo](./cuerpo.md)
-- [grado-polinomio](./grado-polinomio.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Cuerpo](cuerpo)
+- [Grado polinomio](grado-polinomio)
 

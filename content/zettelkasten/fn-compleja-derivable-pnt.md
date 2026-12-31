@@ -36,5 +36,5 @@ tags:
 ![[fn-compleja-derivable-pnt.pdf]]
 
 ## Referencias
-- [limite-fn](./limite-fn.md)
+- [Límite de una función](limite-fn)
 

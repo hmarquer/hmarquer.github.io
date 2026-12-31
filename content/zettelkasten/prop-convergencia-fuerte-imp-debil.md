@@ -23,8 +23,8 @@ tags:
 ![[prop-convergencia-fuerte-imp-debil.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [convergencia](./convergencia.md)
-- [convergencia-debil](./convergencia-debil.md)
-- [norma](./norma.md)
+- [Continuidad](continuidad)
+- [Convergencia](convergencia)
+- [Convergencia débil](convergencia-debil)
+- [Norma](norma)
 

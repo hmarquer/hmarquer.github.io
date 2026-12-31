@@ -22,9 +22,9 @@ tags:
 ![[operador-tipo-debil-orlicz.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [fn-young](./fn-young.md)
-- [norma-luxemburgo](./norma-luxemburgo.md)
-- [norma-luxemburgo-debil](./norma-luxemburgo-debil.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Fn young](fn-young)
+- [Norma de Luxemburgo](norma-luxemburgo)
+- [Norma luxemburgo debil](norma-luxemburgo-debil)
 

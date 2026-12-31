@@ -26,5 +26,5 @@ tags:
 ![[curva-simple.pdf]]
 
 ## Referencias
-- [curva-topologica](./curva-topologica.md)
+- [Curva topológica](curva-topologica)
 

@@ -27,12 +27,12 @@ tags:
 ![[teo-banach-steinhaus.pdf]]
 
 ## Referencias
-- [acotacion-puntual-operadores-lineales](./acotacion-puntual-operadores-lineales.md)
-- [acotacion-uniforme-operadores-lineales](./acotacion-uniforme-operadores-lineales.md)
-- [con-segunda-categoria](./con-segunda-categoria.md)
-- [cor-baire](./cor-baire.md)
-- [ejer-esp-banach-union-cerrados-imp-interior-no-vacio](./ejer-esp-banach-union-cerrados-imp-interior-no-vacio.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-banach](./esp-banach.md)
-- [norma](./norma.md)
+- [Acotación puntual de una familia de operadores lineales entre espacios normados](acotacion-puntual-operadores-lineales)
+- [Acotación uniforme de una familia de operadores lineales entre espacios normados](acotacion-uniforme-operadores-lineales)
+- [Conjunto de segunda categoría](con-segunda-categoria)
+- [Corolario del Teorema de Baire](cor-baire)
+- [Ejer espacio banach union cerrados imp interior no vacio](ejer-esp-banach-union-cerrados-imp-interior-no-vacio)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio de Banach](esp-banach)
+- [Norma](norma)
 

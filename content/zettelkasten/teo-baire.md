@@ -24,8 +24,8 @@ tags:
 ![[teo-baire.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [con-denso](./con-denso.md)
-- [esp-metrico](./esp-metrico.md)
-- [prop-con-denso](./prop-con-denso.md)
+- [Completitud métrica](completitud-metrica)
+- [Conjunto denso](con-denso)
+- [Espacio métrico](esp-metrico)
+- [Caracterización de un conjunto denso](prop-con-denso)
 

@@ -22,7 +22,7 @@ tags:
 ![[ejem-norma-lp-p01-imp-no-norma.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [norma](./norma.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio de medida](esp-medida)
+- [Norma](norma)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

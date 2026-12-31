@@ -21,8 +21,8 @@ tags:
 ![[prop-apl-recubridora-diferenciable.pdf]]
 
 ## Referencias
-- [apl-recubridora](./apl-recubridora.md)
-- [apl-recubridora-diferenciable](./apl-recubridora-diferenciable.md)
-- [difeomorfismo-local](./difeomorfismo-local.md)
-- [submersion](./submersion.md)
+- [Aplicación recubridora](apl-recubridora)
+- [Aplicación recubridora diferenciable](apl-recubridora-diferenciable)
+- [Difeomorfismo local](difeomorfismo-local)
+- [Submersión](submersion)
 

@@ -27,6 +27,6 @@ tags:
 ![[fn-distribucion.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
 

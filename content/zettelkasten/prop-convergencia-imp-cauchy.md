@@ -21,8 +21,8 @@ tags:
 ![[prop-convergencia-imp-cauchy.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-metrico](./esp-metrico.md)
-- [metrica](./metrica.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
+- [Convergencia](convergencia)
+- [Espacio métrico](esp-metrico)
+- [Métrica](metrica)
+- [Sucesión de Cauchy](sucesion-cauchy)
 

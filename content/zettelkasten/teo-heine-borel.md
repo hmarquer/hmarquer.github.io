@@ -19,6 +19,6 @@ tags:
 ![[teo-heine-borel.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [topologia](./topologia.md)
+- [Compacidad](compacidad)
+- [Topología](topologia)
 

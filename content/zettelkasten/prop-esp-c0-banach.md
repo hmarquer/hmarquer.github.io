@@ -22,7 +22,7 @@ tags:
 ![[prop-esp-c0-banach.pdf]]
 
 ## Referencias
-- [esp-banach](./esp-banach.md)
-- [esp-c0](./esp-c0.md)
-- [teo-esp-lp-banach](./teo-esp-lp-banach.md)
+- [Espacio de Banach](esp-banach)
+- [Espacio c0](esp-c0)
+- [Todo espacio $\mathcal{L}^p$ es de Banach](teo-esp-lp-banach)
 

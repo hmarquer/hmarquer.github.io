@@ -24,8 +24,8 @@ tags:
 ![[lem-riemann-lebesgue-l1.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-lp](./esp-lp.md)
-- [lem-convergencia-lp-traslacion](./lem-convergencia-lp-traslacion.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
+- [Convergencia](convergencia)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [La traslación converge en $L^p$ a la función original](lem-convergencia-lp-traslacion)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
 

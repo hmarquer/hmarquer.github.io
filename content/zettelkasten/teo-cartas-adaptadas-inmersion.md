@@ -26,10 +26,10 @@ tags:
 ![[teo-cartas-adaptadas-inmersion.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [carta](./carta.md)
-- [difeomorfismo](./difeomorfismo.md)
-- [diferencial-apl-diferenciable](./diferencial-apl-diferenciable.md)
-- [inmersion](./inmersion.md)
-- [teo-fn-inversa](./teo-fn-inversa.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Carta](carta)
+- [Difeomorfismo](difeomorfismo)
+- [Diferencial de una aplicación diferenciable](diferencial-apl-diferenciable)
+- [Inmersión](inmersion)
+- [Teorema de la función inversa](teo-fn-inversa)
 

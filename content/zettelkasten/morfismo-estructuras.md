@@ -30,7 +30,7 @@ tags:
 ![[morfismo-estructuras.pdf]]
 
 ## Referencias
-- [constante](./constante.md)
-- [estructura](./estructura.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
+- [Constante](constante)
+- [Estructura](estructura)
+- [Lenguaje primer orden](lenguaje-primer-orden)
 

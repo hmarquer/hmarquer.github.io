@@ -23,10 +23,10 @@ tags:
 ![[teo-lineal-debilmente-continua-imp-dual.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [dual-topologico](./dual-topologico.md)
-- [lem-esp-banach-funcionales-lineales-dependientes](./lem-esp-banach-funcionales-lineales-dependientes.md)
-- [norma](./norma.md)
-- [topologia-debil](./topologia-debil.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Dual topológico](dual-topologico)
+- [Lema técnico sobre funcionales lineales dependientes en un espacio de Banach](lem-esp-banach-funcionales-lineales-dependientes)
+- [Norma](norma)
+- [Topología débil](topologia-debil)
 

@@ -61,10 +61,10 @@ tags:
 ![[variedad-diferenciable.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
-- [estructura-diferenciable](./estructura-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
-- [variedad-topologica](./variedad-topologica.md)
+- [Espacio topológico](esp-topologico)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
+- [Estructura diferenciable](estructura-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
+- [Variedad topológica](variedad-topologica)
 

@@ -42,9 +42,9 @@ tags:
 ![[teo-convergencia-dominada.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [lem-fatou](./lem-fatou.md)
-- [linealidad-integral](./linealidad-integral.md)
+- [Espacio de medida](esp-medida)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Lema de Fatou](lem-fatou)
+- [Linealidad de la integral](linealidad-integral)
 

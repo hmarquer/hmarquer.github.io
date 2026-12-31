@@ -22,9 +22,9 @@ tags:
 ![[teo-descomposicion-doob.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [filtracion](./filtracion.md)
-- [lem-esperanza-condicionada](./lem-esperanza-condicionada.md)
-- [martingala](./martingala.md)
-- [submartingala](./submartingala.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Filtración](filtracion)
+- [Propiedades de la esperanza condicionada](lem-esperanza-condicionada)
+- [Martingala](martingala)
+- [Submartingala](submartingala)
 

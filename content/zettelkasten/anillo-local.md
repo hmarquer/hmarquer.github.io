@@ -21,6 +21,6 @@ tags:
 ![[anillo-local.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal-maximal](./ideal-maximal.md)
+- [Anillo](anillo)
+- [Ideal maximal](ideal-maximal)
 

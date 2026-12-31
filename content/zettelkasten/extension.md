@@ -24,7 +24,7 @@ tags:
 ![[extension.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [lem-morfismo-anillos-cuerpo-anillo-imp-inyectivo](./lem-morfismo-anillos-cuerpo-anillo-imp-inyectivo.md)
-- [morfismo-anillos](./morfismo-anillos.md)
+- [Cuerpo](cuerpo)
+- [Todo morfismo de anillos de un cuerpo a un anillo no nulo es inyectivo](lem-morfismo-anillos-cuerpo-anillo-imp-inyectivo)
+- [Morfismo de anillos](morfismo-anillos)
 

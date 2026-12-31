@@ -20,7 +20,7 @@ tags:
 ![[criterio-cauchy.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [serie](./serie.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
+- [Convergencia-serie](convergencia-serie)
+- [Serie (de sumas parciales)](serie)
+- [Sucesión de Cauchy](sucesion-cauchy)
 

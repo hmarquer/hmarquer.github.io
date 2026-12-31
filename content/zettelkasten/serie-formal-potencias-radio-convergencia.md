@@ -21,6 +21,6 @@ tags:
 ![[serie-formal-potencias-radio-convergencia.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [serie-formal-potencias](./serie-formal-potencias.md)
+- [Convergencia-serie](convergencia-serie)
+- [Serie formal de potencias](serie-formal-potencias)
 

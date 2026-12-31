@@ -18,5 +18,5 @@ tags:
 ![[prop-inclusion-lp-sucesiones.pdf]]
 
 ## Referencias
-- [esp-lp-sucesiones](./esp-lp-sucesiones.md)
+- [Espacio $\ell^p$](esp-lp-sucesiones)
 

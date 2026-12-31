@@ -21,6 +21,6 @@ tags:
 ![[prop-integral-linea-compleja-orientacion.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [camino-opuesto](./camino-opuesto.md)
+- [Camino](camino)
+- [Camino opuesto](camino-opuesto)
 

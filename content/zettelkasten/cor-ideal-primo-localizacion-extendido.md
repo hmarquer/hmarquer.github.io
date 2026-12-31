@@ -23,7 +23,7 @@ tags:
 ![[cor-ideal-primo-localizacion-extendido.pdf]]
 
 ## Referencias
-- [ideal-primo](./ideal-primo.md)
-- [prop-ideales-extendidos-contraidos-localizacion](./prop-ideales-extendidos-contraidos-localizacion.md)
-- [prop-localizacion-anillo](./prop-localizacion-anillo.md)
+- [Ideal primo](ideal-primo)
+- [Prop Ideales Extendidos Contraidos Localizacion](prop-ideales-extendidos-contraidos-localizacion)
+- [Prop localizacion anillo](prop-localizacion-anillo)
 

@@ -25,12 +25,12 @@ tags:
 ![[teo-esp-banach-uniformemente-convexo-reflexivo-fn-convexa-coercitiva-semicontinua-inferior-minimo.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [esp-banach](./esp-banach.md)
-- [esp-normado-reflexivo](./esp-normado-reflexivo.md)
-- [fn-convexa](./fn-convexa.md)
-- [fn-semicontinua-inferior](./fn-semicontinua-inferior.md)
-- [teo-convexo-imp-cerrado-debil-iff-fuerte](./teo-convexo-imp-cerrado-debil-iff-fuerte.md)
-- [teo-esp-reflexivo-iff-bola-unidad-cerrada-debilmente-compacta](./teo-esp-reflexivo-iff-bola-unidad-cerrada-debilmente-compacta.md)
-- [teo-fn-convexa-semicontinua-fuerte-imp-debil](./teo-fn-convexa-semicontinua-fuerte-imp-debil.md)
+- [Conjunto convexo](con-convexo)
+- [Espacio de Banach](esp-banach)
+- [Espacio normado reflexivo](esp-normado-reflexivo)
+- [Función convexa](fn-convexa)
+- [Función semicontinua inferior](fn-semicontinua-inferior)
+- [Teo convexo imp cerrado debil iff fuerte](teo-convexo-imp-cerrado-debil-iff-fuerte)
+- [Un espacio es reflexivo si y solo si la bola unidad cerrada es débilmente compacta](teo-esp-reflexivo-iff-bola-unidad-cerrada-debilmente-compacta)
+- [Teo fn convexa semicontinua fuerte imp debil](teo-fn-convexa-semicontinua-fuerte-imp-debil)
 

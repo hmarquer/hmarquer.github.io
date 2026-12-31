@@ -21,8 +21,8 @@ tags:
 ![[lem-anillo-polinomios-variables-cuerpo-ideal-maximal-extension-algebraica-grado-finito.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [cuerpo](./cuerpo.md)
-- [extension-anillos-algebraica](./extension-anillos-algebraica.md)
-- [ideal-maximal](./ideal-maximal.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Cuerpo](cuerpo)
+- [Extensión de anillos algebraica](extension-anillos-algebraica)
+- [Ideal maximal](ideal-maximal)
 

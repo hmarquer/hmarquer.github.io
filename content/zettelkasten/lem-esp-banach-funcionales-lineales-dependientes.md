@@ -22,6 +22,6 @@ tags:
 ![[lem-esp-banach-funcionales-lineales-dependientes.pdf]]
 
 ## Referencias
-- [dual-algebraico](./dual-algebraico.md)
-- [norma](./norma.md)
+- [Dual algebraico](dual-algebraico)
+- [Norma](norma)
 

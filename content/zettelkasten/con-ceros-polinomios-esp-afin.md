@@ -36,7 +36,7 @@ tags:
 ![[con-ceros-polinomios-esp-afin.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [cuerpo](./cuerpo.md)
-- [esp-afin](./esp-afin.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Cuerpo](cuerpo)
+- [Espacio afín](esp-afin)
 

@@ -25,8 +25,8 @@ tags:
 ![[prop-descomposicion-ortogonal.pdf]]
 
 ## Referencias
-- [complemento-ortogonal](./complemento-ortogonal.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [subesp-vectorial](./subesp-vectorial.md)
-- [teo-carac-proyeccion-ortogonal-subespacio-cerrado](./teo-carac-proyeccion-ortogonal-subespacio-cerrado.md)
+- [Complemento ortogonal](complemento-ortogonal)
+- [Espacio de Hilbert](esp-hilbert)
+- [Subespacio vectorial](subesp-vectorial)
+- [Caracterización de la proyección ortogonal en un subespacio cerrado](teo-carac-proyeccion-ortogonal-subespacio-cerrado)
 

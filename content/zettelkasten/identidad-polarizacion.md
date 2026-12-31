@@ -25,7 +25,7 @@ tags:
 ![[identidad-polarizacion.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [norma-inducida](./norma-inducida.md)
-- [prod-interno](./prod-interno.md)
+- [Espacio vectorial](esp-vectorial)
+- [Norma inducida por producto interno](norma-inducida)
+- [Producto interno](prod-interno)
 

@@ -21,8 +21,8 @@ tags:
 ![[lem-sigma-algebras-indep-imp-var-aleatorias-indep.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [independencia-sigma-algebras](./independencia-sigma-algebras.md)
-- [independencia-var-aleatorias](./independencia-var-aleatorias.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de medida](esp-medida)
+- [Independencia de $\sigma$-álgebras](independencia-sigma-algebras)
+- [Independencia de variables aleatorias](independencia-var-aleatorias)
+- [Variable aleatoria](var-aleatoria)
 

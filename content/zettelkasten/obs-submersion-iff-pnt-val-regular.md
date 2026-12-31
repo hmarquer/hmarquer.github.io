@@ -21,8 +21,8 @@ tags:
 ![[obs-submersion-iff-pnt-val-regular.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [pnt-regular-apl-diferenciable](./pnt-regular-apl-diferenciable.md)
-- [submersion](./submersion.md)
-- [val-regular-apl-diferenciable](./val-regular-apl-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Pnt regular apl diferenciable](pnt-regular-apl-diferenciable)
+- [Submersión](submersion)
+- [Val regular apl diferenciable](val-regular-apl-diferenciable)
 

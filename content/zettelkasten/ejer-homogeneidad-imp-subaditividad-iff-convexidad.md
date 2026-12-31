@@ -20,7 +20,7 @@ tags:
 ![[ejer-homogeneidad-imp-subaditividad-iff-convexidad.pdf]]
 
 ## Referencias
-- [fn-convexa](./fn-convexa.md)
-- [homogeneidad](./homogeneidad.md)
-- [subaditividad](./subaditividad.md)
+- [Función convexa](fn-convexa)
+- [Homogeneidad](homogeneidad)
+- [Subaditividad](subaditividad)
 

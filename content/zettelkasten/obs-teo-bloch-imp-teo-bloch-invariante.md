@@ -22,9 +22,9 @@ tags:
 ![[obs-teo-bloch-imp-teo-bloch-invariante.pdf]]
 
 ## Referencias
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [radio-interno](./radio-interno.md)
-- [teo-cubrimiento-bloch](./teo-cubrimiento-bloch.md)
-- [teo-cubrimiento-bloch-invariante](./teo-cubrimiento-bloch-invariante.md)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Radio Interno](radio-interno)
+- [Teorema del cubrimiento de Bloch](teo-cubrimiento-bloch)
+- [Teorema del cubrimiento de Bloch invariante](teo-cubrimiento-bloch-invariante)
 

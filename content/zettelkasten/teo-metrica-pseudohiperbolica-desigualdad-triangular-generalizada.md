@@ -23,7 +23,7 @@ tags:
 ![[teo-metrica-pseudohiperbolica-desigualdad-triangular-generalizada.pdf]]
 
 ## Referencias
-- [cor-borde-bola-pseudohiperbolica-desigualdades-auxiliares](./cor-borde-bola-pseudohiperbolica-desigualdades-auxiliares.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
+- [Cor Borde Bola Pseudohiperbolica Desigualdades Auxiliares](cor-borde-bola-pseudohiperbolica-desigualdades-auxiliares)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
 

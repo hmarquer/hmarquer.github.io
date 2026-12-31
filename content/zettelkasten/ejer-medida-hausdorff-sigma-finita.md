@@ -18,8 +18,8 @@ references:
 ![[ejer-medida-hausdorff-sigma-finita.pdf]]
 
 ## Referencias
-- [lem-medida-exterior-hausdorff-dimensiones-ordenadas](./lem-medida-exterior-hausdorff-dimensiones-ordenadas.md)
-- [medida-hausdorff](./medida-hausdorff.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
-- [teo-medibilidad-borel-medida-exterior-metrica](./teo-medibilidad-borel-medida-exterior-metrica.md)
+- [Medida exterior de Hausdorff con dimensiones ordenadas](lem-medida-exterior-hausdorff-dimensiones-ordenadas)
+- [Medida de Hausdorff](medida-hausdorff)
+- [Medida sigma finita](medida-sigma-finita)
+- [Teorema de medibilidad de Borel para medidas exteriores métricas](teo-medibilidad-borel-medida-exterior-metrica)
 

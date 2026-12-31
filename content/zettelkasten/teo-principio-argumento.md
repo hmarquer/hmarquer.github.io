@@ -18,9 +18,9 @@ references:
 ![[teo-principio-argumento.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [dominio](./dominio.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [numero-ceros-fn-holomorfa-camino](./numero-ceros-fn-holomorfa-camino.md)
-- [numero-polos-fn-meromorfa-camino](./numero-polos-fn-meromorfa-camino.md)
+- [Camino](camino)
+- [Dominio](dominio)
+- [Integral linea compleja](integral-linea-compleja)
+- [Número de ceros de una función holomorfa dentro de un camino cerrado](numero-ceros-fn-holomorfa-camino)
+- [Número de polos de una función meromorfa dentro de un camino](numero-polos-fn-meromorfa-camino)
 

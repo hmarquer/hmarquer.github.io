@@ -22,9 +22,9 @@ tags:
 ![[prop-operador-maximal-bolas-infinito-casi-ninguna-parte.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [fn-integrable](./fn-integrable.md)
-- [operador-maximal](./operador-maximal.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
-- [teo-operador-maximal-bolas-tipo-debil-1-1](./teo-operador-maximal-bolas-tipo-debil-1-1.md)
+- [Bola abierta](bola-abierta)
+- [Función integrable](fn-integrable)
+- [Operador maximal](operador-maximal)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
+- [Teo operador maximal bolas tipo debil 1 1](teo-operador-maximal-bolas-tipo-debil-1-1)
 

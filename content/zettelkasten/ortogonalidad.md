@@ -26,6 +26,6 @@ tags:
 ![[ortogonalidad.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [prod-interno](./prod-interno.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Producto interno](prod-interno)
 

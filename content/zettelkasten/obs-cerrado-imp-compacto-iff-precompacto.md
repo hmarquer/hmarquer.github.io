@@ -21,8 +21,8 @@ tags:
 ![[obs-cerrado-imp-compacto-iff-precompacto.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [compacidad](./compacidad.md)
-- [con-cerrado](./con-cerrado.md)
-- [precompacidad](./precompacidad.md)
+- [Clausura](clausura)
+- [Compacidad](compacidad)
+- [Conjunto cerrado](con-cerrado)
+- [Precompacidad](precompacidad)
 

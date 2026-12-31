@@ -22,7 +22,7 @@ tags:
 ![[lem-serie-fourier-derivada.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [lem-riemann-lebesgue-l1](./lem-riemann-lebesgue-l1.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Lem riemann lebesgue l1](lem-riemann-lebesgue-l1)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
 

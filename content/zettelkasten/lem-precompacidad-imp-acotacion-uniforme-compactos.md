@@ -22,9 +22,9 @@ tags:
 ![[lem-precompacidad-imp-acotacion-uniforme-compactos.pdf]]
 
 ## Referencias
-- [acotacion-uniforme-compactos](./acotacion-uniforme-compactos.md)
-- [continuidad](./continuidad.md)
-- [dominio](./dominio.md)
-- [lem-carac-precompacidad-subsucesion-esp-metrico](./lem-carac-precompacidad-subsucesion-esp-metrico.md)
-- [precompacidad](./precompacidad.md)
+- [Acotación uniforme sobre compactos](acotacion-uniforme-compactos)
+- [Continuidad](continuidad)
+- [Dominio](dominio)
+- [Lem Carac Precompacidad Subsucesion Esp Metrico](lem-carac-precompacidad-subsucesion-esp-metrico)
+- [Precompacidad](precompacidad)
 

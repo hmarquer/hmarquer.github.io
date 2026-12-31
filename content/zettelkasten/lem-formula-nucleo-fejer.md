@@ -19,6 +19,6 @@ tags:
 ![[lem-formula-nucleo-fejer.pdf]]
 
 ## Referencias
-- [lem-formula-nucleo-dirichlet](./lem-formula-nucleo-dirichlet.md)
-- [nucleo-fejer](./nucleo-fejer.md)
+- [Fórmula del núcleo de Dirichlet](lem-formula-nucleo-dirichlet)
+- [Nucleo de Fejér](nucleo-fejer)
 

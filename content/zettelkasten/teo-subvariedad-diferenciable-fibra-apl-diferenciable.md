@@ -27,14 +27,14 @@ tags:
 ![[teo-subvariedad-diferenciable-fibra-apl-diferenciable.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [carta-d-rebanada](./carta-d-rebanada.md)
-- [codimension-subvariedad-diferenciable](./codimension-subvariedad-diferenciable.md)
-- [d-rebanada](./d-rebanada.md)
-- [fibra](./fibra.md)
-- [subvariedad-diferenciable](./subvariedad-diferenciable.md)
-- [teo-cartas-adaptadas-submersion](./teo-cartas-adaptadas-submersion.md)
-- [teo-subvariedad-iff-carta-d-rebanada](./teo-subvariedad-iff-carta-d-rebanada.md)
-- [val-regular-apl-diferenciable](./val-regular-apl-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Carta $d$-rebanada](carta-d-rebanada)
+- [Codimensión de una subvariedad diferenciable](codimension-subvariedad-diferenciable)
+- [$d$-rebanada de una variedad diferenciable](d-rebanada)
+- [Fibra](fibra)
+- [Subvariedad](subvariedad-diferenciable)
+- [Teo-cartas-adaptadas-submersion](teo-cartas-adaptadas-submersion)
+- [Teo subvariedad iff carta d rebanada](teo-subvariedad-iff-carta-d-rebanada)
+- [Val regular apl diferenciable](val-regular-apl-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
 

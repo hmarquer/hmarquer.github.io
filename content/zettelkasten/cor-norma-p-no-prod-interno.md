@@ -22,9 +22,9 @@ tags:
 ![[cor-norma-p-no-prod-interno.pdf]]
 
 ## Referencias
-- [identidad-paralelogramo](./identidad-paralelogramo.md)
-- [norma-inducida](./norma-inducida.md)
-- [norma-p](./norma-p.md)
-- [prod-interno](./prod-interno.md)
-- [teo-prod-interno-iff-identidad-paralelogramo](./teo-prod-interno-iff-identidad-paralelogramo.md)
+- [Identidad paralelogramo](identidad-paralelogramo)
+- [Norma inducida por producto interno](norma-inducida)
+- [Norma $p$](norma-p)
+- [Producto interno](prod-interno)
+- [La norma viene de un producto interno si y solo si satisface la identidad del paralelogramo](teo-prod-interno-iff-identidad-paralelogramo)
 

@@ -21,8 +21,8 @@ tags:
 ![[lem-carac-convergencia-uniforme-compactos-convergencia-localmente-uniforme.pdf]]
 
 ## Referencias
-- [bola-cerrada](./bola-cerrada.md)
-- [continuidad](./continuidad.md)
-- [convergencia](./convergencia.md)
-- [convergencia-uniforme-compactos](./convergencia-uniforme-compactos.md)
+- [Bola cerrada](bola-cerrada)
+- [Continuidad](continuidad)
+- [Convergencia](convergencia)
+- [Convergencia Uniforme Compactos](convergencia-uniforme-compactos)
 

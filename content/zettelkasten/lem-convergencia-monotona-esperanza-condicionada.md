@@ -25,9 +25,9 @@ tags:
 ![[lem-convergencia-monotona-esperanza-condicionada.pdf]]
 
 ## Referencias
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-integrable](./fn-integrable.md)
-- [lem-monotonia-esperanza-condicional](./lem-monotonia-esperanza-condicional.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función integrable](fn-integrable)
+- [Monotonía de la esperanza condicional](lem-monotonia-esperanza-condicional)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
 

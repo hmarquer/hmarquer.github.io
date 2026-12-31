@@ -23,10 +23,10 @@ tags:
 ![[cor-cota-lipschitz-dominios-bloch.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [lem-distorsion-hiperbolica-euclidea-global](./lem-distorsion-hiperbolica-euclidea-global.md)
-- [prop-metrica-poincare](./prop-metrica-poincare.md)
-- [radio-interno](./radio-interno.md)
-- [teo-cubrimiento-bloch-invariante](./teo-cubrimiento-bloch-invariante.md)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Lem Distorsion Hiperbolica Euclidea Global](lem-distorsion-hiperbolica-euclidea-global)
+- [Prop metrica poincare](prop-metrica-poincare)
+- [Radio Interno](radio-interno)
+- [Teorema del cubrimiento de Bloch invariante](teo-cubrimiento-bloch-invariante)
 

@@ -21,8 +21,8 @@ tags:
 ![[prop-operador-unitario-iff-isometria-sobreyectiva.pdf]]
 
 ## Referencias
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [isometria](./isometria.md)
-- [operador-unitario](./operador-unitario.md)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio de Hilbert](esp-hilbert)
+- [Isometría](isometria)
+- [Operador unitario](operador-unitario)
 

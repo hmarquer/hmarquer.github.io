@@ -22,7 +22,7 @@ tags:
 ![[apl-recubridora.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
-- [homeomorfismo](./homeomorfismo.md)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
+- [Homeomorfismo](homeomorfismo)
 

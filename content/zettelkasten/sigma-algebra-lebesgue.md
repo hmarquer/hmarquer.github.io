@@ -22,6 +22,6 @@ tags:
 ![[sigma-algebra-lebesgue.pdf]]
 
 ## Referencias
-- [con-caratheodory-medible](./con-caratheodory-medible.md)
-- [medida-exterior-lebesgue](./medida-exterior-lebesgue.md)
+- [Conjunto medible](con-caratheodory-medible)
+- [Medida exterior de Lebesgue](medida-exterior-lebesgue)
 

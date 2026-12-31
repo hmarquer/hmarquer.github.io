@@ -30,8 +30,8 @@ tags:
 ![[operador-maximal.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [media-integral](./media-integral.md)
-- [relacion-orden](./relacion-orden.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Media integral](media-integral)
+- [Relación de orden](relacion-orden)
 

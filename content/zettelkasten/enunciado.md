@@ -43,7 +43,7 @@ tags:
 ![[enunciado.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [formula](./formula.md)
-- [variable-simple-formula-libre-ligada](./variable-simple-formula-libre-ligada.md)
+- [Aparición](aparicion)
+- [Fórmula](formula)
+- [Variable simple formula libre ligada](variable-simple-formula-libre-ligada)
 

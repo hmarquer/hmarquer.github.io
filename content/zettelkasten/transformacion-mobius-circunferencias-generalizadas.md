@@ -30,7 +30,7 @@ tags:
 ![[transformacion-mobius-circunferencias-generalizadas.pdf]]
 
 ## Referencias
-- [circunferencia-generalizada](./circunferencia-generalizada.md)
-- [prop-transformacion-mobius-composicion](./prop-transformacion-mobius-composicion.md)
-- [transformacion-mobius](./transformacion-mobius.md)
+- [Circunferencia generalizada](circunferencia-generalizada)
+- [Toda transformación de Möbius es composición de traslaciones, dilataciones, rotaciones e inversiones](prop-transformacion-mobius-composicion)
+- [Transformación de Möbius](transformacion-mobius)
 

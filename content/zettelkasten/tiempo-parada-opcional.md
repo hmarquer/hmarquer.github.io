@@ -25,7 +25,7 @@ tags:
 ![[tiempo-parada-opcional.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Variable aleatoria](var-aleatoria)
 

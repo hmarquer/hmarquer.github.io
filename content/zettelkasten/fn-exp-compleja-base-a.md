@@ -18,5 +18,5 @@ tags:
 ![[fn-exp-compleja-base-a.pdf]]
 
 ## Referencias
-- [rama-principal-log-complejo](./rama-principal-log-complejo.md)
+- [Rama principal del logaritmo complejo](rama-principal-log-complejo)
 

@@ -22,7 +22,7 @@ tags:
 ![[lem-sparseness-imp-cota-medida-con-nivel-exp.pdf]]
 
 ## Referencias
-- [lem-sparseness-imp-cota-norma-lp-solapamiento](./lem-sparseness-imp-cota-norma-lp-solapamiento.md)
-- [prop-desigualdad-chebyshev-general](./prop-desigualdad-chebyshev-general.md)
-- [rectangulo-coordenado](./rectangulo-coordenado.md)
+- [Lem propiedad p1 imp cota norma lp solapamiento](lem-sparseness-imp-cota-norma-lp-solapamiento)
+- [Desigualdad de Chebyshev general](prop-desigualdad-chebyshev-general)
+- [$d$-prisma coordenado](rectangulo-coordenado)
 

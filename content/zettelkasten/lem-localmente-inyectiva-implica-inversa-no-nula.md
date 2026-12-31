@@ -21,6 +21,6 @@ tags:
 ![[lem-localmente-inyectiva-implica-inversa-no-nula.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [inyectividad-local](./inyectividad-local.md)
+- [Dominio](dominio)
+- [Inyectividad local](inyectividad-local)
 

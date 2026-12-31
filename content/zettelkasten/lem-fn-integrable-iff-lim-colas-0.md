@@ -26,9 +26,9 @@ tags:
 ![[lem-fn-integrable-iff-lim-colas-0.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [esp-medida-finito](./esp-medida-finito.md)
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
+- [Espacio de medida](esp-medida)
+- [Espacio medida finito](esp-medida-finito)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
 

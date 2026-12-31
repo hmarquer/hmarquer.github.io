@@ -31,7 +31,7 @@ tags:
 ![[anillo-noetheriano.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
-- [ideal-finitamente-generado](./ideal-finitamente-generado.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
+- [Ideal finitamente generado](ideal-finitamente-generado)
 

@@ -19,6 +19,6 @@ tags:
 ![[lem-fn-orlicz-fn-young.pdf]]
 
 ## Referencias
-- [fn-orlicz](./fn-orlicz.md)
-- [fn-young](./fn-young.md)
+- [Fn orlicz](fn-orlicz)
+- [Fn young](fn-young)
 

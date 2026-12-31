@@ -25,5 +25,5 @@ tags:
 ![[esp-medida-finito.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
+- [Espacio de medida](esp-medida)
 

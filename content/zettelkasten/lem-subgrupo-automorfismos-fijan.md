@@ -21,8 +21,8 @@ tags:
 ![[lem-subgrupo-automorfismos-fijan.pdf]]
 
 ## Referencias
-- [automorfismo-estructuras](./automorfismo-estructuras.md)
-- [estructura](./estructura.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [subgrupo](./subgrupo.md)
+- [Automorfismo de estructuras](automorfismo-estructuras)
+- [Estructura](estructura)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Subgrupo](subgrupo)
 

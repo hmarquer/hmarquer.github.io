@@ -24,7 +24,7 @@ tags:
 ![[teo-extension-modulo-finitamente-generado-imp-entera.pdf]]
 
 ## Referencias
-- [extension-anillos](./extension-anillos.md)
-- [extension-anillos-entera](./extension-anillos-entera.md)
-- [modulo-finitamente-generado](./modulo-finitamente-generado.md)
+- [Extensión de anillos](extension-anillos)
+- [Extensión de anillos entera](extension-anillos-entera)
+- [Modulo finitamente generado](modulo-finitamente-generado)
 

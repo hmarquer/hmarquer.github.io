@@ -23,8 +23,8 @@ tags:
 ![[lem-sparseness-imp-cota-norma-lp-solapamiento.pdf]]
 
 ## Referencias
-- [cor-norma-operador-maximal-fuerte-pp](./cor-norma-operador-maximal-fuerte-pp.md)
-- [desigualdad-holder](./desigualdad-holder.md)
-- [norma-lp](./norma-lp.md)
-- [rectangulo-coordenado](./rectangulo-coordenado.md)
+- [Cor norma operador maximal bolas pp](cor-norma-operador-maximal-fuerte-pp)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [$d$-prisma coordenado](rectangulo-coordenado)
 

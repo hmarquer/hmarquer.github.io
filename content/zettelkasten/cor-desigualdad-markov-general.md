@@ -20,7 +20,7 @@ tags:
 ![[cor-desigualdad-markov-general.pdf]]
 
 ## Referencias
-- [desigualdad-chebyshev-general](./desigualdad-chebyshev-general.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
+- [desigualdad-chebyshev-general](desigualdad-chebyshev-general)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
 

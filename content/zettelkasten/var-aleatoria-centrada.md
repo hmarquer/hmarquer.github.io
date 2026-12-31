@@ -17,6 +17,6 @@ backlinks:
 ![[var-aleatoria-centrada.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Esperanza](esperanza)
+- [Variable aleatoria](var-aleatoria)
 

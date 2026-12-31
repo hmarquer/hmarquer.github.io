@@ -25,8 +25,8 @@ tags:
 ![[cor-principio-subordinacion-invariante.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-schwarz-pick](./teo-schwarz-pick.md)
+- [Bola abierta](bola-abierta)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de Schwarz-Pick](teo-schwarz-pick)
 

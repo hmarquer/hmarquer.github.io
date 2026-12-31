@@ -23,8 +23,8 @@ tags:
 ![[lem-funcional-minkowski-conjunto-convexo.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [funcional-minkowski](./funcional-minkowski.md)
-- [norma](./norma.md)
+- [Conjunto convexo](con-convexo)
+- [Espacio vectorial](esp-vectorial)
+- [Funcional de Minkowski](funcional-minkowski)
+- [Norma](norma)
 

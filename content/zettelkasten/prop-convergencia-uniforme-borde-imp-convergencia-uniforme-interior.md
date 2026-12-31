@@ -23,10 +23,10 @@ tags:
 ![[prop-convergencia-uniforme-borde-imp-convergencia-uniforme-interior.pdf]]
 
 ## Referencias
-- [con-acotado](./con-acotado.md)
-- [continuidad](./continuidad.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [cor-modulo-maximo](./cor-modulo-maximo.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Conjunto acotado](con-acotado)
+- [Continuidad](continuidad)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Corolario del principio del módulo máximo](cor-modulo-maximo)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
 

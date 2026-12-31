@@ -25,8 +25,8 @@ tags:
 ![[teo-esp-normado-imp-bola-abierta-convexa.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [con-convexo](./con-convexo.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [Bola abierta](bola-abierta)
+- [Conjunto convexo](con-convexo)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
 

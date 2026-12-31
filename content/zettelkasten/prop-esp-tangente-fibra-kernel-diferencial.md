@@ -24,9 +24,9 @@ tags:
 ![[prop-esp-tangente-fibra-kernel-diferencial.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [diferencial-apl-diferenciable](./diferencial-apl-diferenciable.md)
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
-- [fibra](./fibra.md)
-- [val-regular-apl-diferenciable](./val-regular-apl-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Diferencial de una aplicación diferenciable](diferencial-apl-diferenciable)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
+- [Fibra](fibra)
+- [Val regular apl diferenciable](val-regular-apl-diferenciable)
 

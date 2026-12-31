@@ -17,6 +17,6 @@ backlinks:
 ![[fn-suave.pdf]]
 
 ## Referencias
-- [clase-suave](./clase-suave.md)
-- [fn-clase-ck](./fn-clase-ck.md)
+- [clase-suave](clase-suave)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
 

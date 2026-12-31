@@ -23,10 +23,10 @@ tags:
 ![[lem-diagrama-atomico-inmersiones.pdf]]
 
 ## Referencias
-- [diagrama-atomico-estructura](./diagrama-atomico-estructura.md)
-- [ejem-expansion-estructura-parametros](./ejem-expansion-estructura-parametros.md)
-- [estructura](./estructura.md)
-- [inmersion-estructuras](./inmersion-estructuras.md)
-- [modelo](./modelo.md)
-- [reducto-expansion](./reducto-expansion.md)
+- [Diagrama atómico de una estructura](diagrama-atomico-estructura)
+- [Ejemplo de expansión de una estructura por parámetros](ejem-expansion-estructura-parametros)
+- [Estructura](estructura)
+- [Inmersión de estructuras](inmersion-estructuras)
+- [Modelo](modelo)
+- [Reducto expansion](reducto-expansion)
 

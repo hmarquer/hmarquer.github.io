@@ -22,9 +22,9 @@ tags:
 ![[teo-embibimiento-transferencia-diferenciabilidad.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [continuidad](./continuidad.md)
-- [embebimiento](./embebimiento.md)
-- [inmersion](./inmersion.md)
-- [teo-inmersion-transferencia-diferenciabilidad](./teo-inmersion-transferencia-diferenciabilidad.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Continuidad](continuidad)
+- [Embebimiento](embebimiento)
+- [Inmersión](inmersion)
+- [Propiedad universal de las inmersiones](teo-inmersion-transferencia-diferenciabilidad)
 

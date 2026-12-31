@@ -21,6 +21,6 @@ backlinks:
 ![[componente-conexa.pdf]]
 
 ## Referencias
-- [conexion](./conexion.md)
-- [esp-topologico](./esp-topologico.md)
+- [Conexión](conexion)
+- [Espacio topológico](esp-topologico)
 

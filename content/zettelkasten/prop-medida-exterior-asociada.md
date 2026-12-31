@@ -26,8 +26,8 @@ tags:
 ![[prop-medida-exterior-asociada.pdf]]
 
 ## Referencias
-- [algebra-conjuntos](./algebra-conjuntos.md)
-- [medida-exterior](./medida-exterior.md)
-- [premedida](./premedida.md)
-- [prop-subaditividad-medida-exterior](./prop-subaditividad-medida-exterior.md)
+- [Álgebra de conjuntos](algebra-conjuntos)
+- [Medida exterior](medida-exterior)
+- [Premedida](premedida)
+- [Subaditividad de la medida exterior](prop-subaditividad-medida-exterior)
 

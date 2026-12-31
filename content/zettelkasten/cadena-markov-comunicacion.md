@@ -19,6 +19,6 @@ tags:
 ![[cadena-markov-comunicacion.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
-- [cadena-markov-accesibilidad](./cadena-markov-accesibilidad.md)
+- [Cadena de Markov](cadena-markov)
+- [Accesibilidad en una cadena de Markov](cadena-markov-accesibilidad)
 

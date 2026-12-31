@@ -21,8 +21,8 @@ tags:
 ![[prop-hilbert-imp-bola-estrict-convexa.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [con-convexo](./con-convexo.md)
-- [desigualdad-cauchy-schwarz](./desigualdad-cauchy-schwarz.md)
-- [esp-hilbert](./esp-hilbert.md)
+- [Bola abierta](bola-abierta)
+- [Conjunto convexo](con-convexo)
+- [Desigualdad cauchy schwarz](desigualdad-cauchy-schwarz)
+- [Espacio de Hilbert](esp-hilbert)
 

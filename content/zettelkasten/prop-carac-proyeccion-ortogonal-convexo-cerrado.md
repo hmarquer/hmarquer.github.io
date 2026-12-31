@@ -26,8 +26,8 @@ tags:
 ![[prop-carac-proyeccion-ortogonal-convexo-cerrado.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [identidad-polarizacion](./identidad-polarizacion.md)
-- [prop-proyeccion-ortogonal-convexo-cerrado](./prop-proyeccion-ortogonal-convexo-cerrado.md)
+- [Conjunto convexo](con-convexo)
+- [Espacio de Hilbert](esp-hilbert)
+- [Identidad de polarización](identidad-polarizacion)
+- [Prop proyeccion ortogonal convexo cerrado](prop-proyeccion-ortogonal-convexo-cerrado)
 

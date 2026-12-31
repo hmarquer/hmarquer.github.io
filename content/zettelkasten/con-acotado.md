@@ -29,6 +29,6 @@ tags:
 ![[con-acotado.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [metrica](./metrica.md)
+- [Bola abierta](bola-abierta)
+- [Métrica](metrica)
 

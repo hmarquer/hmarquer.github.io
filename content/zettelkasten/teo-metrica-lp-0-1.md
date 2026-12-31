@@ -22,7 +22,7 @@ tags:
 ![[teo-metrica-lp-0-1.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [metrica](./metrica.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Métrica](metrica)
 

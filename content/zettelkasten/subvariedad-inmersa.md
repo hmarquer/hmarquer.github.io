@@ -23,6 +23,6 @@ tags:
 ![[subvariedad-inmersa.pdf]]
 
 ## Referencias
-- [inmersion](./inmersion.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Inmersión](inmersion)
+- [Variedad diferenciable](variedad-diferenciable)
 

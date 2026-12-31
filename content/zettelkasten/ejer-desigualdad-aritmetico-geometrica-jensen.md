@@ -21,8 +21,8 @@ tags:
 ![[ejer-desigualdad-aritmetico-geometrica-jensen.pdf]]
 
 ## Referencias
-- [desigualdad-jensen](./desigualdad-jensen.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [fn-convexa](./fn-convexa.md)
-- [fn-medible](./fn-medible.md)
+- [Desigualdad de Jensen](desigualdad-jensen)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Función convexa](fn-convexa)
+- [Función medible](fn-medible)
 

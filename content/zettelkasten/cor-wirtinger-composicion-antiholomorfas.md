@@ -20,7 +20,7 @@ tags:
 ![[cor-wirtinger-composicion-antiholomorfas.pdf]]
 
 ## Referencias
-- [fn-antiholomorfa](./fn-antiholomorfa.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [operadores-wirtinger](./operadores-wirtinger.md)
+- [Función antiholomorfa](fn-antiholomorfa)
+- [Función holomorfa](fn-holomorfa)
+- [Operadores de Wirtinger](operadores-wirtinger)
 

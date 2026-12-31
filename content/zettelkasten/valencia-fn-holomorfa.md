@@ -19,6 +19,6 @@ tags:
 ![[valencia-fn-holomorfa.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [orden-cero-fn-holomorfa](./orden-cero-fn-holomorfa.md)
+- [Función holomorfa](fn-holomorfa)
+- [Orden de un cero de una función holomorfa](orden-cero-fn-holomorfa)
 

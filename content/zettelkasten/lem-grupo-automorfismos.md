@@ -24,11 +24,11 @@ tags:
 ![[lem-grupo-automorfismos.pdf]]
 
 ## Referencias
-- [automorfismo-estructuras](./automorfismo-estructuras.md)
-- [estructura](./estructura.md)
-- [grupo](./grupo.md)
-- [isomorfismo-estructuras](./isomorfismo-estructuras.md)
-- [lem-composicion-morfismos](./lem-composicion-morfismos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [morfismo-estructuras](./morfismo-estructuras.md)
+- [Automorfismo de estructuras](automorfismo-estructuras)
+- [Estructura](estructura)
+- [Grupo](grupo)
+- [Isomorfismo estructuras](isomorfismo-estructuras)
+- [Lema de composición de morfismos](lem-composicion-morfismos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Morfismo estructuras](morfismo-estructuras)
 

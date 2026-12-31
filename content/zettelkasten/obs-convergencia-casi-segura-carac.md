@@ -21,8 +21,8 @@ tags:
 ![[obs-convergencia-casi-segura-carac.pdf]]
 
 ## Referencias
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [ejer-limsup-liminf-con](./ejer-limsup-liminf-con.md)
-- [lem-fatou-probabilidades](./lem-fatou-probabilidades.md)
-- [liminf-con](./liminf-con.md)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Ejer limsup liminf con](ejer-limsup-liminf-con)
+- [Lema de Fatou para probabilidades](lem-fatou-probabilidades)
+- [Límite inferior conjuntos](liminf-con)
 

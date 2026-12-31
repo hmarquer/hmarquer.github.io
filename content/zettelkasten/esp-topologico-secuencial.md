@@ -17,8 +17,8 @@ references:
 ![[esp-topologico-secuencial.pdf]]
 
 ## Referencias
-- [con-cerrado](./con-cerrado.md)
-- [con-secuencialmente-cerrado](./con-secuencialmente-cerrado.md)
-- [esp-topologico](./esp-topologico.md)
-- [prop-con-cerrado-imp-secuencialmente-cerrado](./prop-con-cerrado-imp-secuencialmente-cerrado.md)
+- [Conjunto cerrado](con-cerrado)
+- [Conjunto secuencialmente cerrado](con-secuencialmente-cerrado)
+- [Espacio topológico](esp-topologico)
+- [Conjunto cerrado implica secuencialmente cerrado](prop-con-cerrado-imp-secuencialmente-cerrado)
 

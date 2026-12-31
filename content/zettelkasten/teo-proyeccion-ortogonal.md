@@ -28,10 +28,10 @@ tags:
 ![[teo-proyeccion-ortogonal.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [complemento-ortogonal](./complemento-ortogonal.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [norma](./norma.md)
-- [prop-descomposicion-ortogonal](./prop-descomposicion-ortogonal.md)
-- [subesp-vectorial](./subesp-vectorial.md)
+- [Aplicación lineal](apl-lineal)
+- [Complemento ortogonal](complemento-ortogonal)
+- [Espacio de Hilbert](esp-hilbert)
+- [Norma](norma)
+- [Prop descomposicion ortogonal](prop-descomposicion-ortogonal)
+- [Subespacio vectorial](subesp-vectorial)
 

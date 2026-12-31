@@ -27,7 +27,7 @@ tags:
 ![[topologia-inicial.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
-- [topologia](./topologia.md)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
+- [Topología](topologia)
 

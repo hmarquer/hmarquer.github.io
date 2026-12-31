@@ -23,8 +23,8 @@ tags:
 ![[dim-con-algebraico-afin.pdf]]
 
 ## Referencias
-- [anillo-coordenadas-con-algebraico-afin](./anillo-coordenadas-con-algebraico-afin.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-algebraico-afin-irreducible](./con-algebraico-afin-irreducible.md)
-- [dim-krull](./dim-krull.md)
+- [Anillo de coordenadas de un conjunto algebraico afín](anillo-coordenadas-con-algebraico-afin)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto algebraico afín irreducible](con-algebraico-afin-irreducible)
+- [Dimensión de Krull](dim-krull)
 

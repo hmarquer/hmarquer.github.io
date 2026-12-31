@@ -28,11 +28,11 @@ tags:
 ![[teo-base-hilbert.pdf]]
 
 ## Referencias
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [anillo-polinomios](./anillo-polinomios.md)
-- [grado-polinomio](./grado-polinomio.md)
-- [ideal](./ideal.md)
-- [ideal-finitamente-generado](./ideal-finitamente-generado.md)
-- [lem-ideal-generado](./lem-ideal-generado.md)
-- [prop-carac-anillo-noetheriano](./prop-carac-anillo-noetheriano.md)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Anillo polinomios](anillo-polinomios)
+- [Grado polinomio](grado-polinomio)
+- [Ideal](ideal)
+- [Ideal finitamente generado](ideal-finitamente-generado)
+- [Lem ideal generado](lem-ideal-generado)
+- [Caracterización de un anillo noetheriano](prop-carac-anillo-noetheriano)
 

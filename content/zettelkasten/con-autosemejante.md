@@ -21,6 +21,6 @@ tags:
 ![[con-autosemejante.pdf]]
 
 ## Referencias
-- [esp-metrico](./esp-metrico.md)
-- [semejanza](./semejanza.md)
+- [Espacio métrico](esp-metrico)
+- [Semejanza](semejanza)
 

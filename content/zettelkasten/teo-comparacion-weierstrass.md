@@ -22,7 +22,7 @@ tags:
 ![[teo-comparacion-weierstrass.pdf]]
 
 ## Referencias
-- [convergencia-absoluta-serie](./convergencia-absoluta-serie.md)
-- [convergencia-serie](./convergencia-serie.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
+- [Convergencia absoluta serie](convergencia-absoluta-serie)
+- [Convergencia-serie](convergencia-serie)
+- [Sucesión de Cauchy](sucesion-cauchy)
 

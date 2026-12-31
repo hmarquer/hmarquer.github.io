@@ -25,8 +25,8 @@ tags:
 ![[teo-ideal-imp-exists-ideal-maximal-contiene.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
-- [ideal-maximal](./ideal-maximal.md)
-- [lem-zorn](./lem-zorn.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
+- [Ideal maximal](ideal-maximal)
+- [Lema de Zorn](lem-zorn)
 

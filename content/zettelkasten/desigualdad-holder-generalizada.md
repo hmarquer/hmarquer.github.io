@@ -20,7 +20,7 @@ tags:
 ![[desigualdad-holder-generalizada.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [norma-var-aleatoria](./norma-var-aleatoria.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Exponente conjugado](exponente-conjugado)
+- [Norma de una variable aleatoria](norma-var-aleatoria)
 

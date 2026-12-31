@@ -22,6 +22,6 @@ tags:
 ![[suma-ideales.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
 

@@ -24,6 +24,6 @@ tags:
 ![[diametro-con.pdf]]
 
 ## Referencias
-- [esp-metrico](./esp-metrico.md)
-- [relacion-orden](./relacion-orden.md)
+- [Espacio métrico](esp-metrico)
+- [Relación de orden](relacion-orden)
 

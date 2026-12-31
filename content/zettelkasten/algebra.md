@@ -26,6 +26,6 @@ tags:
 ![[algebra.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [modulo](./modulo.md)
+- [Anillo](anillo)
+- [Módulo](modulo)
 

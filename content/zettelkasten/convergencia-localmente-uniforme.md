@@ -22,9 +22,9 @@ tags:
 ![[convergencia-localmente-uniforme.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [dominio](./dominio.md)
-- [esp-metrico](./esp-metrico.md)
-- [esp-topologico](./esp-topologico.md)
+- [Compacidad](compacidad)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Dominio](dominio)
+- [Espacio métrico](esp-metrico)
+- [Espacio topológico](esp-topologico)
 

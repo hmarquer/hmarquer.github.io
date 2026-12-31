@@ -11,6 +11,7 @@ references:
   - esp-medida
   - topologia
 backlinks:
+  - lem-aprox-indicatriz-continua-norma-lp
   - m.1-pe-e4
 ---
 
@@ -18,7 +19,7 @@ backlinks:
 ![[medida-regular.pdf]]
 
 ## Referencias
-- [con-cerrado](./con-cerrado.md)
-- [esp-medida](./esp-medida.md)
-- [topologia](./topologia.md)
+- [Conjunto cerrado](con-cerrado)
+- [Espacio de medida](esp-medida)
+- [Topología](topologia)
 

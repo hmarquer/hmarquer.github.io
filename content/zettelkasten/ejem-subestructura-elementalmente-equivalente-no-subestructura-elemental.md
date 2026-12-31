@@ -21,8 +21,8 @@ tags:
 ![[ejem-subestructura-elementalmente-equivalente-no-subestructura-elemental.pdf]]
 
 ## Referencias
-- [equivalencia-elemental-estructuras](./equivalencia-elemental-estructuras.md)
-- [estructura](./estructura.md)
-- [subestructura](./subestructura.md)
-- [subestructura-elemental](./subestructura-elemental.md)
+- [Equivalencia elemental estructuras](equivalencia-elemental-estructuras)
+- [Estructura](estructura)
+- [Subestructura](subestructura)
+- [Subestructura elemental](subestructura-elemental)
 

@@ -21,8 +21,8 @@ tags:
 ![[curva-plana-afin.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [esp-afin](./esp-afin.md)
-- [grado-polinomio](./grado-polinomio.md)
-- [hipersuperficie-algebrica-afin](./hipersuperficie-algebrica-afin.md)
+- [Cuerpo](cuerpo)
+- [Espacio afín](esp-afin)
+- [Grado polinomio](grado-polinomio)
+- [Hipersuperficie algebrica afin](hipersuperficie-algebrica-afin)
 

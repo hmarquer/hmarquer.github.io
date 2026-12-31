@@ -20,7 +20,7 @@ tags:
 ![[prop-liouville-ampliacion.pdf]]
 
 ## Referencias
-- [fn-entera](./fn-entera.md)
-- [lem-schwarz](./lem-schwarz.md)
-- [teo-liouville](./teo-liouville.md)
+- [Función entera](fn-entera)
+- [Lema de Schwarz](lem-schwarz)
+- [Teorema de Liouville](teo-liouville)
 

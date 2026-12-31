@@ -27,7 +27,7 @@ tags:
 ![[teo-singularidad-evitable-riemann.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [singularidad-evitable](./singularidad-evitable.md)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Singularidad evitable](singularidad-evitable)
 

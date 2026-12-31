@@ -17,8 +17,8 @@ references:
 ![[teo-curva-jordan.pdf]]
 
 ## Referencias
-- [componente-conexa](./componente-conexa.md)
-- [con-acotado](./con-acotado.md)
-- [curva-jordan](./curva-jordan.md)
-- [frontera](./frontera.md)
+- [Componente conexa](componente-conexa)
+- [Conjunto acotado](con-acotado)
+- [Curva jordan](curva-jordan)
+- [Frontera](frontera)
 

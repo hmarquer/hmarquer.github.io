@@ -22,7 +22,7 @@ tags:
 ![[teo-esp-tangente-rn-isomorfo-rn.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [isomorfismo-esp-vec](./isomorfismo-esp-vec.md)
-- [lem-derivacion](./lem-derivacion.md)
+- [Aplicación lineal](apl-lineal)
+- [Isomorfismo entre espacios vectoriales](isomorfismo-esp-vec)
+- [Propiedades de una derivación](lem-derivacion)
 

@@ -23,8 +23,8 @@ tags:
 ![[teo-aproximacion-nucleos-sumabilidad.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [convolucion](./convolucion.md)
-- [esp-lp](./esp-lp.md)
-- [nucleo-sumabilidad](./nucleo-sumabilidad.md)
+- [Continuidad](continuidad)
+- [Convolución de dos funciones](convolucion)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Núcleo de sumabilidad](nucleo-sumabilidad)
 

@@ -22,7 +22,7 @@ tags:
 ![[lem-ley-esperanza-total.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-integrable](./fn-integrable.md)
+- [Esperanza](esperanza)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función integrable](fn-integrable)
 

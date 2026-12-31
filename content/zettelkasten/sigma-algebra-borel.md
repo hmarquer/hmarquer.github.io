@@ -10,8 +10,6 @@ references:
   - esp-topologico
   - sigma-algebra-generada
 backlinks:
-  - fn-continua-soporte-compacto
-  - lem-aprox-indicatriz-continua-norma-lp
   - m.1-pe-e1
   - m.1-pe-e4
   - medida-borel
@@ -29,6 +27,6 @@ tags:
 ![[sigma-algebra-borel.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
+- [Espacio topológico](esp-topologico)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
 

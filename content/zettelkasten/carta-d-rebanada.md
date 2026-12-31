@@ -23,7 +23,7 @@ tags:
 ![[carta-d-rebanada.pdf]]
 
 ## Referencias
-- [carta](./carta.md)
-- [d-rebanada](./d-rebanada.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Carta](carta)
+- [$d$-rebanada de una variedad diferenciable](d-rebanada)
+- [Variedad diferenciable](variedad-diferenciable)
 

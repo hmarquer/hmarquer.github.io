@@ -14,5 +14,5 @@ references:
 ![[ejem-esp-lp-debil-esp-no-normado.pdf]]
 
 ## Referencias
-- [teo-esp-lp-debil-esp-cuasinormado](./teo-esp-lp-debil-esp-cuasinormado.md)
+- [Teo esp lp debil esp cuasinormado](teo-esp-lp-debil-esp-cuasinormado)
 

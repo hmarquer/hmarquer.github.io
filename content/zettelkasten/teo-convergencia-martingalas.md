@@ -26,11 +26,11 @@ tags:
 ![[teo-convergencia-martingalas.pdf]]
 
 ## Referencias
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [desigualdad-chebyshev](./desigualdad-chebyshev.md)
-- [lem-borel-cantelli-i](./lem-borel-cantelli-i.md)
-- [norma-lp](./norma-lp.md)
-- [submartingala](./submartingala.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
-- [teo-esp-lp-banach](./teo-esp-lp-banach.md)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Desigualdad de Chebyshev](desigualdad-chebyshev)
+- [Lema de Borel-Cantelli I](lem-borel-cantelli-i)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Submartingala](submartingala)
+- [Sucesión de Cauchy](sucesion-cauchy)
+- [Todo espacio $\mathcal{L}^p$ es de Banach](teo-esp-lp-banach)
 

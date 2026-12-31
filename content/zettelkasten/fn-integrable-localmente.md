@@ -23,6 +23,6 @@ tags:
 ![[fn-integrable-localmente.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [esp-lp](./esp-lp.md)
+- [Compacidad](compacidad)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
 

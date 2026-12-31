@@ -27,6 +27,6 @@ backlinks:
 ![[linealidad-integral.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-integrable](./fn-integrable.md)
+- [Espacio de medida](esp-medida)
+- [Función integrable](fn-integrable)
 

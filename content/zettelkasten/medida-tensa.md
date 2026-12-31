@@ -18,7 +18,7 @@ backlinks:
 ![[medida-tensa.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [esp-medida](./esp-medida.md)
-- [topologia](./topologia.md)
+- [Compacidad](compacidad)
+- [Espacio de medida](esp-medida)
+- [Topología](topologia)
 

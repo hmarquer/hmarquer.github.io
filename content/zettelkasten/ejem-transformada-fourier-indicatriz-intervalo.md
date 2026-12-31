@@ -20,7 +20,7 @@ tags:
 ![[ejem-transformada-fourier-indicatriz-intervalo.pdf]]
 
 ## Referencias
-- [fn-continua-soporte-compacto](./fn-continua-soporte-compacto.md)
-- [soporte-cerrado](./soporte-cerrado.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
+- [Fn continua soporte compacto](fn-continua-soporte-compacto)
+- [Soporte cerrado](soporte-cerrado)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
 

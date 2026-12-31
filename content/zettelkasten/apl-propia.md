@@ -22,7 +22,7 @@ tags:
 ![[apl-propia.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
+- [Compacidad](compacidad)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
 

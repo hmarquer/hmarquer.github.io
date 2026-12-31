@@ -27,6 +27,6 @@ tags:
 ![[prod-escalar.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [forma-bilineal](./forma-bilineal.md)
+- [Espacio vectorial](esp-vectorial)
+- [Forma bilineal](forma-bilineal)
 

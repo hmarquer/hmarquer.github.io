@@ -18,5 +18,5 @@ tags:
 ![[estado-transitorio-cadena-markov.pdf]]
 
 ## Referencias
-- [estado-recurrente-cadena-markov](./estado-recurrente-cadena-markov.md)
+- [Estado recurrente cadena markov](estado-recurrente-cadena-markov)
 

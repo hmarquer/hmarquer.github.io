@@ -27,11 +27,11 @@ tags:
 ![[teo-operador-maximal-familia-operadores-con-convergencia-cerrados.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [norma-lp](./norma-lp.md)
-- [operador-maximal-familia-operadores](./operador-maximal-familia-operadores.md)
-- [operador-tipo-debil](./operador-tipo-debil.md)
+- [Aplicación lineal](apl-lineal)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Operador maximal familia operadores](operador-maximal-familia-operadores)
+- [Operador tipo débil](operador-tipo-debil)
 

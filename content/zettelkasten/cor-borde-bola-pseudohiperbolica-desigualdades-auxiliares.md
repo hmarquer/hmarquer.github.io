@@ -27,10 +27,10 @@ tags:
 ![[cor-borde-bola-pseudohiperbolica-desigualdades-auxiliares.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [isometria](./isometria.md)
-- [lem-cota-modulo-bola-pseudohiperbolica](./lem-cota-modulo-bola-pseudohiperbolica.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
-- [teo-schwarz-pick](./teo-schwarz-pick.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Isometría](isometria)
+- [Lem Cota Modulo Bola Pseudohiperbolica](lem-cota-modulo-bola-pseudohiperbolica)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
+- [Teorema de Schwarz-Pick](teo-schwarz-pick)
 

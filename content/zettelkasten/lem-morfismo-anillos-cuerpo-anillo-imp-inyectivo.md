@@ -22,7 +22,7 @@ tags:
 ![[lem-morfismo-anillos-cuerpo-anillo-imp-inyectivo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [cuerpo](./cuerpo.md)
-- [morfismo-anillos](./morfismo-anillos.md)
+- [Anillo](anillo)
+- [Cuerpo](cuerpo)
+- [Morfismo de anillos](morfismo-anillos)
 

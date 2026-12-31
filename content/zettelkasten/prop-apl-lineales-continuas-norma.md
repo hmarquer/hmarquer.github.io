@@ -36,9 +36,9 @@ tags:
 ![[prop-apl-lineales-continuas-norma.pdf]]
 
 ## Referencias
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [prop-esp-apl-lineales-continuas-vectorial](./prop-esp-apl-lineales-continuas-vectorial.md)
-- [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [El espacio de aplicaciones lineales continuas es un espacio vectorial](prop-esp-apl-lineales-continuas-vectorial)
+- [Caracterización de la continuidad de una aplicación lineal](teo-carac-continuidad-apl-lineal)
 

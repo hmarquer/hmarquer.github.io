@@ -24,11 +24,11 @@ tags:
 ![[teo-formula-integral-cauchy-derivadas-camino-simple-cerrado.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [curva-simple](./curva-simple.md)
-- [dominio](./dominio.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [interior-curva](./interior-curva.md)
+- [Camino](camino)
+- [Curva cerrada](curva-cerrada)
+- [Curva simple](curva-simple)
+- [Dominio](dominio)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
+- [Interior de una curva](interior-curva)
 

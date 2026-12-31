@@ -20,7 +20,7 @@ tags:
 ![[teo-completitud-metrica-poincare.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [prop-metrica-poincare](./prop-metrica-poincare.md)
-- [teo-completitud-metrica-pseudohiperbolica](./teo-completitud-metrica-pseudohiperbolica.md)
+- [Completitud métrica](completitud-metrica)
+- [Prop metrica poincare](prop-metrica-poincare)
+- [Teo Completitud Metrica Pseudohiperbolica](teo-completitud-metrica-pseudohiperbolica)
 

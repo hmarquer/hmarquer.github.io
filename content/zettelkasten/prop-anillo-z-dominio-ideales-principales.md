@@ -23,8 +23,8 @@ tags:
 ![[prop-anillo-z-dominio-ideales-principales.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [dominio-ideales-principales](./dominio-ideales-principales.md)
-- [ideal](./ideal.md)
-- [ideal-principal](./ideal-principal.md)
+- [Anillo](anillo)
+- [Dominio de ideales principales](dominio-ideales-principales)
+- [Ideal](ideal)
+- [Ideal principal](ideal-principal)
 

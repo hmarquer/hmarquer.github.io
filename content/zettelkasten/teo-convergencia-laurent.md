@@ -18,5 +18,5 @@ tags:
 ![[teo-convergencia-laurent.pdf]]
 
 ## Referencias
-- [convergencia-serie-laurent](./convergencia-serie-laurent.md)
+- [Convergencia de una serie de Laurent](convergencia-serie-laurent)
 

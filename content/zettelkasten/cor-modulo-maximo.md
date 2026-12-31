@@ -25,8 +25,8 @@ tags:
 ![[cor-modulo-maximo.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-modulo-maximo](./teo-modulo-maximo.md)
+- [Continuidad](continuidad)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Principio del módulo máximo](teo-modulo-maximo)
 

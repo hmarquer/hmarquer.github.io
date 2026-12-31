@@ -27,6 +27,6 @@ tags:
 ![[prod-hermitico.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [forma-sesquilineal](./forma-sesquilineal.md)
+- [Espacio vectorial](esp-vectorial)
+- [Forma sesquilineal](forma-sesquilineal)
 

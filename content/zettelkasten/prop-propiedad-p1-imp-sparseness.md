@@ -22,7 +22,7 @@ tags:
 ![[prop-propiedad-p1-imp-sparseness.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [propiedad-escasez-p1](./propiedad-escasez-p1.md)
-- [sparseness](./sparseness.md)
+- [Espacio de medida](esp-medida)
+- [Propiedad escasez p1](propiedad-escasez-p1)
+- [Sparsness](sparseness)
 

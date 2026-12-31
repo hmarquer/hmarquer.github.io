@@ -20,7 +20,7 @@ tags:
 ![[cor-base-hamel-r-q.pdf]]
 
 ## Referencias
-- [base-hamel](./base-hamel.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [teo-base-hamel-exists](./teo-base-hamel-exists.md)
+- [Base hamel](base-hamel)
+- [Espacio vectorial](esp-vectorial)
+- [Existencia de una base de Hamel](teo-base-hamel-exists)
 

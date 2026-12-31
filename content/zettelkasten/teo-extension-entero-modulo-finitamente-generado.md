@@ -25,8 +25,8 @@ tags:
 ![[teo-extension-entero-modulo-finitamente-generado.pdf]]
 
 ## Referencias
-- [elemento-entero-sobre-anillo](./elemento-entero-sobre-anillo.md)
-- [extension-anillos](./extension-anillos.md)
-- [modulo](./modulo.md)
-- [modulo-finitamente-generado](./modulo-finitamente-generado.md)
+- [Elemento entero sobre un anillo](elemento-entero-sobre-anillo)
+- [Extensión de anillos](extension-anillos)
+- [Módulo](modulo)
+- [Modulo finitamente generado](modulo-finitamente-generado)
 

@@ -97,5 +97,5 @@ tags:
 ![[fn-medible.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
+- [Espacio medible](esp-medible)
 

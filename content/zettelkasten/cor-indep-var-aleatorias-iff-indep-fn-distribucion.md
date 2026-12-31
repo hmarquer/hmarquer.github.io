@@ -22,9 +22,9 @@ tags:
 ![[cor-indep-var-aleatorias-iff-indep-fn-distribucion.pdf]]
 
 ## Referencias
-- [independencia-pi-sistemas](./independencia-pi-sistemas.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [pi-sistema](./pi-sistema.md)
-- [prop-indep-pi-sistemas-imp-indep-sigma-algebras](./prop-indep-pi-sistemas-imp-indep-sigma-algebras.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Independencia de $\pi$-sistemas](independencia-pi-sistemas)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [$\pi$-sistema](pi-sistema)
+- [La independencia de $\pi$-sistemas implica la independencia de las $\sigma$-álgebras generadas](prop-indep-pi-sistemas-imp-indep-sigma-algebras)
+- [Variable aleatoria](var-aleatoria)
 

@@ -17,6 +17,6 @@ backlinks:
 ![[isomorfismo-grupos.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
-- [morfismo-grupos](./morfismo-grupos.md)
+- [Grupo](grupo)
+- [Morfismo de grupos](morfismo-grupos)
 

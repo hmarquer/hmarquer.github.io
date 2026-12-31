@@ -29,6 +29,6 @@ tags:
 ![[subestructura.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [inmersion-estructuras](./inmersion-estructuras.md)
+- [Estructura](estructura)
+- [Inmersión de estructuras](inmersion-estructuras)
 

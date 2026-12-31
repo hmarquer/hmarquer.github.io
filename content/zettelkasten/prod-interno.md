@@ -38,7 +38,7 @@ tags:
 ![[prod-interno.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [prod-escalar](./prod-escalar.md)
-- [prod-hermitico](./prod-hermitico.md)
+- [Espacio vectorial](esp-vectorial)
+- [Producto escalar](prod-escalar)
+- [Producto hermítico](prod-hermitico)
 

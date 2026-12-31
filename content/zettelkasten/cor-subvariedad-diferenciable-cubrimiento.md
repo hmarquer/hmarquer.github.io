@@ -20,7 +20,7 @@ tags:
 ![[cor-subvariedad-diferenciable-cubrimiento.pdf]]
 
 ## Referencias
-- [cubrimiento](./cubrimiento.md)
-- [subvariedad-diferenciable](./subvariedad-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Cubrimiento](cubrimiento)
+- [Subvariedad](subvariedad-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
 

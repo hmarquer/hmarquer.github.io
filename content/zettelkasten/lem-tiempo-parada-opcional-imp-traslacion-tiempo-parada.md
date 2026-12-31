@@ -20,7 +20,7 @@ tags:
 ![[lem-tiempo-parada-opcional-imp-traslacion-tiempo-parada.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
-- [tiempo-parada-opcional](./tiempo-parada-opcional.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Tiempo parada continuo](tiempo-parada-continuo)
+- [Tiempo parada opcional](tiempo-parada-opcional)
 

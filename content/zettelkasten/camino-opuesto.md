@@ -20,5 +20,5 @@ tags:
 ![[camino-opuesto.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
+- [Camino](camino)
 

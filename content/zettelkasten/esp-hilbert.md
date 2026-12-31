@@ -47,7 +47,7 @@ tags:
 ![[esp-hilbert.pdf]]
 
 ## Referencias
-- [esp-banach](./esp-banach.md)
-- [esp-prehilbert](./esp-prehilbert.md)
-- [norma-inducida](./norma-inducida.md)
+- [Espacio de Banach](esp-banach)
+- [Espacio prehilbert](esp-prehilbert)
+- [Norma inducida por producto interno](norma-inducida)
 

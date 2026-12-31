@@ -22,7 +22,7 @@ tags:
 ![[teo-convergencia-serie-imp-lim-0.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [convergencia-serie](./convergencia-serie.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
+- [Convergencia](convergencia)
+- [Convergencia-serie](convergencia-serie)
+- [Sucesión de Cauchy](sucesion-cauchy)
 

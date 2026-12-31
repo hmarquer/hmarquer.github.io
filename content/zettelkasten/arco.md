@@ -26,6 +26,6 @@ tags:
 ![[arco.pdf]]
 
 ## Referencias
-- [curva-topologica](./curva-topologica.md)
-- [esp-topologico](./esp-topologico.md)
+- [Curva topológica](curva-topologica)
+- [Espacio topológico](esp-topologico)
 

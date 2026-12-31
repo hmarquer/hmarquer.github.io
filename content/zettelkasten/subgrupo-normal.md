@@ -18,6 +18,6 @@ backlinks:
 ![[subgrupo-normal.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
-- [subgrupo](./subgrupo.md)
+- [Grupo](grupo)
+- [Subgrupo](subgrupo)
 

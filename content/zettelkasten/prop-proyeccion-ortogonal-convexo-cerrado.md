@@ -27,7 +27,7 @@ tags:
 ![[prop-proyeccion-ortogonal-convexo-cerrado.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [teo-cerrado-convexo-hilbert-imp-exists-min-norma](./teo-cerrado-convexo-hilbert-imp-exists-min-norma.md)
+- [Conjunto convexo](con-convexo)
+- [Espacio de Hilbert](esp-hilbert)
+- [Teo cerrado convexo hilbert imp exists min norma](teo-cerrado-convexo-hilbert-imp-exists-min-norma)
 

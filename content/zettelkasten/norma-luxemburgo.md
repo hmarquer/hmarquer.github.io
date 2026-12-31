@@ -28,9 +28,9 @@ tags:
 ![[norma-luxemburgo.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [fn-young](./fn-young.md)
-- [modular](./modular.md)
-- [relacion-orden](./relacion-orden.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Fn young](fn-young)
+- [Modular](modular)
+- [Relación de orden](relacion-orden)
 

@@ -24,6 +24,6 @@ tags:
 ![[convergencia-uniforme-compactos.pdf]]
 
 ## Referencias
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [esp-metrico](./esp-metrico.md)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Espacio métrico](esp-metrico)
 

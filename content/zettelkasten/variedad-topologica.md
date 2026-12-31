@@ -29,8 +29,8 @@ tags:
 ![[variedad-topologica.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
-- [homeomorfismo](./homeomorfismo.md)
+- [Espacio topológico](esp-topologico)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
+- [Homeomorfismo](homeomorfismo)
 

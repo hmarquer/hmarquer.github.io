@@ -23,8 +23,8 @@ tags:
 ![[lem-comparacion-operador-maximal-bolas-centrado.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [fn-medible](./fn-medible.md)
-- [operador-maximal](./operador-maximal.md)
-- [operador-maximal-centrado](./operador-maximal-centrado.md)
+- [Bola abierta](bola-abierta)
+- [Función medible](fn-medible)
+- [Operador maximal](operador-maximal)
+- [Operador maximal centrado](operador-maximal-centrado)
 

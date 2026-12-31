@@ -28,13 +28,13 @@ tags:
 ![[cor-independencia-dominio-evaluacion.pdf]]
 
 ## Referencias
-- [cor-independencia-variables-ficticias-evaluaciones](./cor-independencia-variables-ficticias-evaluaciones.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lem-independencia-variables-ficticias](./lem-independencia-variables-ficticias.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [termino](./termino.md)
-- [termino-constante](./termino-constante.md)
-- [variables](./variables.md)
+- [Corolario de independencia de variables ficticias en evaluaciones](cor-independencia-variables-ficticias-evaluaciones)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lema de independencia de variables ficticias](lem-independencia-variables-ficticias)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Término](termino)
+- [Término constante](termino-constante)
+- [Variables](variables)
 

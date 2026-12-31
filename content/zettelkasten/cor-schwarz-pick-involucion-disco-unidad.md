@@ -23,8 +23,8 @@ tags:
 ![[cor-schwarz-pick-involucion-disco-unidad.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [teo-schwarz-pick](./teo-schwarz-pick.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Teorema de Schwarz-Pick](teo-schwarz-pick)
 

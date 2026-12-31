@@ -21,6 +21,6 @@ tags:
 ![[longitud-camino.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [integral](./integral.md)
+- [Camino](camino)
+- [Integral](integral)
 

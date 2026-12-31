@@ -30,11 +30,11 @@ tags:
 ![[prop-funcional-lineal-continuo-prod-interno.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [desigualdad-cauchy-schwarz](./desigualdad-cauchy-schwarz.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [norma](./norma.md)
-- [prod-interno](./prod-interno.md)
-- [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Desigualdad cauchy schwarz](desigualdad-cauchy-schwarz)
+- [Espacio de Hilbert](esp-hilbert)
+- [Norma](norma)
+- [Producto interno](prod-interno)
+- [Caracterización de la continuidad de una aplicación lineal](teo-carac-continuidad-apl-lineal)
 

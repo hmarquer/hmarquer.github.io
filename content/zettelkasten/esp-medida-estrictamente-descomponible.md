@@ -18,5 +18,5 @@ tags:
 ![[esp-medida-estrictamente-descomponible.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
+- [Espacio de medida](esp-medida)
 

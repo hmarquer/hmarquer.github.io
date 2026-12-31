@@ -22,9 +22,9 @@ tags:
 ![[cor-fn-estrictamente-convexa-imp-recta-soporte-estricta-unica.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [fn-convexa](./fn-convexa.md)
-- [fn-derivable](./fn-derivable.md)
-- [prop-fn-convexa-imp-exists-recta-soporte](./prop-fn-convexa-imp-exists-recta-soporte.md)
-- [recta-soporte-fn](./recta-soporte-fn.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Función convexa](fn-convexa)
+- [Función derivable](fn-derivable)
+- [Prop fn convexa imp exists recta soporte](prop-fn-convexa-imp-exists-recta-soporte)
+- [Recta soporte fn](recta-soporte-fn)
 

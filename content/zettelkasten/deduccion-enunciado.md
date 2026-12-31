@@ -19,6 +19,6 @@ tags:
 ![[deduccion-enunciado.pdf]]
 
 ## Referencias
-- [deduccion](./deduccion.md)
-- [enunciado](./enunciado.md)
+- [Deducción](deduccion)
+- [Enunciado](enunciado)
 

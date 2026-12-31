@@ -29,6 +29,6 @@ tags:
 ![[serie-fourier-l1.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [transformada-fourier](./transformada-fourier.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Transformada de Fourier](transformada-fourier)
 

@@ -21,5 +21,5 @@ tags:
 ![[cubo-n-adico.pdf]]
 
 ## Referencias
-- [cubo-n-adico-grado-k](./cubo-n-adico-grado-k.md)
+- [Cubo $n$-ádico de grado $k$](cubo-n-adico-grado-k)
 

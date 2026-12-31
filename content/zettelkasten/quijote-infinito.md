@@ -27,9 +27,9 @@ tags:
 ![[quijote-infinito.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [lem-borel-cantelli-ii](./lem-borel-cantelli-ii.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Lema de Borel-Cantelli II](lem-borel-cantelli-ii)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
+- [Variable aleatoria](var-aleatoria)
 

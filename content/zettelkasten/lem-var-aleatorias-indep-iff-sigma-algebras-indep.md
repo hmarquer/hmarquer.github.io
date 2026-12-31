@@ -20,7 +20,7 @@ tags:
 ![[lem-var-aleatorias-indep-iff-sigma-algebras-indep.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [independencia-sigma-algebras](./independencia-sigma-algebras.md)
-- [independencia-var-aleatorias](./independencia-var-aleatorias.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Independencia de $\sigma$-álgebras](independencia-sigma-algebras)
+- [Independencia de variables aleatorias](independencia-var-aleatorias)
 

@@ -24,9 +24,9 @@ tags:
 ![[teo-aut-disco-unidad-composicion.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-aut-disco-unidad-composicion-involuciones](./lem-aut-disco-unidad-composicion-involuciones.md)
-- [lem-involucion-disco-unidad-rho](./lem-involucion-disco-unidad-rho.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Lem Aut Disco Unidad Composicion Involuciones](lem-aut-disco-unidad-composicion-involuciones)
+- [Lem involucion disco unidad rho](lem-involucion-disco-unidad-rho)
 

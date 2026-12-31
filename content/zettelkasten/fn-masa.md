@@ -15,6 +15,6 @@ references:
 ![[fn-masa.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [var-aleatoria-discreta](./var-aleatoria-discreta.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Variable aleatoria discreta](var-aleatoria-discreta)
 

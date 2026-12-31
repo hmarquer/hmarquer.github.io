@@ -20,5 +20,5 @@ tags:
 ![[prop-cuerpo-fracciones-racionales.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
+- [Cuerpo](cuerpo)
 

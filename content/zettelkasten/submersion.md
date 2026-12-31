@@ -28,6 +28,6 @@ tags:
 ![[submersion.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [diferencial-apl-diferenciable](./diferencial-apl-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Diferencial de una aplicación diferenciable](diferencial-apl-diferenciable)
 

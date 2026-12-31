@@ -22,6 +22,6 @@ tags:
 ![[conexion-arcos.pdf]]
 
 ## Referencias
-- [arco](./arco.md)
-- [esp-topologico](./esp-topologico.md)
+- [Arco](arco)
+- [Espacio topológico](esp-topologico)
 

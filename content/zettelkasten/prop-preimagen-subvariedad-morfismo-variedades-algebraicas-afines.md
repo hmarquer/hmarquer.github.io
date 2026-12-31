@@ -25,10 +25,10 @@ tags:
 ![[prop-preimagen-subvariedad-morfismo-variedades-algebraicas-afines.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [ideal](./ideal.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
-- [morfismo-inducido-variedades-algebraicas-afines](./morfismo-inducido-variedades-algebraicas-afines.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Ideal](ideal)
+- [Ideal de anulación](ideal-anulacion)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
+- [Morfismo de $K$-álgebras inducido por un morfismo de variedades algebraicas afines](morfismo-inducido-variedades-algebraicas-afines)
 

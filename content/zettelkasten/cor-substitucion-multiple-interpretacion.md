@@ -25,12 +25,12 @@ tags:
 ![[cor-substitucion-multiple-interpretacion.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lem-substitucion-interpretacion](./lem-substitucion-interpretacion.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [substitucion-terminos](./substitucion-terminos.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lema de substitución en interpretaciones de términos](lem-substitucion-interpretacion)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Substitución en términos](substitucion-terminos)
+- [Término](termino)
+- [Variables](variables)
 

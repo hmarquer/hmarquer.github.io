@@ -21,6 +21,6 @@ tags:
 ![[fn-subarmonica.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [laplaciano](./laplaciano.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Laplaciano](laplaciano)
 

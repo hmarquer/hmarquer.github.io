@@ -16,7 +16,7 @@ references:
 ![[prop-esp-metrico-imp-compacto-iff-secuencialmente-compacto.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [con-secuencialmente-compacto](./con-secuencialmente-compacto.md)
-- [esp-metrico](./esp-metrico.md)
+- [Compacidad](compacidad)
+- [Conjunto secuencialmente compacto](con-secuencialmente-compacto)
+- [Espacio métrico](esp-metrico)
 

@@ -23,7 +23,7 @@ tags:
 ![[prop-topologia-inducida-fn-sobre.pdf]]
 
 ## Referencias
-- [apl-cociente](./apl-cociente.md)
-- [esp-topologico](./esp-topologico.md)
-- [topologia](./topologia.md)
+- [Aplicación cociente](apl-cociente)
+- [Espacio topológico](esp-topologico)
+- [Topología](topologia)
 

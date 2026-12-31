@@ -26,7 +26,7 @@ tags:
 ![[ideal-radical.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
-- [radical-ideal](./radical-ideal.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
+- [Radical de un ideal](radical-ideal)
 

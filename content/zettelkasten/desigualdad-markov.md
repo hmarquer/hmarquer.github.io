@@ -21,6 +21,6 @@ tags:
 ![[desigualdad-markov.pdf]]
 
 ## Referencias
-- [desigualdad-chebyshev](./desigualdad-chebyshev.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Desigualdad de Chebyshev](desigualdad-chebyshev)
+- [Variable aleatoria](var-aleatoria)
 

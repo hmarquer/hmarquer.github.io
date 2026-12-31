@@ -19,6 +19,6 @@ tags:
 ![[obs-difeomorfismo-imp-difeomorfismo-local.pdf]]
 
 ## Referencias
-- [difeomorfismo](./difeomorfismo.md)
-- [difeomorfismo-local](./difeomorfismo-local.md)
+- [Difeomorfismo](difeomorfismo)
+- [Difeomorfismo local](difeomorfismo-local)
 

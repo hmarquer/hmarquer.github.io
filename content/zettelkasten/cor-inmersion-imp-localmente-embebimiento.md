@@ -20,7 +20,7 @@ tags:
 ![[cor-inmersion-imp-localmente-embebimiento.pdf]]
 
 ## Referencias
-- [embebimiento](./embebimiento.md)
-- [inmersion](./inmersion.md)
-- [teo-cartas-adaptadas-inmersion](./teo-cartas-adaptadas-inmersion.md)
+- [Embebimiento](embebimiento)
+- [Inmersión](inmersion)
+- [Existencia de cartas adaptadas a una inmersion](teo-cartas-adaptadas-inmersion)
 

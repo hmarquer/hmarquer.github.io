@@ -29,9 +29,9 @@ tags:
 ![[lem-esp-lp-vectorial.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [norma](./norma.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Espacio vectorial](esp-vectorial)
+- [Linealidad de la integral](linealidad-integral)
+- [Norma](norma)
 

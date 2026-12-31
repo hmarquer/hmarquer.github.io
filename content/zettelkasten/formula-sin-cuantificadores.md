@@ -26,6 +26,6 @@ tags:
 ![[formula-sin-cuantificadores.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [formula](./formula.md)
+- [Aparición](aparicion)
+- [Fórmula](formula)
 

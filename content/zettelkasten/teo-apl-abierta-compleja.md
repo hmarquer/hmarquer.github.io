@@ -27,8 +27,8 @@ tags:
 ![[teo-apl-abierta-compleja.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-ceros-aislados](./teo-ceros-aislados.md)
+- [Aplicación abierta](apl-abierta)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Principio de los ceros aislados](teo-ceros-aislados)
 

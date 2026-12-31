@@ -28,15 +28,15 @@ tags:
 ![[prop-equivalencia-norma-luxemburgo-norma-orlicz.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [fn-young](./fn-young.md)
-- [integral](./integral.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
-- [modular](./modular.md)
-- [norma-luxemburgo](./norma-luxemburgo.md)
-- [norma-orlicz](./norma-orlicz.md)
-- [normas-equivalentes](./normas-equivalentes.md)
-- [relacion-orden](./relacion-orden.md)
-- [transformada-legendre](./transformada-legendre.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Fn young](fn-young)
+- [Integral](integral)
+- [Medida sigma finita](medida-sigma-finita)
+- [Modular](modular)
+- [Norma de Luxemburgo](norma-luxemburgo)
+- [Norma orlicz](norma-orlicz)
+- [Normas equivalentes](normas-equivalentes)
+- [Relación de orden](relacion-orden)
+- [Transformada legendre](transformada-legendre)
 

@@ -22,9 +22,9 @@ tags:
 ![[obs-holomorfa-conjugada-antiholomorfa.pdf]]
 
 ## Referencias
-- [fn-antiholomorfa](./fn-antiholomorfa.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [num-complejo-conjugado](./num-complejo-conjugado.md)
-- [operadores-wirtinger](./operadores-wirtinger.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Función antiholomorfa](fn-antiholomorfa)
+- [Función holomorfa](fn-holomorfa)
+- [Conjugado de un número complejo](num-complejo-conjugado)
+- [Operadores de Wirtinger](operadores-wirtinger)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

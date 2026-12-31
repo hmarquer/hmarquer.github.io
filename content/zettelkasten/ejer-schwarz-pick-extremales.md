@@ -23,10 +23,10 @@ tags:
 ![[ejer-schwarz-pick-extremales.pdf]]
 
 ## Referencias
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-involucion-disco-unidad-derivada](./lem-involucion-disco-unidad-derivada.md)
-- [obs-aut-disco-unidad-fija-origen-imp-rotacion](./obs-aut-disco-unidad-fija-origen-imp-rotacion.md)
-- [teo-schwarz-pick](./teo-schwarz-pick.md)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [Función holomorfa](fn-holomorfa)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Lem involucion disco unidad derivada](lem-involucion-disco-unidad-derivada)
+- [Obs aut disco unidad fija origen imp rotacion](obs-aut-disco-unidad-fija-origen-imp-rotacion)
+- [Teorema de Schwarz-Pick](teo-schwarz-pick)
 

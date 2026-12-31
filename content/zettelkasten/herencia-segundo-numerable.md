@@ -23,8 +23,8 @@ tags:
 ![[herencia-segundo-numerable.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [base-topologia-subespacio](./base-topologia-subespacio.md)
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
-- [topologia-subespacio](./topologia-subespacio.md)
+- [Base de una topología](base-topologia)
+- [Base de la topología de subespacio](base-topologia-subespacio)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
+- [Topología del subespacio](topologia-subespacio)
 

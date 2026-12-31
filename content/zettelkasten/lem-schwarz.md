@@ -35,7 +35,7 @@ tags:
 ![[lem-schwarz.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-modulo-maximo](./teo-modulo-maximo.md)
-- [teo-singularidad-evitable-riemann](./teo-singularidad-evitable-riemann.md)
+- [Función holomorfa](fn-holomorfa)
+- [Principio del módulo máximo](teo-modulo-maximo)
+- [Teorema de la singularidad evitable de Riemann](teo-singularidad-evitable-riemann)
 

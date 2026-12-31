@@ -24,5 +24,5 @@ tags:
 ![[independencia-sucesos.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
+- [Espacio de probabilidad](esp-probabilidad)
 

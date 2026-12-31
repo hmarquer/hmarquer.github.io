@@ -24,7 +24,7 @@ tags:
 ![[derivacion.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [fn-diferenciable-variedad](./fn-diferenciable-variedad.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Aplicación lineal](apl-lineal)
+- [Función diferenciable en una variedad](fn-diferenciable-variedad)
+- [Variedad diferenciable](variedad-diferenciable)
 

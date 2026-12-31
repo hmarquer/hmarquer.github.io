@@ -22,7 +22,7 @@ tags:
 ![[teo-universal-submersion-sobreyectiva.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [submersion](./submersion.md)
-- [teo-submersion-iff-exists-seccion-local](./teo-submersion-iff-exists-seccion-local.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Submersión](submersion)
+- [Teo submersion iff exists sección local](teo-submersion-iff-exists-seccion-local)
 

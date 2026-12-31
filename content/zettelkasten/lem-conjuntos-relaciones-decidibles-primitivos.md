@@ -19,6 +19,6 @@ tags:
 ![[lem-conjuntos-relaciones-decidibles-primitivos.pdf]]
 
 ## Referencias
-- [con-decidible-primitivo](./con-decidible-primitivo.md)
-- [relacion-decidible-primitiva](./relacion-decidible-primitiva.md)
+- [Conjunto decidible primitivo](con-decidible-primitivo)
+- [Relación decidible primitiva](relacion-decidible-primitiva)
 

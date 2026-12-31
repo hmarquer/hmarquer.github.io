@@ -14,5 +14,5 @@ references:
 ![[grafo-ponderado.pdf]]
 
 ## Referencias
-- [grafo](./grafo.md)
+- [Grafo](grafo)
 

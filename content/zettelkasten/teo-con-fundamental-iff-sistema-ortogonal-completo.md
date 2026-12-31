@@ -23,10 +23,10 @@ tags:
 ![[teo-con-fundamental-iff-sistema-ortogonal-completo.pdf]]
 
 ## Referencias
-- [con-fundamental](./con-fundamental.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [esp-prehilbert](./esp-prehilbert.md)
-- [prop-proyeccion-ortogonal-convexo-cerrado](./prop-proyeccion-ortogonal-convexo-cerrado.md)
-- [sistema-ortogonal](./sistema-ortogonal.md)
-- [sistema-ortogonal-completo](./sistema-ortogonal-completo.md)
+- [Conjunto fundamental](con-fundamental)
+- [Espacio de Hilbert](esp-hilbert)
+- [Espacio prehilbert](esp-prehilbert)
+- [Prop proyeccion ortogonal convexo cerrado](prop-proyeccion-ortogonal-convexo-cerrado)
+- [Sistema ortogonal](sistema-ortogonal)
+- [Sistema ortogonal completo](sistema-ortogonal-completo)
 

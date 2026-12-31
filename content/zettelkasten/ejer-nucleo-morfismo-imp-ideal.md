@@ -25,8 +25,8 @@ tags:
 ![[ejer-nucleo-morfismo-imp-ideal.pdf]]
 
 ## Referencias
-- [ideal](./ideal.md)
-- [lem-ideal](./lem-ideal.md)
-- [morfismo-anillos](./morfismo-anillos.md)
-- [nucleo-morfismo-anillos](./nucleo-morfismo-anillos.md)
+- [Ideal](ideal)
+- [Caracterización de ideal](lem-ideal)
+- [Morfismo de anillos](morfismo-anillos)
+- [Núcleo de un morfismo de anillos](nucleo-morfismo-anillos)
 

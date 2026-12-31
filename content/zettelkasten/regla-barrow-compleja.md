@@ -26,9 +26,9 @@ tags:
 ![[regla-barrow-compleja.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [continuidad](./continuidad.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
+- [Camino](camino)
+- [Continuidad](continuidad)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
 

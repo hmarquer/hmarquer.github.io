@@ -25,9 +25,9 @@ tags:
 ![[prop-norma-semicontinua-inf-convergencia-debil.pdf]]
 
 ## Referencias
-- [convergencia-debil](./convergencia-debil.md)
-- [esp-banach](./esp-banach.md)
-- [fn-semicontinua-inferior](./fn-semicontinua-inferior.md)
-- [lem-acotado-dual-imp-acotado](./lem-acotado-dual-imp-acotado.md)
-- [topologia-debil](./topologia-debil.md)
+- [Convergencia débil](convergencia-debil)
+- [Espacio de Banach](esp-banach)
+- [Función semicontinua inferior](fn-semicontinua-inferior)
+- [Si la imagen al pasar por elementos del dual es acotada, el conjunto es acotado](lem-acotado-dual-imp-acotado)
+- [Topología débil](topologia-debil)
 

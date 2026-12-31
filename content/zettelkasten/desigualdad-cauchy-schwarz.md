@@ -32,8 +32,8 @@ tags:
 ![[desigualdad-cauchy-schwarz.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [indep-lineal](./indep-lineal.md)
-- [norma-inducida](./norma-inducida.md)
-- [prod-interno](./prod-interno.md)
+- [Espacio vectorial](esp-vectorial)
+- [Independencia lineal](indep-lineal)
+- [Norma inducida por producto interno](norma-inducida)
+- [Producto interno](prod-interno)
 

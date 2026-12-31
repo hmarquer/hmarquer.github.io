@@ -25,9 +25,9 @@ tags:
 ![[obs-nucleo-transicion-accion-fn-medible-medida-probabilidad.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [fn-medible](./fn-medible.md)
-- [integral](./integral.md)
-- [medida-probabilidad](./medida-probabilidad.md)
-- [nucleo-transicion](./nucleo-transicion.md)
+- [Espacio medible](esp-medible)
+- [Función medible](fn-medible)
+- [Integral](integral)
+- [Medida probabilidad](medida-probabilidad)
+- [Núcleo de transición](nucleo-transicion)
 

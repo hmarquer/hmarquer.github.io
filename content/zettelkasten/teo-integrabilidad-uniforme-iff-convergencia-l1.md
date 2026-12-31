@@ -29,14 +29,14 @@ tags:
 ![[teo-integrabilidad-uniforme-iff-convergencia-l1.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [convergencia-lp](./convergencia-lp.md)
-- [esp-prob](./esp-prob.md)
-- [fn-integrable](./fn-integrable.md)
-- [integrabilidad-uniforme](./integrabilidad-uniforme.md)
-- [lem-fatou](./lem-fatou.md)
-- [lem-fn-integrable-iff-lim-colas-0](./lem-fn-integrable-iff-lim-colas-0.md)
-- [lem-integrabilidad-uniforme-imp-acotacion-l1](./lem-integrabilidad-uniforme-imp-acotacion-l1.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
+- [Convergencia](convergencia)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [esp-prob](esp-prob)
+- [Función integrable](fn-integrable)
+- [Integrabilidad uniforme](integrabilidad-uniforme)
+- [Lema de Fatou](lem-fatou)
+- [Lem fn integrable iff lim colas 0](lem-fn-integrable-iff-lim-colas-0)
+- [Integrabilidad uniforme implica acotación en $\mathcal{L}^1$](lem-integrabilidad-uniforme-imp-acotacion-l1)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
 

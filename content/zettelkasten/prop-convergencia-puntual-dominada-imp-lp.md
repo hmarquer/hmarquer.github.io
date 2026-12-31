@@ -23,10 +23,10 @@ tags:
 ![[prop-convergencia-puntual-dominada-imp-lp.pdf]]
 
 ## Referencias
-- [convergencia-lp](./convergencia-lp.md)
-- [convergencia-puntual](./convergencia-puntual.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Convergencia puntual de funciones](convergencia-puntual)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
 

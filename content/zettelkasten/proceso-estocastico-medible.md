@@ -22,7 +22,7 @@ tags:
 ![[proceso-estocastico-medible.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [sigma-algebra-producto](./sigma-algebra-producto.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Proceso estocástico](proceso-estocastico)
+- [$\sigma$-álgebra producto](sigma-algebra-producto)
 

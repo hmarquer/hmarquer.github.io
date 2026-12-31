@@ -25,12 +25,12 @@ tags:
 ![[prop-convolucion-exp-conjugados.pdf]]
 
 ## Referencias
-- [continuidad-uniforme](./continuidad-uniforme.md)
-- [convolucion](./convolucion.md)
-- [desigualdad-holder](./desigualdad-holder.md)
-- [esp-lp](./esp-lp.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [lem-convergencia-lp-traslacion](./lem-convergencia-lp-traslacion.md)
-- [norma-lp](./norma-lp.md)
-- [traslacion](./traslacion.md)
+- [Continuidad uniforme](continuidad-uniforme)
+- [Convolución de dos funciones](convolucion)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Exponente conjugado](exponente-conjugado)
+- [La traslación converge en $L^p$ a la función original](lem-convergencia-lp-traslacion)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Traslación](traslacion)
 

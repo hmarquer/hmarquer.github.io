@@ -29,10 +29,10 @@ tags:
 ![[teo-fn-holomorfa-imp-exists-primitiva.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [regla-barrow-compleja](./regla-barrow-compleja.md)
-- [teo-cauchy-goursat-rectangulo](./teo-cauchy-goursat-rectangulo.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Camino](camino)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Regla de Barrow compleja](regla-barrow-compleja)
+- [Teo cauchy goursat rectangulos](teo-cauchy-goursat-rectangulo)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

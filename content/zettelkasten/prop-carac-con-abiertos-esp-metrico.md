@@ -20,7 +20,7 @@ tags:
 ![[prop-carac-con-abiertos-esp-metrico.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [esp-metrico](./esp-metrico.md)
+- [Bola abierta](bola-abierta)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Espacio métrico](esp-metrico)
 

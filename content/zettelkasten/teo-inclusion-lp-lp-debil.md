@@ -25,10 +25,10 @@ tags:
 ![[teo-inclusion-lp-lp-debil.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-lp-debil](./esp-lp-debil.md)
-- [esp-medida](./esp-medida.md)
-- [norma-lp](./norma-lp.md)
-- [norma-lp-debil](./norma-lp-debil.md)
-- [prop-desigualdad-chebyshev-general](./prop-desigualdad-chebyshev-general.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Esp lp debil](esp-lp-debil)
+- [Espacio de medida](esp-medida)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Norma $\mathcal{L}^{p, \infty}$](norma-lp-debil)
+- [Desigualdad de Chebyshev general](prop-desigualdad-chebyshev-general)
 

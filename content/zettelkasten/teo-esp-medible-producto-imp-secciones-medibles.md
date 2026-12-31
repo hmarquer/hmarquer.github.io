@@ -21,8 +21,8 @@ tags:
 ![[teo-esp-medible-producto-imp-secciones-medibles.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
-- [sigma-algebra-producto](./sigma-algebra-producto.md)
+- [Espacio medible](esp-medible)
+- [$\sigma$-álgebra](sigma-algebra)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
+- [$\sigma$-álgebra producto](sigma-algebra-producto)
 

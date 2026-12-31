@@ -22,9 +22,9 @@ tags:
 ![[cor-sup-derivada-hiperbolica-aut-disco-unidad.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-invarianza-derivada-hiperbolica-aut-disco-unidad](./lem-invarianza-derivada-hiperbolica-aut-disco-unidad.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Función holomorfa](fn-holomorfa)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Lem Invarianza Derivada Hiperbolica Aut Disco Unidad](lem-invarianza-derivada-hiperbolica-aut-disco-unidad)
 

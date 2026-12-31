@@ -22,9 +22,9 @@ tags:
 ![[cor-cubrimiento-landau-debil.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [fn-cubrimiento-landau](./fn-cubrimiento-landau.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [lem-fn-cubrimiento-landau-cota](./lem-fn-cubrimiento-landau-cota.md)
-- [teo-cubrimiento-landau](./teo-cubrimiento-landau.md)
+- [Bola abierta](bola-abierta)
+- [Función del cubrimiento de Landau](fn-cubrimiento-landau)
+- [Función holomorfa](fn-holomorfa)
+- [Lem Fn Cubrimiento Landau Cota](lem-fn-cubrimiento-landau-cota)
+- [Teorema del cubrimiento de Landau](teo-cubrimiento-landau)
 

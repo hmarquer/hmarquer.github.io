@@ -30,12 +30,12 @@ tags:
 ![[teo-hahn-banach-ii.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
-- [seminorma](./seminorma.md)
-- [subesp-vectorial](./subesp-vectorial.md)
-- [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
-- [teo-hahn-banach-i](./teo-hahn-banach-i.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
+- [Seminorma](seminorma)
+- [Subespacio vectorial](subesp-vectorial)
+- [Caracterización de la continuidad de una aplicación lineal](teo-carac-continuidad-apl-lineal)
+- [Teorema de Hahn-Banach I](teo-hahn-banach-i)
 

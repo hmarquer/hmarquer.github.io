@@ -26,8 +26,8 @@ tags:
 ![[ejem-funcional-evaluacion-bidual.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-bidual](./esp-bidual.md)
-- [norma](./norma.md)
-- [teo-esp-normado-separacion-punto-cero](./teo-esp-normado-separacion-punto-cero.md)
+- [Dual topológico](dual-topologico)
+- [Espacio bidual](esp-bidual)
+- [Norma](norma)
+- [Teorema de separación de un punto y el origen en un espacio normado](teo-esp-normado-separacion-punto-cero)
 

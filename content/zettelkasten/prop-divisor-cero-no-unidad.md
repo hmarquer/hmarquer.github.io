@@ -19,6 +19,6 @@ tags:
 ![[prop-divisor-cero-no-unidad.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [divisor-cero](./divisor-cero.md)
+- [Anillo](anillo)
+- [Divisor de cero](divisor-cero)
 

@@ -27,6 +27,6 @@ tags:
 ![[atlas-diferenciable.pdf]]
 
 ## Referencias
-- [atlas](./atlas.md)
-- [c-infty-compatibilidad](./c-infty-compatibilidad.md)
+- [Atlas](atlas)
+- [Compatibilidad $\mathcal{C}^\infty$ entre cartas](c-infty-compatibilidad)
 

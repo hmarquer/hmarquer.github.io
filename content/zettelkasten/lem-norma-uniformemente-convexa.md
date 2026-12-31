@@ -22,7 +22,7 @@ tags:
 ![[lem-norma-uniformemente-convexa.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [norma-uniformemente-convexa](./norma-uniformemente-convexa.md)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [Norma uniformemente convexa](norma-uniformemente-convexa)
 

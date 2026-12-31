@@ -25,7 +25,7 @@ tags:
 ![[anillo-coordenadas-con-algebraico-afin.pdf]]
 
 ## Referencias
-- [anillo-cociente](./anillo-cociente.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [ideal-anulacion](./ideal-anulacion.md)
+- [Anillo cociente](anillo-cociente)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Ideal de anulación](ideal-anulacion)
 

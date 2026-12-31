@@ -18,5 +18,5 @@ tags:
 ![[cadena-markov-transitoriedad.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
+- [Cadena de Markov](cadena-markov)
 

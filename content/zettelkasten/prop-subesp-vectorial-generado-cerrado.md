@@ -24,9 +24,9 @@ tags:
 ![[prop-subesp-vectorial-generado-cerrado.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-prehilbert](./esp-prehilbert.md)
-- [prop-sistema-ortonormal-isometria](./prop-sistema-ortonormal-isometria.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
-- [subesp-vectorial-generado](./subesp-vectorial-generado.md)
+- [Continuidad](continuidad)
+- [Espacio prehilbert](esp-prehilbert)
+- [Isometría de un sistema ortonormal finito a $\mathbb{K}^n$](prop-sistema-ortonormal-isometria)
+- [Sistema ortonormal](sistema-ortonormal)
+- [Subespacio vectorial generado](subesp-vectorial-generado)
 

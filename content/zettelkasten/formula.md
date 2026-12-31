@@ -55,8 +55,8 @@ tags:
 ![[formula.pdf]]
 
 ## Referencias
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [palabra](./palabra.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Palabra](palabra)
+- [Término](termino)
+- [Variables](variables)
 

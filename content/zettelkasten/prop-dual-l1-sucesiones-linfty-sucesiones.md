@@ -23,9 +23,9 @@ tags:
 ![[prop-dual-l1-sucesiones-linfty-sucesiones.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [dual-topologico](./dual-topologico.md)
-- [esp-lp-sucesiones](./esp-lp-sucesiones.md)
-- [isometria](./isometria.md)
-- [norma](./norma.md)
+- [Aplicación lineal](apl-lineal)
+- [Dual topológico](dual-topologico)
+- [Espacio $\ell^p$](esp-lp-sucesiones)
+- [Isometría](isometria)
+- [Norma](norma)
 

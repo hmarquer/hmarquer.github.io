@@ -20,7 +20,7 @@ tags:
 ![[obs-esp-medida-semifinito-imp-sigma-finito.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [esp-medida-semifinito](./esp-medida-semifinito.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
+- [Espacio de medida](esp-medida)
+- [Esp medida semifinito](esp-medida-semifinito)
+- [Medida sigma finita](medida-sigma-finita)
 

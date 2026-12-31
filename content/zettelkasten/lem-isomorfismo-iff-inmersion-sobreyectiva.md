@@ -20,7 +20,7 @@ tags:
 ![[lem-isomorfismo-iff-inmersion-sobreyectiva.pdf]]
 
 ## Referencias
-- [inmersion-estructuras](./inmersion-estructuras.md)
-- [isomorfismo-estructuras](./isomorfismo-estructuras.md)
-- [morfismo-estructuras](./morfismo-estructuras.md)
+- [Inmersión de estructuras](inmersion-estructuras)
+- [Isomorfismo estructuras](isomorfismo-estructuras)
+- [Morfismo estructuras](morfismo-estructuras)
 

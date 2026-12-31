@@ -25,9 +25,9 @@ tags:
 ![[lem-fatou-probabilidades.pdf]]
 
 ## Referencias
-- [ejer-limsup-liminf-con](./ejer-limsup-liminf-con.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [lem-fatou](./lem-fatou.md)
-- [liminf-con](./liminf-con.md)
-- [limsup-con](./limsup-con.md)
+- [Ejer limsup liminf con](ejer-limsup-liminf-con)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Lema de Fatou](lem-fatou)
+- [Límite inferior conjuntos](liminf-con)
+- [Límite superior de una sucesión de conjuntos](limsup-con)
 

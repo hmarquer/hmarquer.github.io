@@ -28,11 +28,11 @@ tags:
 ![[teo-cerrado-convexo-hilbert-imp-exists-min-norma.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [con-convexo](./con-convexo.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [identidad-paralelogramo](./identidad-paralelogramo.md)
-- [norma](./norma.md)
-- [prop-norma-continua](./prop-norma-continua.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
+- [Completitud métrica](completitud-metrica)
+- [Conjunto convexo](con-convexo)
+- [Espacio de Hilbert](esp-hilbert)
+- [Identidad paralelogramo](identidad-paralelogramo)
+- [Norma](norma)
+- [Continuidad de la norma](prop-norma-continua)
+- [Sucesión de Cauchy](sucesion-cauchy)
 

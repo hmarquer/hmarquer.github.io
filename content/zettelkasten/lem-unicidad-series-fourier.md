@@ -21,8 +21,8 @@ tags:
 ![[lem-unicidad-series-fourier.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [lem-nucleo-fejer-nucleo-sumabilidad](./lem-nucleo-fejer-nucleo-sumabilidad.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
-- [teo-aproximacion-nucleos-sumabilidad](./teo-aproximacion-nucleos-sumabilidad.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Lem nucleo fejer nucleo sumabilidad](lem-nucleo-fejer-nucleo-sumabilidad)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
+- [Teorema de aproximación por un núcleo de sumabilidad](teo-aproximacion-nucleos-sumabilidad)
 

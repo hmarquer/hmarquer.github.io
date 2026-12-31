@@ -20,7 +20,7 @@ tags:
 ![[teo-base-schauder-imp-separable.pdf]]
 
 ## Referencias
-- [base-schauder](./base-schauder.md)
-- [esp-banach](./esp-banach.md)
-- [esp-separable](./esp-separable.md)
+- [Base de Schauder](base-schauder)
+- [Espacio de Banach](esp-banach)
+- [Espacio separable](esp-separable)
 

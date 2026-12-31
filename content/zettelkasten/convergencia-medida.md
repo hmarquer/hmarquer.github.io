@@ -23,7 +23,7 @@ tags:
 ![[convergencia-medida.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
+- [Convergencia](convergencia)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
 

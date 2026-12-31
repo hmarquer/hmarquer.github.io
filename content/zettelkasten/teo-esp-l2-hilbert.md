@@ -32,13 +32,13 @@ tags:
 ![[teo-esp-l2-hilbert.pdf]]
 
 ## Referencias
-- [esp-banach](./esp-banach.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [esp-medida](./esp-medida.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [norma-inducida](./norma-inducida.md)
-- [norma-lp](./norma-lp.md)
-- [prod-hermitico](./prod-hermitico.md)
-- [prod-interno](./prod-interno.md)
-- [teo-esp-lp-banach](./teo-esp-lp-banach.md)
+- [Espacio de Banach](esp-banach)
+- [Espacio de Hilbert](esp-hilbert)
+- [Espacio de medida](esp-medida)
+- [Linealidad de la integral](linealidad-integral)
+- [Norma inducida por producto interno](norma-inducida)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Producto hermítico](prod-hermitico)
+- [Producto interno](prod-interno)
+- [Todo espacio $\mathcal{L}^p$ es de Banach](teo-esp-lp-banach)
 

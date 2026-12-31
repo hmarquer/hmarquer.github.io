@@ -21,8 +21,8 @@ tags:
 ![[teo-lem-schwarz-desnormalizado-derivadas.pdf]]
 
 ## Referencias
-- [cor-lem-schwarz-desnormalizado](./cor-lem-schwarz-desnormalizado.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-singularidad-evitable-riemann](./teo-singularidad-evitable-riemann.md)
+- [Lema de Schwarz desnormalizado](cor-lem-schwarz-desnormalizado)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de la singularidad evitable de Riemann](teo-singularidad-evitable-riemann)
 

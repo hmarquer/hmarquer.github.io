@@ -21,9 +21,9 @@ backlinks:
 ![[cuerpo-topologico.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [cuerpo](./cuerpo.md)
-- [topologia](./topologia.md)
-- [topologia-producto](./topologia-producto.md)
-- [topologia-subespacio](./topologia-subespacio.md)
+- [Continuidad](continuidad)
+- [Cuerpo](cuerpo)
+- [Topología](topologia)
+- [Topología producto](topologia-producto)
+- [Topología del subespacio](topologia-subespacio)
 

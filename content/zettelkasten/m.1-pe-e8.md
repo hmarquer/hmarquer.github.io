@@ -20,8 +20,8 @@ references:
 ![[m.1-pe-e8.pdf]]
 
 ## Referencias
-- [lem-borel-cantelli-i](./lem-borel-cantelli-i.md)
-- [lem-borel-cantelli-ii](./lem-borel-cantelli-ii.md)
-- [movimiento-browniano](./movimiento-browniano.md)
-- [prop-principio-reflexion-browniano](./prop-principio-reflexion-browniano.md)
+- [Lema de Borel-Cantelli I](lem-borel-cantelli-i)
+- [Lema de Borel-Cantelli II](lem-borel-cantelli-ii)
+- [Movimiento Browniano](movimiento-browniano)
+- [Principio de reflexión del movimiento browniano](prop-principio-reflexion-browniano)
 

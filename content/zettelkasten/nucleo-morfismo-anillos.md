@@ -23,5 +23,5 @@ tags:
 ![[nucleo-morfismo-anillos.pdf]]
 
 ## Referencias
-- [morfismo-anillos](./morfismo-anillos.md)
+- [Morfismo de anillos](morfismo-anillos)
 

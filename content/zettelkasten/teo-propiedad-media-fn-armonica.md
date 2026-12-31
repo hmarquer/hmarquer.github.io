@@ -19,8 +19,8 @@ backlinks:
 ![[teo-propiedad-media-fn-armonica.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [bola-cerrada](./bola-cerrada.md)
-- [dominio](./dominio.md)
-- [fn-armonica](./fn-armonica.md)
+- [Bola abierta](bola-abierta)
+- [Bola cerrada](bola-cerrada)
+- [Dominio](dominio)
+- [Función armónica](fn-armonica)
 

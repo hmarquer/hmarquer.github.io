@@ -24,11 +24,11 @@ tags:
 ![[teo-debil-metrizable-imp-dim-finita.pdf]]
 
 ## Referencias
-- [base-hamel](./base-hamel.md)
-- [esp-banach](./esp-banach.md)
-- [lem-esp-banach-funcionales-lineales-dependientes](./lem-esp-banach-funcionales-lineales-dependientes.md)
-- [metrica](./metrica.md)
-- [teo-esp-banach-imp-base-hamel-finita-o-no-numerable](./teo-esp-banach-imp-base-hamel-finita-o-no-numerable.md)
-- [topologia-debil](./topologia-debil.md)
-- [topologia-metrica](./topologia-metrica.md)
+- [Base hamel](base-hamel)
+- [Espacio de Banach](esp-banach)
+- [Lema técnico sobre funcionales lineales dependientes en un espacio de Banach](lem-esp-banach-funcionales-lineales-dependientes)
+- [Métrica](metrica)
+- [Teo espacio banach imp base hamel finita o no numerable](teo-esp-banach-imp-base-hamel-finita-o-no-numerable)
+- [Topología débil](topologia-debil)
+- [Topología métrica](topologia-metrica)
 

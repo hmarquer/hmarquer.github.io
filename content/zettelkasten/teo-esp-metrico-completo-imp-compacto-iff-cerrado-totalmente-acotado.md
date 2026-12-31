@@ -20,9 +20,9 @@ backlinks:
 ![[teo-esp-metrico-completo-imp-compacto-iff-cerrado-totalmente-acotado.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [completitud-metrica](./completitud-metrica.md)
-- [con-cerrado](./con-cerrado.md)
-- [con-totalmente-acotado](./con-totalmente-acotado.md)
-- [esp-metrico](./esp-metrico.md)
+- [Compacidad](compacidad)
+- [Completitud métrica](completitud-metrica)
+- [Conjunto cerrado](con-cerrado)
+- [Conjunto totalmente acotado](con-totalmente-acotado)
+- [Espacio métrico](esp-metrico)
 

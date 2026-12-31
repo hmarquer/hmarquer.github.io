@@ -23,7 +23,7 @@ tags:
 ![[subestructura-generada.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [lem-subestructura-interseccion](./lem-subestructura-interseccion.md)
-- [subestructura](./subestructura.md)
+- [Estructura](estructura)
+- [Lema de la subestructura intersección](lem-subestructura-interseccion)
+- [Subestructura](subestructura)
 

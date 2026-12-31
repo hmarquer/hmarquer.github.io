@@ -19,6 +19,6 @@ tags:
 ![[edp-lineal-homogenea.pdf]]
 
 ## Referencias
-- [ecu-derivadas-parciales](./ecu-derivadas-parciales.md)
-- [edp-lineal](./edp-lineal.md)
+- [Ecuación en derivadas parciales](ecu-derivadas-parciales)
+- [Ecuación en derivadas parciales lineal](edp-lineal)
 

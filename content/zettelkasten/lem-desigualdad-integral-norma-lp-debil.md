@@ -27,11 +27,11 @@ tags:
 ![[lem-desigualdad-integral-norma-lp-debil.pdf]]
 
 ## Referencias
-- [esp-lp-debil](./esp-lp-debil.md)
-- [esp-medida](./esp-medida.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [fn-medible](./fn-medible.md)
-- [integral](./integral.md)
-- [lem-norma-lp-integral-fn-distribucion](./lem-norma-lp-integral-fn-distribucion.md)
-- [norma-lp-debil](./norma-lp-debil.md)
+- [Esp lp debil](esp-lp-debil)
+- [Espacio de medida](esp-medida)
+- [Exponente conjugado](exponente-conjugado)
+- [Función medible](fn-medible)
+- [Integral](integral)
+- [Lem norma lp integral fn distribucion](lem-norma-lp-integral-fn-distribucion)
+- [Norma $\mathcal{L}^{p, \infty}$](norma-lp-debil)
 

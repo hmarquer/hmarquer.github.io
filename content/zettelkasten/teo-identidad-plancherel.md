@@ -26,11 +26,11 @@ tags:
 ![[teo-identidad-plancherel.pdf]]
 
 ## Referencias
-- [base-ortonormal](./base-ortonormal.md)
-- [desigualdad-bessel](./desigualdad-bessel.md)
-- [esp-hilbert](./esp-hilbert.md)
-- [metrica](./metrica.md)
-- [sistema-ortogonal-completo](./sistema-ortogonal-completo.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
-- [teo-pitagoras](./teo-pitagoras.md)
+- [Base ortonormal](base-ortonormal)
+- [Desigualdad de Bessel](desigualdad-bessel)
+- [Espacio de Hilbert](esp-hilbert)
+- [Métrica](metrica)
+- [Sistema ortogonal completo](sistema-ortogonal-completo)
+- [Sistema ortonormal](sistema-ortonormal)
+- [Teorema de Pitágoras](teo-pitagoras)
 

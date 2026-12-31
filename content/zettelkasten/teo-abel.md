@@ -23,8 +23,8 @@ tags:
 ![[teo-abel.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [serie-formal-potencias](./serie-formal-potencias.md)
-- [teo-comparacion-weierstrass](./teo-comparacion-weierstrass.md)
+- [Convergencia-serie](convergencia-serie)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Serie formal de potencias](serie-formal-potencias)
+- [Teo comparacion weierstrass](teo-comparacion-weierstrass)
 

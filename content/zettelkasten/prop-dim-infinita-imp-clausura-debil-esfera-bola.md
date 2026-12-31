@@ -22,7 +22,7 @@ tags:
 ![[prop-dim-infinita-imp-clausura-debil-esfera-bola.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [esp-banach](./esp-banach.md)
-- [topologia-debil](./topologia-debil.md)
+- [Clausura](clausura)
+- [Espacio de Banach](esp-banach)
+- [Topología débil](topologia-debil)
 

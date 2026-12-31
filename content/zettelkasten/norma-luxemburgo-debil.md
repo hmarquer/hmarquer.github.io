@@ -24,9 +24,9 @@ tags:
 ![[norma-luxemburgo-debil.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [fn-young](./fn-young.md)
-- [norma-luxemburgo](./norma-luxemburgo.md)
-- [relacion-orden](./relacion-orden.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Fn young](fn-young)
+- [Norma de Luxemburgo](norma-luxemburgo)
+- [Relación de orden](relacion-orden)
 

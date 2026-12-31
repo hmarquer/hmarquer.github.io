@@ -19,6 +19,6 @@ tags:
 ![[fn-generatriz-probabilidad.pdf]]
 
 ## Referencias
-- [serie-formal-potencias](./serie-formal-potencias.md)
-- [var-aleatoria-discreta](./var-aleatoria-discreta.md)
+- [Serie formal de potencias](serie-formal-potencias)
+- [Variable aleatoria discreta](var-aleatoria-discreta)
 

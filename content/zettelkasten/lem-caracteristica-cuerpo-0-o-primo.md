@@ -19,6 +19,6 @@ tags:
 ![[lem-caracteristica-cuerpo-0-o-primo.pdf]]
 
 ## Referencias
-- [caracteristica-cuerpo](./caracteristica-cuerpo.md)
-- [cuerpo](./cuerpo.md)
+- [Característica de un cuerpo](caracteristica-cuerpo)
+- [Cuerpo](cuerpo)
 

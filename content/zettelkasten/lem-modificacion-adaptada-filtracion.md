@@ -23,8 +23,8 @@ tags:
 ![[lem-modificacion-adaptada-filtracion.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado-tiempo-continuo](./proceso-estocastico-adaptado-tiempo-continuo.md)
-- [procesos-estocasticos-modificados](./procesos-estocasticos-modificados.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico adaptado tiempo continuo](proceso-estocastico-adaptado-tiempo-continuo)
+- [Procesos estocasticos modificados](procesos-estocasticos-modificados)
 

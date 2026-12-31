@@ -20,7 +20,7 @@ tags:
 ![[lem-di-localizacion-relacion-equivalencia.pdf]]
 
 ## Referencias
-- [dominio-integridad](./dominio-integridad.md)
-- [parte-multiplicativa-anillo](./parte-multiplicativa-anillo.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Dominio integridad](dominio-integridad)
+- [Parte multiplicativa de un anillo](parte-multiplicativa-anillo)
+- [Relación de equivalencia](relacion-equivalencia)
 

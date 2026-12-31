@@ -28,11 +28,11 @@ tags:
 ![[lem-clausura-zariski-con-ceros-ideal-anulacion.pdf]]
 
 ## Referencias
-- [clausura-zariski](./clausura-zariski.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [esp-afin](./esp-afin.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [prop-con-algebraico-afin-ideal](./prop-con-algebraico-afin-ideal.md)
-- [prop-topologia-zariski](./prop-topologia-zariski.md)
+- [Clausura de Zariski](clausura-zariski)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Espacio afín](esp-afin)
+- [Ideal de anulación](ideal-anulacion)
+- [Todo conjunto algebraico afín es el conjunto de ceros de un ideal](prop-con-algebraico-afin-ideal)
+- [Topología de Zariski](prop-topologia-zariski)
 

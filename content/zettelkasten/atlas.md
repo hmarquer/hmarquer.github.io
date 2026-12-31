@@ -25,6 +25,6 @@ tags:
 ![[atlas.pdf]]
 
 ## Referencias
-- [carta](./carta.md)
-- [esp-topologico](./esp-topologico.md)
+- [Carta](carta)
+- [Espacio topológico](esp-topologico)
 

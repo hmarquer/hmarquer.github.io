@@ -35,13 +35,13 @@ tags:
 ![[cor-subordinacion-dominio-simplemente-conexo.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [cor-principio-subordinacion-invariante](./cor-principio-subordinacion-invariante.md)
-- [cor-subordinacion-dominio-simplemente-conexo](./cor-subordinacion-dominio-simplemente-conexo.md)
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [dominio](./dominio.md)
-- [fn-biholomorfa](./fn-biholomorfa.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [prop-fn-compleja-derivable](./prop-fn-compleja-derivable.md)
-- [prop-principio-subordinacion](./prop-principio-subordinacion.md)
+- [Bola abierta](bola-abierta)
+- [Cor Principio Subordinacion Invariante](cor-principio-subordinacion-invariante)
+- [Cor Subordinacion Dominio Simplemente Conexo](cor-subordinacion-dominio-simplemente-conexo)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Dominio](dominio)
+- [Función biholomorfa](fn-biholomorfa)
+- [Función holomorfa](fn-holomorfa)
+- [Propiedades de la $\C$-derivabilidad](prop-fn-compleja-derivable)
+- [Principio de subordinación](prop-principio-subordinacion)
 

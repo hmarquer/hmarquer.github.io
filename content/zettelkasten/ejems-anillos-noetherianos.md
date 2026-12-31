@@ -27,12 +27,12 @@ tags:
 ![[ejems-anillos-noetherianos.pdf]]
 
 ## Referencias
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [anillo-polinomios](./anillo-polinomios.md)
-- [cuerpo](./cuerpo.md)
-- [dominio-ideales-principales](./dominio-ideales-principales.md)
-- [ideal](./ideal.md)
-- [lem-cuerpo-iff-ideales-triviales](./lem-cuerpo-iff-ideales-triviales.md)
-- [prop-anillo-z-dominio-ideales-principales](./prop-anillo-z-dominio-ideales-principales.md)
-- [teo-cuerpo-imp-polinomios-dip](./teo-cuerpo-imp-polinomios-dip.md)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Anillo polinomios](anillo-polinomios)
+- [Cuerpo](cuerpo)
+- [Dominio de ideales principales](dominio-ideales-principales)
+- [Ideal](ideal)
+- [Lem cuerpo iff ideales triviales](lem-cuerpo-iff-ideales-triviales)
+- [$\Z$ es un dominio de ideales principales](prop-anillo-z-dominio-ideales-principales)
+- [El anillo de polinomios de un cuerpo es un dominio de ideales principales](teo-cuerpo-imp-polinomios-dip)
 

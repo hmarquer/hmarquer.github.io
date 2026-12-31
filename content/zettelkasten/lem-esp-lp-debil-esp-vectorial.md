@@ -26,10 +26,10 @@ tags:
 ![[lem-esp-lp-debil-esp-vectorial.pdf]]
 
 ## Referencias
-- [esp-lp-debil](./esp-lp-debil.md)
-- [esp-medida](./esp-medida.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [fn-distribucion](./fn-distribucion.md)
-- [lem-esp-lp-vectorial](./lem-esp-lp-vectorial.md)
-- [prop-fn-distribucion](./prop-fn-distribucion.md)
+- [Esp lp debil](esp-lp-debil)
+- [Espacio de medida](esp-medida)
+- [Espacio vectorial](esp-vectorial)
+- [Fn distribucion](fn-distribucion)
+- [Todo espacio $\mathcal{L}^p$ es un espacio vectorial](lem-esp-lp-vectorial)
+- [Prop fn distribucion](prop-fn-distribucion)
 

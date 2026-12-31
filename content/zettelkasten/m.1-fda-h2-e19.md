@@ -31,5 +31,5 @@ tags:
 ![[m.1-fda-h2-e19.pdf]]
 
 ## Referencias
-- [teo-interpolacion-marcinkiewicz](./teo-interpolacion-marcinkiewicz.md)
+- [Teorema de interpolación de Marcinkiewicz](teo-interpolacion-marcinkiewicz)
 

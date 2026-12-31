@@ -30,9 +30,9 @@ tags:
 ![[integrabilidad-uniforme.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [integral](./integral.md)
-- [relacion-orden](./relacion-orden.md)
+- [Convergencia](convergencia)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Integral](integral)
+- [Relación de orden](relacion-orden)
 

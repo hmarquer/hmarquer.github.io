@@ -27,8 +27,8 @@ tags:
 ![[clausura-zariski.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [esp-afin](./esp-afin.md)
-- [prop-topologia-zariski](./prop-topologia-zariski.md)
+- [Clausura](clausura)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Espacio afín](esp-afin)
+- [Topología de Zariski](prop-topologia-zariski)
 

@@ -24,7 +24,7 @@ tags:
 ![[teo-pitagoras.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [norma-inducida](./norma-inducida.md)
-- [sistema-ortogonal](./sistema-ortogonal.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Norma inducida por producto interno](norma-inducida)
+- [Sistema ortogonal](sistema-ortogonal)
 

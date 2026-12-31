@@ -19,6 +19,6 @@ tags:
 ![[lem-subanillo-generado.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [subanillo-generado](./subanillo-generado.md)
+- [Anillo](anillo)
+- [Subanillo generado](subanillo-generado)
 

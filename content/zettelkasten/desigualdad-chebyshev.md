@@ -25,6 +25,6 @@ tags:
 ![[desigualdad-chebyshev.pdf]]
 
 ## Referencias
-- [fn-medible](./fn-medible.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Función medible](fn-medible)
+- [Variable aleatoria](var-aleatoria)
 

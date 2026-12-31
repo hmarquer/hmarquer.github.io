@@ -18,5 +18,5 @@ tags:
 ![[lem-fn-recursiva-primitiva-variables.pdf]]
 
 ## Referencias
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
 

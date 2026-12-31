@@ -30,12 +30,12 @@ tags:
 ![[teo-parada-opcional.pdf]]
 
 ## Referencias
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [filtracion](./filtracion.md)
-- [martingala](./martingala.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [sigma-algebra-tiempo-parada](./sigma-algebra-tiempo-parada.md)
-- [submartingala](./submartingala.md)
-- [supermartingala](./supermartingala.md)
-- [tiempo-parada](./tiempo-parada.md)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Filtración](filtracion)
+- [Martingala](martingala)
+- [Proceso estocástico](proceso-estocastico)
+- [$\sigma$-álgebra de parada](sigma-algebra-tiempo-parada)
+- [Submartingala](submartingala)
+- [Supermartingala](supermartingala)
+- [Tiempo parada](tiempo-parada)
 

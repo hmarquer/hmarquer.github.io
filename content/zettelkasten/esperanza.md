@@ -40,6 +40,6 @@ tags:
 ![[esperanza.pdf]]
 
 ## Referencias
-- [fn-integrable](./fn-integrable.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Función integrable](fn-integrable)
+- [Variable aleatoria](var-aleatoria)
 

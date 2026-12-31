@@ -20,5 +20,5 @@ tags:
 ![[dominio-factorizacion-unica.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
+- [Anillo](anillo)
 

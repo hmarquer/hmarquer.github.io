@@ -24,9 +24,9 @@ tags:
 ![[cor-submersion-sobreyectiva-imp-cociente.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [apl-cociente](./apl-cociente.md)
-- [continuidad](./continuidad.md)
-- [cor-submersion-imp-abierta](./cor-submersion-imp-abierta.md)
-- [submersion](./submersion.md)
+- [Aplicación abierta](apl-abierta)
+- [Aplicación cociente](apl-cociente)
+- [Continuidad](continuidad)
+- [Toda submersión es una aplicación abierta](cor-submersion-imp-abierta)
+- [Submersión](submersion)
 

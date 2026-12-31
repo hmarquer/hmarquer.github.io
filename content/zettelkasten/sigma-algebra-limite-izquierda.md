@@ -21,6 +21,6 @@ tags:
 ![[sigma-algebra-limite-izquierda.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
 

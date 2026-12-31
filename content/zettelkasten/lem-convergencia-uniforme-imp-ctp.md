@@ -20,7 +20,7 @@ tags:
 ![[lem-convergencia-uniforme-imp-ctp.pdf]]
 
 ## Referencias
-- [convergencia-puntual](./convergencia-puntual.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [esp-metrico](./esp-metrico.md)
+- [Convergencia puntual de funciones](convergencia-puntual)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Espacio métrico](esp-metrico)
 

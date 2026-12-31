@@ -22,9 +22,9 @@ tags:
 ![[prop-convergencia-debil-dual-imp-convergencia-evaluacion.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [convergencia-debil](./convergencia-debil.md)
-- [dual-topologico](./dual-topologico.md)
-- [esp-banach](./esp-banach.md)
-- [prop-norma-semicontinua-inf-convergencia-debil](./prop-norma-semicontinua-inf-convergencia-debil.md)
+- [Convergencia](convergencia)
+- [Convergencia débil](convergencia-debil)
+- [Dual topológico](dual-topologico)
+- [Espacio de Banach](esp-banach)
+- [La norma es semicontinua inferior para la convergencia débil](prop-norma-semicontinua-inf-convergencia-debil)
 

@@ -22,9 +22,9 @@ tags:
 ![[teo-dim-finita-imp-normas-equivalentes.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [lem-normas-kn-equivalentes](./lem-normas-kn-equivalentes.md)
-- [norma](./norma.md)
-- [normas-equivalentes](./normas-equivalentes.md)
-- [teo-esp-vectorial-normado-dim-finita-imp-isomorfo-kn](./teo-esp-vectorial-normado-dim-finita-imp-isomorfo-kn.md)
+- [Espacio vectorial](esp-vectorial)
+- [Lem normas kn equivalentes](lem-normas-kn-equivalentes)
+- [Norma](norma)
+- [Normas equivalentes](normas-equivalentes)
+- [Teo espacio vectorial normado dim finita imp isomorfo kn](teo-esp-vectorial-normado-dim-finita-imp-isomorfo-kn)
 

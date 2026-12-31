@@ -23,7 +23,7 @@ tags:
 ![[prop-ideales-extendidos-contraidos-localizacion.pdf]]
 
 ## Referencias
-- [ideal](./ideal.md)
-- [ideal-generado](./ideal-generado.md)
-- [parte-multiplicativa-anillo](./parte-multiplicativa-anillo.md)
+- [Ideal](ideal)
+- [Ideal generado](ideal-generado)
+- [Parte multiplicativa de un anillo](parte-multiplicativa-anillo)
 

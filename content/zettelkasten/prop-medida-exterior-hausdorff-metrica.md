@@ -23,7 +23,7 @@ tags:
 ![[prop-medida-exterior-hausdorff-metrica.pdf]]
 
 ## Referencias
-- [distancia-conjuntos](./distancia-conjuntos.md)
-- [medida-exterior-metrica](./medida-exterior-metrica.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
+- [Distancia entre conjuntos](distancia-conjuntos)
+- [Medida exterior métrica](medida-exterior-metrica)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
 

@@ -21,6 +21,6 @@ tags:
 ![[lem-nucleo-fejer-nucleo-sumabilidad.pdf]]
 
 ## Referencias
-- [nucleo-fejer](./nucleo-fejer.md)
-- [nucleo-sumabilidad](./nucleo-sumabilidad.md)
+- [Nucleo de Fejér](nucleo-fejer)
+- [Núcleo de sumabilidad](nucleo-sumabilidad)
 

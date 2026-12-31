@@ -23,8 +23,8 @@ tags:
 ![[medida-interiormente-regular.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [esp-medida](./esp-medida.md)
-- [relacion-orden](./relacion-orden.md)
-- [topologia](./topologia.md)
+- [Compacidad](compacidad)
+- [Espacio de medida](esp-medida)
+- [Relación de orden](relacion-orden)
+- [Topología](topologia)
 

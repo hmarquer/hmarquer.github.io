@@ -21,5 +21,5 @@ tags:
 ![[comparacion-topologias.pdf]]
 
 ## Referencias
-- [topologia](./topologia.md)
+- [Topología](topologia)
 

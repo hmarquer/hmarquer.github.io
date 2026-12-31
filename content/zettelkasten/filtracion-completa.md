@@ -20,7 +20,7 @@ tags:
 ![[filtracion-completa.pdf]]
 
 ## Referencias
-- [esp-medida-completo](./esp-medida-completo.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
+- [Espacio de medida completo](esp-medida-completo)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
 

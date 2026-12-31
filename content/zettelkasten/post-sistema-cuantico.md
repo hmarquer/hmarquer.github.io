@@ -22,7 +22,7 @@ tags:
 ![[post-sistema-cuantico.pdf]]
 
 ## Referencias
-- [esp-hilbert](./esp-hilbert.md)
-- [esp-proyectivo](./esp-proyectivo.md)
-- [esp-separable](./esp-separable.md)
+- [Espacio de Hilbert](esp-hilbert)
+- [Espacio proyectivo](esp-proyectivo)
+- [Espacio separable](esp-separable)
 

@@ -15,6 +15,6 @@ references:
 ![[prop-carac-convergencia-topologia-inicial.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [topologia-inicial](./topologia-inicial.md)
+- [Convergencia](convergencia)
+- [Topología inicial](topologia-inicial)
 

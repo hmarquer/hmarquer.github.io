@@ -37,8 +37,8 @@ tags:
 ![[m.1-fda-h1-e19.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [cor-dim-hausdorff](./cor-dim-hausdorff.md)
-- [semejanza](./semejanza.md)
-- [semejanzas-separadas](./semejanzas-separadas.md)
+- [Compacidad](compacidad)
+- [Dimensión de Hausdorff](cor-dim-hausdorff)
+- [Semejanza](semejanza)
+- [Semejanzas separadas](semejanzas-separadas)
 

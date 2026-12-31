@@ -22,7 +22,7 @@ tags:
 ![[sumacion-cesaro.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
-- [transformada-fourier](./transformada-fourier.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
+- [Transformada de Fourier](transformada-fourier)
 

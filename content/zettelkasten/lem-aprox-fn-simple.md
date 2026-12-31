@@ -25,7 +25,7 @@ tags:
 ![[lem-aprox-fn-simple.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [fn-medible](./fn-medible.md)
-- [fn-simple](./fn-simple.md)
+- [Espacio medible](esp-medible)
+- [Función medible](fn-medible)
+- [Función simple](fn-simple)
 

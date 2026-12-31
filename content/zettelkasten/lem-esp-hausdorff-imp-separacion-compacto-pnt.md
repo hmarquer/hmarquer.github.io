@@ -23,8 +23,8 @@ tags:
 ![[lem-esp-hausdorff-imp-separacion-compacto-pnt.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [entorno](./entorno.md)
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
+- [Compacidad](compacidad)
+- [Entorno](entorno)
+- [Espacio topológico](esp-topologico)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
 

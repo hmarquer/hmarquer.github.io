@@ -20,7 +20,7 @@ tags:
 ![[compatibilidad-atlas-diferenciables.pdf]]
 
 ## Referencias
-- [atlas-diferenciable](./atlas-diferenciable.md)
-- [esp-topologico](./esp-topologico.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Atlas diferenciable](atlas-diferenciable)
+- [Espacio topológico](esp-topologico)
+- [Relación de equivalencia](relacion-equivalencia)
 

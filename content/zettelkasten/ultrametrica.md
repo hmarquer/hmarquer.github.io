@@ -18,5 +18,5 @@ tags:
 ![[ultrametrica.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

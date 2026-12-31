@@ -28,10 +28,10 @@ tags:
 ![[prop-ideal-maximal-iff-cociente-cuerpo.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [ideal](./ideal.md)
-- [ideal-maximal](./ideal-maximal.md)
-- [lem-cuerpo-iff-ideales-triviales](./lem-cuerpo-iff-ideales-triviales.md)
-- [obs-anillo-cociente-morfismo-canonico](./obs-anillo-cociente-morfismo-canonico.md)
-- [teo-correspondencia-ideales-cociente](./teo-correspondencia-ideales-cociente.md)
+- [Cuerpo](cuerpo)
+- [Ideal](ideal)
+- [Ideal maximal](ideal-maximal)
+- [Lem cuerpo iff ideales triviales](lem-cuerpo-iff-ideales-triviales)
+- [Obs anillo cociente morfismo canonico](obs-anillo-cociente-morfismo-canonico)
+- [Teo correspacioondencia ideales cociente](teo-correspondencia-ideales-cociente)
 

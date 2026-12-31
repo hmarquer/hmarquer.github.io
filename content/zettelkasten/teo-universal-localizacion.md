@@ -20,7 +20,7 @@ tags:
 ![[teo-universal-localizacion.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [morfismo-anillos](./morfismo-anillos.md)
-- [parte-multiplicativa-anillo](./parte-multiplicativa-anillo.md)
+- [Anillo](anillo)
+- [Morfismo de anillos](morfismo-anillos)
+- [Parte multiplicativa de un anillo](parte-multiplicativa-anillo)
 

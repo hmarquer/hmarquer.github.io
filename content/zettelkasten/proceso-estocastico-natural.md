@@ -24,9 +24,9 @@ tags:
 ![[proceso-estocastico-natural.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [filtracion](./filtracion.md)
-- [martingala](./martingala.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
+- [Esperanza](esperanza)
+- [Filtración](filtracion)
+- [Martingala](martingala)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocástico adaptado](proceso-estocastico-adaptado)
 

@@ -22,9 +22,9 @@ tags:
 ![[teo-dual-separable-imp-separable.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-separable](./esp-separable.md)
-- [norma](./norma.md)
-- [prop-con-denso](./prop-con-denso.md)
-- [teo-esp-normado-separacion-punto-subespacio-cerrado](./teo-esp-normado-separacion-punto-subespacio-cerrado.md)
+- [Dual topológico](dual-topologico)
+- [Espacio separable](esp-separable)
+- [Norma](norma)
+- [Caracterización de un conjunto denso](prop-con-denso)
+- [Teorema de separación de un punto y un subespacio cerrado en un espacio normado](teo-esp-normado-separacion-punto-subespacio-cerrado)
 

@@ -23,8 +23,8 @@ tags:
 ![[teo-base-hamel-exists.pdf]]
 
 ## Referencias
-- [base-hamel](./base-hamel.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [indep-lineal](./indep-lineal.md)
-- [lem-zorn](./lem-zorn.md)
+- [Base hamel](base-hamel)
+- [Espacio vectorial](esp-vectorial)
+- [Independencia lineal](indep-lineal)
+- [Lema de Zorn](lem-zorn)
 

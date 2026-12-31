@@ -20,7 +20,7 @@ tags:
 ![[procesos-estocasticos-misma-distribucion-finitodimensional.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [sigma-algebra-producto](./sigma-algebra-producto.md)
+- [Espacio medible](esp-medible)
+- [Proceso estocástico](proceso-estocastico)
+- [$\sigma$-álgebra producto](sigma-algebra-producto)
 

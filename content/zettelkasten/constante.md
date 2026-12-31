@@ -26,5 +26,5 @@ tags:
 ![[constante.pdf]]
 
 ## Referencias
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
+- [Lenguaje primer orden](lenguaje-primer-orden)
 

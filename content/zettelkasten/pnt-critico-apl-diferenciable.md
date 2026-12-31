@@ -21,6 +21,6 @@ tags:
 ![[pnt-critico-apl-diferenciable.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [pnt-regular-apl-diferenciable](./pnt-regular-apl-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Pnt regular apl diferenciable](pnt-regular-apl-diferenciable)
 

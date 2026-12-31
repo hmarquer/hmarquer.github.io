@@ -24,6 +24,6 @@ tags:
 ![[lem-involucion-disco-unidad-derivada.pdf]]
 
 ## Referencias
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Involución del disco unidad](involucion-disco-unidad)
 

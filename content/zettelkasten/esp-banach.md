@@ -55,8 +55,8 @@ tags:
 ![[esp-banach.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [metrica-inducida](./metrica-inducida.md)
-- [norma](./norma.md)
+- [Completitud métrica](completitud-metrica)
+- [Espacio vectorial](esp-vectorial)
+- [Métrica inducida](metrica-inducida)
+- [Norma](norma)
 

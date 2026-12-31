@@ -24,7 +24,7 @@ tags:
 ![[lem-carac-tiempo-parada.pdf]]
 
 ## Referencias
-- [filtracion](./filtracion.md)
-- [tiempo-parada](./tiempo-parada.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Filtración](filtracion)
+- [Tiempo parada](tiempo-parada)
+- [Variable aleatoria](var-aleatoria)
 

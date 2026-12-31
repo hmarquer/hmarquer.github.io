@@ -24,9 +24,9 @@ tags:
 ![[con-ceros-polinomios-pnts-racionales-esp-afin.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [cuerpo](./cuerpo.md)
-- [pnts-racionales-esp-afin](./pnts-racionales-esp-afin.md)
-- [subcuerpo](./subcuerpo.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Cuerpo](cuerpo)
+- [Pnts racionales esp afin](pnts-racionales-esp-afin)
+- [Subcuerpo](subcuerpo)
 

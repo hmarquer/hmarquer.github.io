@@ -20,7 +20,7 @@ tags:
 ![[clase-estructuras-elemental.pdf]]
 
 ## Referencias
-- [clase-modelos](./clase-modelos.md)
-- [estructura](./estructura.md)
-- [teoria-semantica](./teoria-semantica.md)
+- [Clase de modelos](clase-modelos)
+- [Estructura](estructura)
+- [Teoría semántica](teoria-semantica)
 

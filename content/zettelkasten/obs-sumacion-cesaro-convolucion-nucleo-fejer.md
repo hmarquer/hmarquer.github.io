@@ -23,10 +23,10 @@ tags:
 ![[obs-sumacion-cesaro-convolucion-nucleo-fejer.pdf]]
 
 ## Referencias
-- [convolucion](./convolucion.md)
-- [nucleo-dirichlet](./nucleo-dirichlet.md)
-- [nucleo-fejer](./nucleo-fejer.md)
-- [obs-sumas-parciales-serie-fourier-convolucion-nucleo-dirichlet](./obs-sumas-parciales-serie-fourier-convolucion-nucleo-dirichlet.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
-- [sumacion-cesaro](./sumacion-cesaro.md)
+- [Convolución de dos funciones](convolucion)
+- [Núcleo de Dirichlet](nucleo-dirichlet)
+- [Nucleo de Fejér](nucleo-fejer)
+- [Obs sumas parciales serie fourier convolucion nucleo dirichlet](obs-sumas-parciales-serie-fourier-convolucion-nucleo-dirichlet)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
+- [Sumacion cesaro](sumacion-cesaro)
 

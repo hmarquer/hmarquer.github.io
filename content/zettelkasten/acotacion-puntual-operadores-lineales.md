@@ -21,6 +21,6 @@ tags:
 ![[acotacion-puntual-operadores-lineales.pdf]]
 
 ## Referencias
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [norma](./norma.md)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Norma](norma)
 

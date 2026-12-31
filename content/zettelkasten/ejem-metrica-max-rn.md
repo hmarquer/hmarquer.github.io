@@ -16,5 +16,5 @@ backlinks:
 ![[ejem-metrica-max-rn.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

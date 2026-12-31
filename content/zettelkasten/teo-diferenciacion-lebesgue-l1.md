@@ -22,7 +22,7 @@ tags:
 ![[teo-diferenciacion-lebesgue-l1.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-lp](./esp-lp.md)
-- [lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte](./lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte.md)
+- [Convergencia](convergencia)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Teorema de diferenciación de Lebesgue en $\mathcal{L}^1$ para casi todo punto](lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte)
 

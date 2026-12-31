@@ -27,12 +27,12 @@ tags:
 ![[lem-preservacion-formulas-universales-subestructuras.pdf]]
 
 ## Referencias
-- [equivalencia-semantica](./equivalencia-semantica.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula-universal](./formula-universal.md)
-- [lem-equivalencia-semantica-cuantificadores](./lem-equivalencia-semantica-cuantificadores.md)
-- [lem-preservacion-formulas-existenciales](./lem-preservacion-formulas-existenciales.md)
-- [satisfaccion](./satisfaccion.md)
-- [subestructura](./subestructura.md)
+- [Equivalencia semantica](equivalencia-semantica)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula universal](formula-universal)
+- [Lema de equivalencia semántica de cuantificadores](lem-equivalencia-semantica-cuantificadores)
+- [Preservación de fórmulas existenciales por inmersiones](lem-preservacion-formulas-existenciales)
+- [Satisfacción](satisfaccion)
+- [Subestructura](subestructura)
 

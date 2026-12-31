@@ -23,7 +23,7 @@ tags:
 ![[edp-casi-lineal-o1-sistema-caracteristico.pdf]]
 
 ## Referencias
-- [ecu-derivadas-parciales](./ecu-derivadas-parciales.md)
-- [edp-casi-lineal](./edp-casi-lineal.md)
-- [orden-edp](./orden-edp.md)
+- [Ecuación en derivadas parciales](ecu-derivadas-parciales)
+- [Ecuación en derivadas parciales casi-lineal](edp-casi-lineal)
+- [Orden de una EDP](orden-edp)
 

@@ -28,13 +28,13 @@ tags:
 ![[teo-cubrimiento-bloch.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [conexion](./conexion.md)
-- [continuidad](./continuidad.md)
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [radio-interno](./radio-interno.md)
-- [teo-apl-abierta-compleja](./teo-apl-abierta-compleja.md)
-- [teo-cubrimiento-bloch-invariante](./teo-cubrimiento-bloch-invariante.md)
+- [Bola abierta](bola-abierta)
+- [Conexión](conexion)
+- [Continuidad](continuidad)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Radio Interno](radio-interno)
+- [Teorema de la aplicación abierta en variable compleja](teo-apl-abierta-compleja)
+- [Teorema del cubrimiento de Bloch invariante](teo-cubrimiento-bloch-invariante)
 

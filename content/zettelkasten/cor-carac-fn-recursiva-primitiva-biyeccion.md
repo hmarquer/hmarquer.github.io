@@ -19,6 +19,6 @@ tags:
 ![[cor-carac-fn-recursiva-primitiva-biyeccion.pdf]]
 
 ## Referencias
-- [cor-biyeccion-nk-n-recursiva-primitiva](./cor-biyeccion-nk-n-recursiva-primitiva.md)
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
+- [Biyección de $\N^k$ a $\N$ recursiva primitiva](cor-biyeccion-nk-n-recursiva-primitiva)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
 

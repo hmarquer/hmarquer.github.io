@@ -21,8 +21,8 @@ tags:
 ![[lem-renombrado.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [inmersion-estructuras](./inmersion-estructuras.md)
-- [isomorfismo-estructuras](./isomorfismo-estructuras.md)
-- [subestructura](./subestructura.md)
+- [Estructura](estructura)
+- [Inmersión de estructuras](inmersion-estructuras)
+- [Isomorfismo estructuras](isomorfismo-estructuras)
+- [Subestructura](subestructura)
 

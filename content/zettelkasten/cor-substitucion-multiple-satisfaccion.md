@@ -27,14 +27,14 @@ tags:
 ![[cor-substitucion-multiple-satisfaccion.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lem-substitucion-satisfaccion](./lem-substitucion-satisfaccion.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [satisfaccion](./satisfaccion.md)
-- [substitucion-formulas](./substitucion-formulas.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lema de satisfacción de la substitución](lem-substitucion-satisfaccion)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Satisfacción](satisfaccion)
+- [Substitución en fórmulas](substitucion-formulas)
+- [Término](termino)
+- [Variables](variables)
 

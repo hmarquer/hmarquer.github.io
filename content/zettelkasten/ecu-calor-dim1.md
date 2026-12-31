@@ -16,7 +16,7 @@ references:
 ![[ecu-calor-dim1.pdf]]
 
 ## Referencias
-- [ecu-derivadas-parciales](./ecu-derivadas-parciales.md)
-- [edp-lineal](./edp-lineal.md)
-- [orden-edp](./orden-edp.md)
+- [Ecuación en derivadas parciales](ecu-derivadas-parciales)
+- [Ecuación en derivadas parciales lineal](edp-lineal)
+- [Orden de una EDP](orden-edp)
 

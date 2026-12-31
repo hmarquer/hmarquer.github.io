@@ -30,6 +30,6 @@ tags:
 ![[subvariedad-diferenciable.pdf]]
 
 ## Referencias
-- [embebimiento](./embebimiento.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Embebimiento](embebimiento)
+- [Variedad diferenciable](variedad-diferenciable)
 

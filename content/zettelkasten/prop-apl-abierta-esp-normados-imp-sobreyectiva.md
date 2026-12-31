@@ -20,7 +20,7 @@ tags:
 ![[prop-apl-abierta-esp-normados-imp-sobreyectiva.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [norma](./norma.md)
+- [Aplicación abierta](apl-abierta)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Norma](norma)
 

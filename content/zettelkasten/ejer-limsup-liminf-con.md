@@ -26,6 +26,6 @@ tags:
 ![[ejer-limsup-liminf-con.pdf]]
 
 ## Referencias
-- [liminf-con](./liminf-con.md)
-- [limsup-con](./limsup-con.md)
+- [Límite inferior conjuntos](liminf-con)
+- [Límite superior de una sucesión de conjuntos](limsup-con)
 

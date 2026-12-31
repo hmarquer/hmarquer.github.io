@@ -20,7 +20,7 @@ tags:
 ![[teo-transformacion-mobius-dados-3-pnt.pdf]]
 
 ## Referencias
-- [cor-transformacion-mobius-3-pnt-fijos](./cor-transformacion-mobius-3-pnt-fijos.md)
-- [plano-complejo-extendido](./plano-complejo-extendido.md)
-- [transformacion-mobius](./transformacion-mobius.md)
+- [Transformación de Möbius con tres puntos fijos](cor-transformacion-mobius-3-pnt-fijos)
+- [Plano complejo extendido](plano-complejo-extendido)
+- [Transformación de Möbius](transformacion-mobius)
 

@@ -18,9 +18,9 @@ references:
 ![[teo-esp-apl-lineales-continuas-banach.pdf]]
 
 ## Referencias
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-banach](./esp-banach.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio de Banach](esp-banach)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
 

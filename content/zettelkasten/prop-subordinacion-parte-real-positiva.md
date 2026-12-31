@@ -24,8 +24,8 @@ tags:
 ![[prop-subordinacion-parte-real-positiva.pdf]]
 
 ## Referencias
-- [cor-subordinacion-dominio-simplemente-conexo](./cor-subordinacion-dominio-simplemente-conexo.md)
-- [obs-derivada-hiperbolica-biholomorfismo-disco-semiplano-derecho](./obs-derivada-hiperbolica-biholomorfismo-disco-semiplano-derecho.md)
-- [prop-biholomorfismo-disco-semiplano-derecho](./prop-biholomorfismo-disco-semiplano-derecho.md)
-- [transformacion-mobius-circunferencias-generalizadas](./transformacion-mobius-circunferencias-generalizadas.md)
+- [Cor Subordinacion Dominio Simplemente Conexo](cor-subordinacion-dominio-simplemente-conexo)
+- [Obs Derivada Hiperbolica Biholomorfismo Disco Semiplano Derecho](obs-derivada-hiperbolica-biholomorfismo-disco-semiplano-derecho)
+- [Prop Biholomorfismo Disco Semiplano Derecho](prop-biholomorfismo-disco-semiplano-derecho)
+- [Toda transformación de Möbius manda circunferencias generalizadas a circunferencias generalizadas](transformacion-mobius-circunferencias-generalizadas)
 

@@ -27,13 +27,13 @@ tags:
 ![[teo-inversion-transformada-fourier.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-lp](./esp-lp.md)
-- [lem-transformada-fourier-convolucion](./lem-transformada-fourier-convolucion.md)
-- [lem-transformada-fourier-gaussiana](./lem-transformada-fourier-gaussiana.md)
-- [prop-transformada-fourier-traslacion-modulacion-dilatacion](./prop-transformada-fourier-traslacion-modulacion-dilatacion.md)
-- [teo-aproximacion-identidad-convolucion](./teo-aproximacion-identidad-convolucion.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
-- [teo-fubini](./teo-fubini.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
+- [Continuidad](continuidad)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Lem transformada fourier convolucion](lem-transformada-fourier-convolucion)
+- [Lem transformada fourier gaussiana](lem-transformada-fourier-gaussiana)
+- [Prop transformada fourier traslacion modulacion dilatacion](prop-transformada-fourier-traslacion-modulacion-dilatacion)
+- [Teorema de aproximación de la identidad por convolución](teo-aproximacion-identidad-convolucion)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
+- [Teorema de Fubini](teo-fubini)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
 

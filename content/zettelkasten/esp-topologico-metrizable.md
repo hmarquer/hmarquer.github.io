@@ -24,7 +24,7 @@ tags:
 ![[esp-topologico-metrizable.pdf]]
 
 ## Referencias
-- [ejem-topologia-metrica](./ejem-topologia-metrica.md)
-- [esp-topologico](./esp-topologico.md)
-- [metrica](./metrica.md)
+- [Ejem Topologia Metrica](ejem-topologia-metrica)
+- [Espacio topológico](esp-topologico)
+- [Métrica](metrica)
 

@@ -24,11 +24,11 @@ tags:
 ![[teo-camino-minimo-poincare.pdf]]
 
 ## Referencias
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-camino-minimo-poincare-0-r](./lem-camino-minimo-poincare-0-r.md)
-- [lem-invariancia-conforme-longitud-hiperbolica](./lem-invariancia-conforme-longitud-hiperbolica.md)
-- [longitud-hiperbolica](./longitud-hiperbolica.md)
-- [prop-aut-disco-unidad-inversa](./prop-aut-disco-unidad-inversa.md)
-- [prop-aut-disco-unidad-traslada-z1-0-z2-01](./prop-aut-disco-unidad-traslada-z1-0-z2-01.md)
-- [prop-metrica-poincare](./prop-metrica-poincare.md)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Lem Camino Minimo Poincare 0 R](lem-camino-minimo-poincare-0-r)
+- [Invariancia conforme de la longitud hiperbólica](lem-invariancia-conforme-longitud-hiperbolica)
+- [Longitud hiperbólica de un camino](longitud-hiperbolica)
+- [Prop Aut Disco Unidad Inversa](prop-aut-disco-unidad-inversa)
+- [Prop Aut Disco Unidad Traslada Z1 0 Z2 01](prop-aut-disco-unidad-traslada-z1-0-z2-01)
+- [Prop metrica poincare](prop-metrica-poincare)
 

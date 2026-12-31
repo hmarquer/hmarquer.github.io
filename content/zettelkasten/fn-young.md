@@ -34,5 +34,5 @@ tags:
 ![[fn-young.pdf]]
 
 ## Referencias
-- [fn-convexa](./fn-convexa.md)
+- [Función convexa](fn-convexa)
 

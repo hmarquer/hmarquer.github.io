@@ -25,5 +25,5 @@ tags:
 ![[fn-distribucion-var-aleatoria.pdf]]
 
 ## Referencias
-- [var-aleatoria](./var-aleatoria.md)
+- [Variable aleatoria](var-aleatoria)
 

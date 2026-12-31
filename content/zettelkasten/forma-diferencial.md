@@ -14,5 +14,5 @@ references:
 ![[forma-diferencial.pdf]]
 
 ## Referencias
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Variedad diferenciable](variedad-diferenciable)
 

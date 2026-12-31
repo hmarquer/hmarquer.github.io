@@ -20,7 +20,7 @@ tags:
 ![[algebra-disco-unidad.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [continuidad](./continuidad.md)
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Clausura](clausura)
+- [Continuidad](continuidad)
+- [Función holomorfa](fn-holomorfa)
 

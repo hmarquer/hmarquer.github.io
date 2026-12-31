@@ -35,9 +35,9 @@ tags:
 ![[topologia-debil.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
-- [topologia](./topologia.md)
-- [topologia-inicial](./topologia-inicial.md)
+- [Continuidad](continuidad)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
+- [Topología](topologia)
+- [Topología inicial](topologia-inicial)
 

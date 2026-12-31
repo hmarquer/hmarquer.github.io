@@ -28,13 +28,13 @@ tags:
 ![[teo-isometria-biyectiva-reflexividad.pdf]]
 
 ## Referencias
-- [cor-adjunto-isometria-biyectiva](./cor-adjunto-isometria-biyectiva.md)
-- [ejem-funcional-evaluacion-bidual](./ejem-funcional-evaluacion-bidual.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-bidual](./esp-bidual.md)
-- [esp-normado-reflexivo](./esp-normado-reflexivo.md)
-- [isometria](./isometria.md)
-- [norma](./norma.md)
-- [operador-adjunto](./operador-adjunto.md)
-- [prop-apl-adjunta-lineal-continua-norma](./prop-apl-adjunta-lineal-continua-norma.md)
+- [Operador adjunto de una isometría biyectiva](cor-adjunto-isometria-biyectiva)
+- [El funcional de evaluación como elemento del bidual](ejem-funcional-evaluacion-bidual)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio bidual](esp-bidual)
+- [Espacio normado reflexivo](esp-normado-reflexivo)
+- [Isometría](isometria)
+- [Norma](norma)
+- [Operador adjunto](operador-adjunto)
+- [La adjunta es una aplicación lineal continua que tiene la misma norma](prop-apl-adjunta-lineal-continua-norma)
 

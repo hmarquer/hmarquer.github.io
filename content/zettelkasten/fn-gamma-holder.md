@@ -25,5 +25,5 @@ tags:
 ![[fn-gamma-holder.pdf]]
 
 ## Referencias
-- [esp-metrico](./esp-metrico.md)
+- [Espacio métrico](esp-metrico)
 

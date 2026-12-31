@@ -23,8 +23,8 @@ tags:
 ![[lem-camino-minimo-poincare-0-r.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [longitud-hiperbolica](./longitud-hiperbolica.md)
-- [prop-metrica-poincare](./prop-metrica-poincare.md)
-- [teo-cauchy-goursat](./teo-cauchy-goursat.md)
+- [Camino](camino)
+- [Longitud hiperbólica de un camino](longitud-hiperbolica)
+- [Prop metrica poincare](prop-metrica-poincare)
+- [Teorema de Cauchy-Goursat](teo-cauchy-goursat)
 

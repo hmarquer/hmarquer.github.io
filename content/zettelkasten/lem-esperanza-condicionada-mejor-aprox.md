@@ -24,10 +24,10 @@ tags:
 ![[lem-esperanza-condicionada-mejor-aprox.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza](./esperanza.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-medible](./fn-medible.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza](esperanza)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función medible](fn-medible)
+- [$\sigma$-álgebra](sigma-algebra)
 

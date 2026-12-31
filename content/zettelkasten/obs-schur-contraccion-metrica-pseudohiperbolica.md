@@ -21,8 +21,8 @@ tags:
 ![[obs-schur-contraccion-metrica-pseudohiperbolica.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [clase-schur](./clase-schur.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
-- [teo-schwarz-pick](./teo-schwarz-pick.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [La clase de Schur](clase-schur)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
+- [Teorema de Schwarz-Pick](teo-schwarz-pick)
 

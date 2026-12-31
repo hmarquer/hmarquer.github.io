@@ -22,7 +22,7 @@ tags:
 ![[long-cadena-ideales-primos.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [cadena](./cadena.md)
-- [ideal-primo](./ideal-primo.md)
+- [Anillo](anillo)
+- [Cadena](cadena)
+- [Ideal primo](ideal-primo)
 

@@ -22,9 +22,9 @@ tags:
 ![[ejer-con-algebraico-afin-ideal-radical.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [dominio-integridad](./dominio-integridad.md)
-- [ideal](./ideal.md)
-- [radical-ideal](./radical-ideal.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [Dominio integridad](dominio-integridad)
+- [Ideal](ideal)
+- [Radical de un ideal](radical-ideal)
 

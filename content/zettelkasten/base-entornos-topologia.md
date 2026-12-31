@@ -21,6 +21,6 @@ tags:
 ![[base-entornos-topologia.pdf]]
 
 ## Referencias
-- [entorno](./entorno.md)
-- [esp-topologico](./esp-topologico.md)
+- [Entorno](entorno)
+- [Espacio topológico](esp-topologico)
 

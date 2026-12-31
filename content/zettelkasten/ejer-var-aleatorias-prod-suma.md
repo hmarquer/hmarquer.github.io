@@ -24,7 +24,7 @@ tags:
 ![[ejer-var-aleatorias-prod-suma.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [var-aleatoria](./var-aleatoria.md)
-- [vec-aleatorio](./vec-aleatorio.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Variable aleatoria](var-aleatoria)
+- [Vector aleatorio](vec-aleatorio)
 

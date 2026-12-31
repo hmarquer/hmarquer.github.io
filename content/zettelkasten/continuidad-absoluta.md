@@ -27,7 +27,7 @@ tags:
 ![[continuidad-absoluta.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [medida](./medida.md)
-- [medida-signo](./medida-signo.md)
+- [Espacio medible](esp-medible)
+- [Medida](medida)
+- [Medida con signo](medida-signo)
 

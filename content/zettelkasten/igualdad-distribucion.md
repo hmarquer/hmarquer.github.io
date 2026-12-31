@@ -29,9 +29,9 @@ tags:
 ![[igualdad-distribucion.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [fn-distribucion-var-aleatoria](./fn-distribucion-var-aleatoria.md)
-- [igualdad-distribucion](./igualdad-distribucion.md)
-- [medida-inducida](./medida-inducida.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Función de distribución](fn-distribucion-var-aleatoria)
+- [Igualdad distribución](igualdad-distribucion)
+- [Medida inducida](medida-inducida)
+- [Variable aleatoria](var-aleatoria)
 

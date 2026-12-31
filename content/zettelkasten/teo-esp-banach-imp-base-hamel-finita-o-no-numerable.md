@@ -22,7 +22,7 @@ tags:
 ![[teo-esp-banach-imp-base-hamel-finita-o-no-numerable.pdf]]
 
 ## Referencias
-- [base-hamel](./base-hamel.md)
-- [ejer-esp-banach-union-cerrados-imp-interior-no-vacio](./ejer-esp-banach-union-cerrados-imp-interior-no-vacio.md)
-- [esp-banach](./esp-banach.md)
+- [Base hamel](base-hamel)
+- [Ejer espacio banach union cerrados imp interior no vacio](ejer-esp-banach-union-cerrados-imp-interior-no-vacio)
+- [Espacio de Banach](esp-banach)
 

@@ -19,6 +19,6 @@ tags:
 ![[prop-topologia-generada.pdf]]
 
 ## Referencias
-- [subbase-topologia](./subbase-topologia.md)
-- [topologia](./topologia.md)
+- [Subbase de una topología](subbase-topologia)
+- [Topología](topologia)
 

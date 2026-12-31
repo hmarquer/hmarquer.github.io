@@ -25,9 +25,9 @@ tags:
 ![[obs-sumas-parciales-serie-fourier-convolucion-nucleo-dirichlet.pdf]]
 
 ## Referencias
-- [convolucion](./convolucion.md)
-- [esp-lp](./esp-lp.md)
-- [nucleo-dirichlet](./nucleo-dirichlet.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
-- [transformada-fourier](./transformada-fourier.md)
+- [Convolución de dos funciones](convolucion)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Núcleo de Dirichlet](nucleo-dirichlet)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
+- [Transformada de Fourier](transformada-fourier)
 

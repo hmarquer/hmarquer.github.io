@@ -20,7 +20,7 @@ tags:
 ![[val-critico-apl-diferenciable.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [fibra](./fibra.md)
-- [pnt-critico-apl-diferenciable](./pnt-critico-apl-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Fibra](fibra)
+- [Pnt critico apl diferenciable](pnt-critico-apl-diferenciable)
 

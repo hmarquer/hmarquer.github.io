@@ -27,12 +27,12 @@ tags:
 ![[prop-apl-adjunta-lineal-continua-norma.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [norma](./norma.md)
-- [operador-adjunto](./operador-adjunto.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
-- [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
-- [teo-esp-normado-separacion-punto-cero](./teo-esp-normado-separacion-punto-cero.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Norma](norma)
+- [Operador adjunto](operador-adjunto)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
+- [Caracterización de la continuidad de una aplicación lineal](teo-carac-continuidad-apl-lineal)
+- [Teorema de separación de un punto y el origen en un espacio normado](teo-esp-normado-separacion-punto-cero)
 

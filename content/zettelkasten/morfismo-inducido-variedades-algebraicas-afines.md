@@ -31,7 +31,7 @@ tags:
 ![[morfismo-inducido-variedades-algebraicas-afines.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
-- [morfismo-ralgebras](./morfismo-ralgebras.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
+- [Morfismo de $R$-álgebras](morfismo-ralgebras)
 

@@ -24,7 +24,7 @@ tags:
 ![[singularidad-esencial.pdf]]
 
 ## Referencias
-- [polo](./polo.md)
-- [singularidad-aislada](./singularidad-aislada.md)
-- [singularidad-evitable](./singularidad-evitable.md)
+- [Polo](polo)
+- [Singularidad aislada](singularidad-aislada)
+- [Singularidad evitable](singularidad-evitable)
 

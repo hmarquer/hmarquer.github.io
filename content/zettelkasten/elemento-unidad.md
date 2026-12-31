@@ -26,5 +26,5 @@ tags:
 ![[elemento-unidad.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
+- [Anillo](anillo)
 

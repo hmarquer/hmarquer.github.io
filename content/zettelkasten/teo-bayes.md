@@ -19,6 +19,6 @@ tags:
 ![[teo-bayes.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [probabilidad-condicionada](./probabilidad-condicionada.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Probabilidad condicionada](probabilidad-condicionada)
 

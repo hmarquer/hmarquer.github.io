@@ -31,8 +31,8 @@ tags:
 ![[proceso-estocastico-adaptado.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [filtracion](./filtracion.md)
-- [fn-medible](./fn-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Filtración](filtracion)
+- [Función medible](fn-medible)
+- [Proceso estocástico](proceso-estocastico)
 

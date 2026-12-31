@@ -22,6 +22,6 @@ tags:
 ![[sigma-algebra-fn.pdf]]
 
 ## Referencias
-- [fn-medible](./fn-medible.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Función medible](fn-medible)
+- [$\sigma$-álgebra](sigma-algebra)
 

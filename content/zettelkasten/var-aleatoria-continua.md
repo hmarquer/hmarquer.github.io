@@ -22,7 +22,7 @@ tags:
 ![[var-aleatoria-continua.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-distribucion-var-aleatoria](./fn-distribucion-var-aleatoria.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Continuidad](continuidad)
+- [Función de distribución](fn-distribucion-var-aleatoria)
+- [Variable aleatoria](var-aleatoria)
 

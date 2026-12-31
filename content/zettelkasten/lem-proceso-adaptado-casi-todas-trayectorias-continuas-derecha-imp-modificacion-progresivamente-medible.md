@@ -25,12 +25,12 @@ tags:
 ![[lem-proceso-adaptado-casi-todas-trayectorias-continuas-derecha-imp-modificacion-progresivamente-medible.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [lem-modificacion-adaptada-filtracion](./lem-modificacion-adaptada-filtracion.md)
-- [lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible](./lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado-progresivamente-medible](./proceso-estocastico-adaptado-progresivamente-medible.md)
-- [proceso-estocastico-adaptado-tiempo-continuo](./proceso-estocastico-adaptado-tiempo-continuo.md)
-- [procesos-estocasticos-modificados](./procesos-estocasticos-modificados.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Fn continua derecha](fn-continua-derecha)
+- [Lem modificacion adaptada filtracion](lem-modificacion-adaptada-filtracion)
+- [Lem proceso adaptado trayectorias continuas derecha imp progresivamente medible](lem-proceso-adaptado-trayectorias-continuas-derecha-imp-progresivamente-medible)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico adaptado progresivamente medible](proceso-estocastico-adaptado-progresivamente-medible)
+- [Proceso estocastico adaptado tiempo continuo](proceso-estocastico-adaptado-tiempo-continuo)
+- [Procesos estocasticos modificados](procesos-estocasticos-modificados)
 

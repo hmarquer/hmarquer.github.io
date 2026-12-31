@@ -27,6 +27,6 @@ tags:
 ![[propiedad-cubridora-vq.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio de medida](esp-medida)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

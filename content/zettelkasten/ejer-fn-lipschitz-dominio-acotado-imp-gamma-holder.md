@@ -21,8 +21,8 @@ tags:
 ![[ejer-fn-lipschitz-dominio-acotado-imp-gamma-holder.pdf]]
 
 ## Referencias
-- [con-acotado](./con-acotado.md)
-- [esp-metrico](./esp-metrico.md)
-- [fn-gamma-holder](./fn-gamma-holder.md)
-- [fn-lipschitz](./fn-lipschitz.md)
+- [Conjunto acotado](con-acotado)
+- [Espacio métrico](esp-metrico)
+- [Función $\gamma$-Hölder](fn-gamma-holder)
+- [Función Lipschitz](fn-lipschitz)
 

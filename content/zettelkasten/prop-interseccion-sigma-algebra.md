@@ -20,5 +20,5 @@ tags:
 ![[prop-interseccion-sigma-algebra.pdf]]
 
 ## Referencias
-- [sigma-algebra](./sigma-algebra.md)
+- [$\sigma$-álgebra](sigma-algebra)
 

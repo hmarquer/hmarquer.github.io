@@ -22,9 +22,9 @@ tags:
 ![[lem-fn-diferenciable-igual-en-entorno-imp-derivacion-igual.pdf]]
 
 ## Referencias
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
-- [fn-bump](./fn-bump.md)
-- [fn-diferenciable-variedad](./fn-diferenciable-variedad.md)
-- [soporte-cerrado](./soporte-cerrado.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
+- [Función \textit{bump}](fn-bump)
+- [Función diferenciable en una variedad](fn-diferenciable-variedad)
+- [Soporte cerrado](soporte-cerrado)
+- [Variedad diferenciable](variedad-diferenciable)
 

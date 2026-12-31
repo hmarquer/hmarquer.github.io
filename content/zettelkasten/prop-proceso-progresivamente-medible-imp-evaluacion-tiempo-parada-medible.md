@@ -23,10 +23,10 @@ tags:
 ![[prop-proceso-progresivamente-medible-imp-evaluacion-tiempo-parada-medible.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-medible](./fn-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado-progresivamente-medible](./proceso-estocastico-adaptado-progresivamente-medible.md)
-- [sigma-algebra-tiempo-parada-continuo](./sigma-algebra-tiempo-parada-continuo.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Función medible](fn-medible)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico adaptado progresivamente medible](proceso-estocastico-adaptado-progresivamente-medible)
+- [Sigma algebra tiempo parada continuo](sigma-algebra-tiempo-parada-continuo)
+- [Tiempo parada continuo](tiempo-parada-continuo)
 

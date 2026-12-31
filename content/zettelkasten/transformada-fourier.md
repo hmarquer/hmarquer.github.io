@@ -25,7 +25,7 @@ tags:
 ![[transformada-fourier.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [prod-interno](./prod-interno.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Producto interno](prod-interno)
+- [Sistema ortonormal](sistema-ortonormal)
 

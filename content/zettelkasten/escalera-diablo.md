@@ -25,6 +25,6 @@ tags:
 ![[escalera-diablo.pdf]]
 
 ## Referencias
-- [con-cantor](./con-cantor.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
+- [Conjunto de Cantor](con-cantor)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
 

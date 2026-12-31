@@ -23,7 +23,7 @@ tags:
 ![[lem-distorsion-hiperbolica-euclidea-global.pdf]]
 
 ## Referencias
-- [derivada-hiperbolica](./derivada-hiperbolica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [prop-metrica-poincare](./prop-metrica-poincare.md)
+- [Derivada hiperbólica](derivada-hiperbolica)
+- [Función holomorfa](fn-holomorfa)
+- [Prop metrica poincare](prop-metrica-poincare)
 

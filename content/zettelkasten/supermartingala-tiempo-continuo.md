@@ -22,7 +22,7 @@ tags:
 ![[supermartingala-tiempo-continuo.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [submartingala-tiempo-continuo](./submartingala-tiempo-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Proceso estocástico](proceso-estocastico)
+- [Submartingala tiempo continuo](submartingala-tiempo-continuo)
 

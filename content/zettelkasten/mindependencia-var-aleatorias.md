@@ -31,7 +31,7 @@ tags:
 ![[mindependencia-var-aleatorias.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [mindependencia-sigma-algebras](./mindependencia-sigma-algebras.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Independencia de más de dos $\sigma$-álgebras](mindependencia-sigma-algebras)
+- [Variable aleatoria](var-aleatoria)
 

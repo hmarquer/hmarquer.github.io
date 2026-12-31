@@ -32,5 +32,5 @@ tags:
 ![[transformacion-mobius.pdf]]
 
 ## Referencias
-- [plano-complejo-extendido](./plano-complejo-extendido.md)
+- [Plano complejo extendido](plano-complejo-extendido)
 

@@ -20,7 +20,7 @@ tags:
 ![[teo-continuidad-levy.pdf]]
 
 ## Referencias
-- [convergencia-distribucion](./convergencia-distribucion.md)
-- [fn-caracteristica-var-aleatoria](./fn-caracteristica-var-aleatoria.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Convergencia en distribución](convergencia-distribucion)
+- [Función característica de una variable aleatoria](fn-caracteristica-var-aleatoria)
+- [Variable aleatoria](var-aleatoria)
 

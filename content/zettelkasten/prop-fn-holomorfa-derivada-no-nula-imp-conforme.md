@@ -22,9 +22,9 @@ tags:
 ![[prop-fn-holomorfa-derivada-no-nula-imp-conforme.pdf]]
 
 ## Referencias
-- [apl-conforme](./apl-conforme.md)
-- [dominio](./dominio.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Aplicación conforme](apl-conforme)
+- [Dominio](dominio)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

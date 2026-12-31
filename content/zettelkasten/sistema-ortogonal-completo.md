@@ -25,6 +25,6 @@ tags:
 ![[sistema-ortogonal-completo.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [sistema-ortogonal](./sistema-ortogonal.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Sistema ortogonal](sistema-ortogonal)
 

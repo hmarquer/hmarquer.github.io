@@ -28,13 +28,13 @@ tags:
 ![[lem-propiedades-cadena-markov.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
-- [esp-medible](./esp-medible.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-medible-acotada](./fn-medible-acotada.md)
-- [lem-carac-cadena-markov](./lem-carac-cadena-markov.md)
-- [lem-esperanza-condicionada-var-medible](./lem-esperanza-condicionada-var-medible.md)
-- [lem-norma-lp-esperanza-condicionada](./lem-norma-lp-esperanza-condicionada.md)
-- [nucleo-transicion](./nucleo-transicion.md)
-- [probabilidad-condicionada-sigma-algebra](./probabilidad-condicionada-sigma-algebra.md)
+- [Cadena de Markov](cadena-markov)
+- [Espacio medible](esp-medible)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función medible y acotada](fn-medible-acotada)
+- [Caracterización de una cadena de Markov](lem-carac-cadena-markov)
+- [Esperanza condicionada de una variable aleatoria medible](lem-esperanza-condicionada-var-medible)
+- [Lem norma lp esperanza condicionada](lem-norma-lp-esperanza-condicionada)
+- [Núcleo de transición](nucleo-transicion)
+- [Probabilidad condicionada a una $\sigma$-álgebra](probabilidad-condicionada-sigma-algebra)
 

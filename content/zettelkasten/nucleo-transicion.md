@@ -27,7 +27,7 @@ tags:
 ![[nucleo-transicion.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [fn-medible](./fn-medible.md)
-- [medida-probabilidad](./medida-probabilidad.md)
+- [Espacio medible](esp-medible)
+- [Función medible](fn-medible)
+- [Medida probabilidad](medida-probabilidad)
 

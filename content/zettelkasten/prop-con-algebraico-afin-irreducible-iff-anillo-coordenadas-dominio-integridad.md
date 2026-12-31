@@ -27,12 +27,12 @@ tags:
 ![[prop-con-algebraico-afin-irreducible-iff-anillo-coordenadas-dominio-integridad.pdf]]
 
 ## Referencias
-- [anillo-coordenadas-con-algebraico-afin](./anillo-coordenadas-con-algebraico-afin.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-algebraico-afin-irreducible](./con-algebraico-afin-irreducible.md)
-- [dominio-integridad](./dominio-integridad.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [ideal-primo](./ideal-primo.md)
-- [prop-con-algebraico-afin-irreducible-iff-ideal-primo](./prop-con-algebraico-afin-irreducible-iff-ideal-primo.md)
-- [prop-ideal-primo-iff-cociente-di-integridad](./prop-ideal-primo-iff-cociente-di-integridad.md)
+- [Anillo de coordenadas de un conjunto algebraico afín](anillo-coordenadas-con-algebraico-afin)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto algebraico afín irreducible](con-algebraico-afin-irreducible)
+- [Dominio integridad](dominio-integridad)
+- [Ideal de anulación](ideal-anulacion)
+- [Ideal primo](ideal-primo)
+- [Un conjunto algebraico afín es irreducible si y solo si su ideal de anulación es primo](prop-con-algebraico-afin-irreducible-iff-ideal-primo)
+- [Prop ideal primo iff cociente di integridad](prop-ideal-primo-iff-cociente-di-integridad)
 

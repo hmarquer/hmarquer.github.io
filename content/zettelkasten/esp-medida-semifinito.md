@@ -21,5 +21,5 @@ tags:
 ![[esp-medida-semifinito.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
+- [Espacio de medida](esp-medida)
 

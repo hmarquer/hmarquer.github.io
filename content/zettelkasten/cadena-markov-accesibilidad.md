@@ -20,5 +20,5 @@ tags:
 ![[cadena-markov-accesibilidad.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
+- [Cadena de Markov](cadena-markov)
 

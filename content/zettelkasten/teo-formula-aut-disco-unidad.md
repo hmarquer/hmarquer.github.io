@@ -29,10 +29,10 @@ tags:
 ![[teo-formula-aut-disco-unidad.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
-- [lem-schwarz](./lem-schwarz.md)
-- [transformacion-mobius](./transformacion-mobius.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
+- [Lema de Schwarz](lem-schwarz)
+- [Transformación de Möbius](transformacion-mobius)
 

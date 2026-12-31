@@ -18,6 +18,6 @@ backlinks:
 ![[fn-acotada.pdf]]
 
 ## Referencias
-- [con-acotado](./con-acotado.md)
-- [esp-metrico](./esp-metrico.md)
+- [Conjunto acotado](con-acotado)
+- [Espacio métrico](esp-metrico)
 

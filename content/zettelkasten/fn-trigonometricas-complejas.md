@@ -19,6 +19,6 @@ tags:
 ![[fn-trigonometricas-complejas.pdf]]
 
 ## Referencias
-- [fn-exp-compleja](./fn-exp-compleja.md)
-- [num-complejos](./num-complejos.md)
+- [Función exponencial compleja](fn-exp-compleja)
+- [Números complejos](num-complejos)
 

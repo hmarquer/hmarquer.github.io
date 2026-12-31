@@ -21,8 +21,8 @@ tags:
 ![[lem-convergencia-uniforme-compactos-subsubsucesiones.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [convergencia-uniforme-compactos](./convergencia-uniforme-compactos.md)
-- [lem-convergencia-uniforme-compactos-imp-continuidad](./lem-convergencia-uniforme-compactos-imp-continuidad.md)
-- [lem-convergencia-uniforme-compactos-imp-convergencia-sucesion](./lem-convergencia-uniforme-compactos-imp-convergencia-sucesion.md)
+- [Continuidad](continuidad)
+- [Convergencia Uniforme Compactos](convergencia-uniforme-compactos)
+- [Lem Convergencia Uniforme Compactos Imp Continuidad](lem-convergencia-uniforme-compactos-imp-continuidad)
+- [Lem convergencia uniforme compactos imp convergencia sucesion](lem-convergencia-uniforme-compactos-imp-convergencia-sucesion)
 

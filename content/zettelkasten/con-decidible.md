@@ -18,5 +18,5 @@ tags:
 ![[con-decidible.pdf]]
 
 ## Referencias
-- [fn-recursiva](./fn-recursiva.md)
+- [Función recursiva](fn-recursiva)
 

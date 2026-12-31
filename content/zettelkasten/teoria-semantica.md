@@ -31,7 +31,7 @@ tags:
 ![[teoria-semantica.pdf]]
 
 ## Referencias
-- [consecuencia-semantica](./consecuencia-semantica.md)
-- [enunciado](./enunciado.md)
-- [satisfacibilidad](./satisfacibilidad.md)
+- [Consecuencia semántica](consecuencia-semantica)
+- [Enunciado](enunciado)
+- [Satisfacibilidad](satisfacibilidad)
 

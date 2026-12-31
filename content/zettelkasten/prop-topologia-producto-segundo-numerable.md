@@ -15,6 +15,6 @@ references:
 ![[prop-topologia-producto-segundo-numerable.pdf]]
 
 ## Referencias
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
-- [topologia-producto](./topologia-producto.md)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
+- [Topología producto](topologia-producto)
 

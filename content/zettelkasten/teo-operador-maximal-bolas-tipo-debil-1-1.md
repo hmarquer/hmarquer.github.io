@@ -28,9 +28,9 @@ tags:
 ![[teo-operador-maximal-bolas-tipo-debil-1-1.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [fn-integrable](./fn-integrable.md)
-- [lem-cubrimiento-vitali](./lem-cubrimiento-vitali.md)
-- [norma-lp](./norma-lp.md)
-- [operador-tipo-debil](./operador-tipo-debil.md)
+- [Compacidad](compacidad)
+- [Función integrable](fn-integrable)
+- [Lema del cubrimiento de Vitali](lem-cubrimiento-vitali)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Operador tipo débil](operador-tipo-debil)
 

@@ -25,12 +25,12 @@ tags:
 ![[lem-reducto.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [reducto-expansion](./reducto-expansion.md)
-- [satisfaccion](./satisfaccion.md)
-- [termino](./termino.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Reducto expansion](reducto-expansion)
+- [Satisfacción](satisfaccion)
+- [Término](termino)
 

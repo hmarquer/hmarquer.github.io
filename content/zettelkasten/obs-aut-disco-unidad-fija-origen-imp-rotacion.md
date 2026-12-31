@@ -26,6 +26,6 @@ tags:
 ![[obs-aut-disco-unidad-fija-origen-imp-rotacion.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [teo-formula-aut-disco-unidad](./teo-formula-aut-disco-unidad.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Fórmula general de los automorfismos del disco unidad](teo-formula-aut-disco-unidad)
 

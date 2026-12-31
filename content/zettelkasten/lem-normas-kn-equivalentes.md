@@ -23,7 +23,7 @@ tags:
 ![[lem-normas-kn-equivalentes.pdf]]
 
 ## Referencias
-- [desigualdad-cauchy-schwarz](./desigualdad-cauchy-schwarz.md)
-- [norma](./norma.md)
-- [normas-equivalentes](./normas-equivalentes.md)
+- [Desigualdad cauchy schwarz](desigualdad-cauchy-schwarz)
+- [Norma](norma)
+- [Normas equivalentes](normas-equivalentes)
 

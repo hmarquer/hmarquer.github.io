@@ -22,7 +22,7 @@ tags:
 ![[lem-propiedades-equivalencia-semantica.pdf]]
 
 ## Referencias
-- [equivalencia-semantica](./equivalencia-semantica.md)
-- [formula](./formula.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Equivalencia semantica](equivalencia-semantica)
+- [Fórmula](formula)
+- [Relación de equivalencia](relacion-equivalencia)
 

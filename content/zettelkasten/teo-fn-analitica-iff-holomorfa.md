@@ -24,7 +24,7 @@ tags:
 ![[teo-fn-analitica-iff-holomorfa.pdf]]
 
 ## Referencias
-- [fn-analitica](./fn-analitica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-formula-integral-cauchy-disco](./teo-formula-integral-cauchy-disco.md)
+- [Función analítica](fn-analitica)
+- [Función holomorfa](fn-holomorfa)
+- [Fórmula integral de Cauchy para discos](teo-formula-integral-cauchy-disco)
 

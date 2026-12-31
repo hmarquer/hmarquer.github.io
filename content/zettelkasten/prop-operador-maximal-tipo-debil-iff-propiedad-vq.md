@@ -30,15 +30,15 @@ tags:
 ![[prop-operador-maximal-tipo-debil-iff-propiedad-vq.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [desigualdad-holder](./desigualdad-holder.md)
-- [esp-metrico](./esp-metrico.md)
-- [esp-separable](./esp-separable.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [lem-desigualdad-integral-norma-lp-debil](./lem-desigualdad-integral-norma-lp-debil.md)
-- [lem-seleccion-cordoba-fefferman](./lem-seleccion-cordoba-fefferman.md)
-- [medida-borel](./medida-borel.md)
-- [operador-maximal](./operador-maximal.md)
-- [operador-tipo-debil](./operador-tipo-debil.md)
-- [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Espacio métrico](esp-metrico)
+- [Espacio separable](esp-separable)
+- [Exponente conjugado](exponente-conjugado)
+- [Lem desigualdad integral norma lp debil](lem-desigualdad-integral-norma-lp-debil)
+- [Algoritmo de selección de Córdoba--Fefferman](lem-seleccion-cordoba-fefferman)
+- [Medida de Borel](medida-borel)
+- [Operador maximal](operador-maximal)
+- [Operador tipo débil](operador-tipo-debil)
+- [Propiedad cubridora $V_q$](propiedad-cubridora-vq)
 

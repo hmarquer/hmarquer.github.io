@@ -15,6 +15,6 @@ references:
 ![[serie-formal-potencias-derivada.pdf]]
 
 ## Referencias
-- [serie](./serie.md)
-- [serie-formal-potencias](./serie-formal-potencias.md)
+- [Serie (de sumas parciales)](serie)
+- [Serie formal de potencias](serie-formal-potencias)
 

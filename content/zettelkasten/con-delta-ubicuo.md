@@ -20,5 +20,5 @@ tags:
 ![[con-delta-ubicuo.pdf]]
 
 ## Referencias
-- [bola-cerrada](./bola-cerrada.md)
+- [Bola cerrada](bola-cerrada)
 

@@ -20,7 +20,7 @@ tags:
 ![[teo-equivalencia-medida-hausdorff-lebesgue.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [medida-exterior-lebesgue](./medida-exterior-lebesgue.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
+- [Bola abierta](bola-abierta)
+- [Medida exterior de Lebesgue](medida-exterior-lebesgue)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
 

@@ -25,6 +25,6 @@ tags:
 ![[esp-c0.pdf]]
 
 ## Referencias
-- [esp-lp-sucesiones](./esp-lp-sucesiones.md)
-- [esp-secuencial](./esp-secuencial.md)
+- [Espacio $\ell^p$](esp-lp-sucesiones)
+- [Espacio secuencial (de sucesiones)](esp-secuencial)
 

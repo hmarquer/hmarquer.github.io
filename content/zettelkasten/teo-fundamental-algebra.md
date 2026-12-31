@@ -21,8 +21,8 @@ tags:
 ![[teo-fundamental-algebra.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [cuerpo-algebraicamente-cerrado](./cuerpo-algebraicamente-cerrado.md)
-- [num-complejos](./num-complejos.md)
-- [teo-liouville](./teo-liouville.md)
+- [Cuerpo](cuerpo)
+- [Cuerpo algebraicamente cerrado](cuerpo-algebraicamente-cerrado)
+- [Números complejos](num-complejos)
+- [Teorema de Liouville](teo-liouville)
 

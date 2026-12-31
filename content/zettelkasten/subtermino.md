@@ -19,6 +19,6 @@ tags:
 ![[subtermino.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [termino](./termino.md)
+- [Aparición](aparicion)
+- [Término](termino)
 

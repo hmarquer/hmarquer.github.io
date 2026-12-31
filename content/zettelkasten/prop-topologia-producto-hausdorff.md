@@ -15,6 +15,6 @@ references:
 ![[prop-topologia-producto-hausdorff.pdf]]
 
 ## Referencias
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [topologia-producto](./topologia-producto.md)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Topología producto](topologia-producto)
 

@@ -21,6 +21,6 @@ tags:
 ![[apl-lineales-equivalentes.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [isomorfismo-esp-vec](./isomorfismo-esp-vec.md)
+- [Aplicación lineal](apl-lineal)
+- [Isomorfismo entre espacios vectoriales](isomorfismo-esp-vec)
 

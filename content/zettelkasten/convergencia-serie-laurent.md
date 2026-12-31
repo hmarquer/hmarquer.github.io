@@ -21,6 +21,6 @@ tags:
 ![[convergencia-serie-laurent.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [serie-laurent](./serie-laurent.md)
+- [Convergencia-serie](convergencia-serie)
+- [Serie de Laurent](serie-laurent)
 

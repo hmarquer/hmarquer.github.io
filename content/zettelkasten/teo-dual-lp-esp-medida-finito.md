@@ -27,14 +27,14 @@ tags:
 ![[teo-dual-lp-esp-medida-finito.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [esp-medida-finito](./esp-medida-finito.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [lem-carac-dual-norma-lp-fn-simple](./lem-carac-dual-norma-lp-fn-simple.md)
-- [lem-fn-lp-imp-operador-asociado-lq-dual](./lem-fn-lp-imp-operador-asociado-lq-dual.md)
-- [norma-lp](./norma-lp.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
-- [teo-radon-nikodym](./teo-radon-nikodym.md)
+- [Dual topológico](dual-topologico)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Espacio medida finito](esp-medida-finito)
+- [Exponente conjugado](exponente-conjugado)
+- [Lem carac dual norma lp fn simple](lem-carac-dual-norma-lp-fn-simple)
+- [Toda función $L^p$ induce un operador en el dual de $L^q$](lem-fn-lp-imp-operador-asociado-lq-dual)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
+- [Teorema de Radon-Nikodym](teo-radon-nikodym)
 

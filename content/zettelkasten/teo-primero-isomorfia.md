@@ -26,11 +26,11 @@ tags:
 ![[teo-primero-isomorfia.pdf]]
 
 ## Referencias
-- [anillo-cociente](./anillo-cociente.md)
-- [ejer-morfismo-anillos-inverso](./ejer-morfismo-anillos-inverso.md)
-- [ejer-nucleo-morfismo-imp-ideal](./ejer-nucleo-morfismo-imp-ideal.md)
-- [ideal](./ideal.md)
-- [isomorfismo-anillos](./isomorfismo-anillos.md)
-- [morfismo-anillos](./morfismo-anillos.md)
-- [teo-universal-anillo-cociente](./teo-universal-anillo-cociente.md)
+- [Anillo cociente](anillo-cociente)
+- [Inversa de un morfismo de anillos biyectivo](ejer-morfismo-anillos-inverso)
+- [El núcleo de un morfismo es un ideal](ejer-nucleo-morfismo-imp-ideal)
+- [Ideal](ideal)
+- [Isomorfismo anillos](isomorfismo-anillos)
+- [Morfismo de anillos](morfismo-anillos)
+- [Propiedad universal del anillo cociente](teo-universal-anillo-cociente)
 

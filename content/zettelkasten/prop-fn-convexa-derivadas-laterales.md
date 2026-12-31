@@ -25,9 +25,9 @@ tags:
 ![[prop-fn-convexa-derivadas-laterales.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [derivadas](./derivadas.md)
-- [derivadas-laterales](./derivadas-laterales.md)
-- [fn-convexa](./fn-convexa.md)
-- [prop-carac-fn-convexa](./prop-carac-fn-convexa.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [derivadas](derivadas)
+- [Derivadas laterales](derivadas-laterales)
+- [Función convexa](fn-convexa)
+- [Caracterizaciones de una función convexa](prop-carac-fn-convexa)
 

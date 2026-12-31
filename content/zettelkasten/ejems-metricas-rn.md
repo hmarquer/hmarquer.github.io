@@ -18,5 +18,5 @@ tags:
 ![[ejems-metricas-rn.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

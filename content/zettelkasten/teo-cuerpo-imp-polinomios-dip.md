@@ -23,8 +23,8 @@ tags:
 ![[teo-cuerpo-imp-polinomios-dip.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [cuerpo](./cuerpo.md)
-- [dominio-ideales-principales](./dominio-ideales-principales.md)
-- [ideal](./ideal.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Cuerpo](cuerpo)
+- [Dominio de ideales principales](dominio-ideales-principales)
+- [Ideal](ideal)
 

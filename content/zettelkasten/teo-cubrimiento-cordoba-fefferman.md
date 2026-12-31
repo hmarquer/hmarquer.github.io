@@ -26,9 +26,9 @@ tags:
 ![[teo-cubrimiento-cordoba-fefferman.pdf]]
 
 ## Referencias
-- [cor-truco-tercio-rectangulo-diadico](./cor-truco-tercio-rectangulo-diadico.md)
-- [lem-propiedad-p2-imp-secciones-sparseness](./lem-propiedad-p2-imp-secciones-sparseness.md)
-- [lem-seleccion-cordoba-fefferman-bilateral](./lem-seleccion-cordoba-fefferman-bilateral.md)
-- [lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d](./lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d.md)
-- [propiedad-escasez-bilateral-p2](./propiedad-escasez-bilateral-p2.md)
+- [Truco del tercio para un rectángulo diádico](cor-truco-tercio-rectangulo-diadico)
+- [Lem propiedad p2 imp secciones sparseness](lem-propiedad-p2-imp-secciones-sparseness)
+- [Lem seleccion cordoba fefferman bilateral](lem-seleccion-cordoba-fefferman-bilateral)
+- [Lem propiedad p1 imp cota integral exp solapamiento grado d](lem-sparseness-imp-cota-integral-exp-solapamiento-grado-d)
+- [Propiedad escasez bilateral p2](propiedad-escasez-bilateral-p2)
 

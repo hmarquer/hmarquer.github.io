@@ -16,7 +16,7 @@ references:
 ![[prop-continuidad-imp-continuidad-secuencial.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [continuidad-secuencial](./continuidad-secuencial.md)
-- [esp-topologico](./esp-topologico.md)
+- [Continuidad](continuidad)
+- [Continuidad secuencial](continuidad-secuencial)
+- [Espacio topológico](esp-topologico)
 

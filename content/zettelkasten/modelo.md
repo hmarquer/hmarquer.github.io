@@ -30,7 +30,7 @@ tags:
 ![[modelo.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [satisfaccion](./satisfaccion.md)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Satisfacción](satisfaccion)
 

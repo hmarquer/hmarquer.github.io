@@ -21,8 +21,8 @@ tags:
 ![[lem-carac-fn-recursiva-primitiva.pdf]]
 
 ## Referencias
-- [fn-recursiva-atomica](./fn-recursiva-atomica.md)
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
-- [num-naturales](./num-naturales.md)
-- [teo-recursion](./teo-recursion.md)
+- [Función recursiva atómica](fn-recursiva-atomica)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
+- [Números naturales](num-naturales)
+- [Teo Recursion](teo-recursion)
 

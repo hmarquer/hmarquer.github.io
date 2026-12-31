@@ -20,7 +20,7 @@ tags:
 ![[lem-apl-lineales-equivalentes-iff-mismo-rango.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [apl-lineales-equivalentes](./apl-lineales-equivalentes.md)
-- [rango](./rango.md)
+- [Aplicación lineal](apl-lineal)
+- [Aplicaciones lineales equivalentes](apl-lineales-equivalentes)
+- [Rango](rango)
 

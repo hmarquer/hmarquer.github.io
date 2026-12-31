@@ -23,10 +23,10 @@ tags:
 ![[teo-cauchy-goursat-rectangulo-singularidades.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [limite-fn](./limite-fn.md)
-- [prop-abs-integral-linea-compleja-leq-longitud](./prop-abs-integral-linea-compleja-leq-longitud.md)
-- [teo-cauchy-goursat-rectangulo](./teo-cauchy-goursat-rectangulo.md)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Límite de una función](limite-fn)
+- [Prop abs integral linea compleja leq longitud](prop-abs-integral-linea-compleja-leq-longitud)
+- [Teo cauchy goursat rectangulos](teo-cauchy-goursat-rectangulo)
 

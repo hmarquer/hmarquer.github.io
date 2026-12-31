@@ -22,7 +22,7 @@ tags:
 ![[lem-tiempos-parada-ordenados-imp-sigma-algebras-encajadas.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [sigma-algebra-tiempo-parada-continuo](./sigma-algebra-tiempo-parada-continuo.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Sigma algebra tiempo parada continuo](sigma-algebra-tiempo-parada-continuo)
+- [Tiempo parada continuo](tiempo-parada-continuo)
 

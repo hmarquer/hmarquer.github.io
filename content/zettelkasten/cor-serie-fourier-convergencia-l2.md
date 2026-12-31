@@ -20,7 +20,7 @@ tags:
 ![[cor-serie-fourier-convergencia-l2.pdf]]
 
 ## Referencias
-- [convergencia-lp](./convergencia-lp.md)
-- [esp-lp](./esp-lp.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
 

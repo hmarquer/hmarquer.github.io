@@ -25,6 +25,6 @@ tags:
 ![[formula-atomica.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [formula](./formula.md)
+- [Complejidad](complejidad)
+- [Fórmula](formula)
 

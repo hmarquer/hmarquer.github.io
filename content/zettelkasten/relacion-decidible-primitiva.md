@@ -20,5 +20,5 @@ tags:
 ![[relacion-decidible-primitiva.pdf]]
 
 ## Referencias
-- [con-decidible-primitivo](./con-decidible-primitivo.md)
+- [Conjunto decidible primitivo](con-decidible-primitivo)
 

@@ -23,6 +23,6 @@ tags:
 ![[seccion-local-apl-diferenciable.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [seccion-apl-diferenciable](./seccion-apl-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Sección de una aplicación diferenciable](seccion-apl-diferenciable)
 

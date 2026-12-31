@@ -21,6 +21,6 @@ tags:
 ![[teo-desigualdad-young-generalizada.pdf]]
 
 ## Referencias
-- [fn-young](./fn-young.md)
-- [transformada-legendre](./transformada-legendre.md)
+- [Fn young](fn-young)
+- [Transformada legendre](transformada-legendre)
 

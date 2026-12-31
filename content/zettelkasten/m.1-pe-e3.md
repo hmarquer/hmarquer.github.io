@@ -25,5 +25,5 @@ tags:
 ![[m.1-pe-e3.pdf]]
 
 ## Referencias
-- [lem-fn-integrable-iff-lim-colas-0](./lem-fn-integrable-iff-lim-colas-0.md)
+- [Lem fn integrable iff lim colas 0](lem-fn-integrable-iff-lim-colas-0)
 

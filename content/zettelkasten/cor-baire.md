@@ -26,10 +26,10 @@ tags:
 ![[cor-baire.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [con-primera-categoria](./con-primera-categoria.md)
-- [esp-metrico](./esp-metrico.md)
-- [prop-con-denso-iff-interior-comp-vacio](./prop-con-denso-iff-interior-comp-vacio.md)
-- [prop-con-denso-ninguna-parte-carac](./prop-con-denso-ninguna-parte-carac.md)
-- [teo-baire](./teo-baire.md)
+- [Completitud métrica](completitud-metrica)
+- [Conjunto de primera categoría](con-primera-categoria)
+- [Espacio métrico](esp-metrico)
+- [Equivalencia entre densidad y complemento con interior vacío](prop-con-denso-iff-interior-comp-vacio)
+- [Caracterización de conjunto denso en ninguna parte](prop-con-denso-ninguna-parte-carac)
+- [Teorema de Baire](teo-baire)
 

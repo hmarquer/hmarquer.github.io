@@ -21,6 +21,6 @@ tags:
 ![[norma-var-aleatoria.pdf]]
 
 ## Referencias
-- [momento-p](./momento-p.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Momento de orden $p$](momento-p)
+- [Variable aleatoria](var-aleatoria)
 

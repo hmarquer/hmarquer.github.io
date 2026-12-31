@@ -19,6 +19,6 @@ tags:
 ![[densidad-metrica-inducida.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-densidad-induce-metrica](./teo-densidad-induce-metrica.md)
+- [Función holomorfa](fn-holomorfa)
+- [Teo densidad induce metrica](teo-densidad-induce-metrica)
 

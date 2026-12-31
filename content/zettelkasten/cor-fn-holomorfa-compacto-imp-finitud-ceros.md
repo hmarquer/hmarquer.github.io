@@ -21,8 +21,8 @@ tags:
 ![[cor-fn-holomorfa-compacto-imp-finitud-ceros.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-ceros-aislados](./teo-ceros-aislados.md)
+- [Compacidad](compacidad)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Principio de los ceros aislados](teo-ceros-aislados)
 

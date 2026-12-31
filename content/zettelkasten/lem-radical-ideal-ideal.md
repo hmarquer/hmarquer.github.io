@@ -21,6 +21,6 @@ tags:
 ![[lem-radical-ideal-ideal.pdf]]
 
 ## Referencias
-- [ideal](./ideal.md)
-- [radical-ideal](./radical-ideal.md)
+- [Ideal](ideal)
+- [Radical de un ideal](radical-ideal)
 

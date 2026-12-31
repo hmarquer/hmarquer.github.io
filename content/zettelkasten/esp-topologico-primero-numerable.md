@@ -18,7 +18,7 @@ backlinks:
 ![[esp-topologico-primero-numerable.pdf]]
 
 ## Referencias
-- [base-entornos-topologia](./base-entornos-topologia.md)
-- [entorno](./entorno.md)
-- [esp-topologico](./esp-topologico.md)
+- [Base de entornos de una topología](base-entornos-topologia)
+- [Entorno](entorno)
+- [Espacio topológico](esp-topologico)
 

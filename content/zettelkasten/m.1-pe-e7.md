@@ -31,16 +31,16 @@ tags:
 ![[m.1-pe-e7.pdf]]
 
 ## Referencias
-- [clase-doob](./clase-doob.md)
-- [clase-doob-local](./clase-doob-local.md)
-- [integrabilidad-uniforme](./integrabilidad-uniforme.md)
-- [lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable](./lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable.md)
-- [lem-fatou](./lem-fatou.md)
-- [martingala-tiempo-continuo](./martingala-tiempo-continuo.md)
-- [submartingala-tiempo-continuo](./submartingala-tiempo-continuo.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
-- [teo-convergencia-martingalas-tiempo-continuo](./teo-convergencia-martingalas-tiempo-continuo.md)
-- [teo-integrabilidad-uniforme-iff-convergencia-l1](./teo-integrabilidad-uniforme-iff-convergencia-l1.md)
-- [teo-parada-opcional-tiempo-continuo](./teo-parada-opcional-tiempo-continuo.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
+- [Clase doob](clase-doob)
+- [Clase doob local](clase-doob-local)
+- [Integrabilidad uniforme](integrabilidad-uniforme)
+- [Lem esperanzas condicionadas var l1 imp uniformemente integrable](lem-esperanzas-condicionadas-var-l1-imp-uniformemente-integrable)
+- [Lema de Fatou](lem-fatou)
+- [Martingala tiempo continuo](martingala-tiempo-continuo)
+- [Submartingala tiempo continuo](submartingala-tiempo-continuo)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
+- [Teo convergencia martingalas tiempo continuo](teo-convergencia-martingalas-tiempo-continuo)
+- [Teo integrabilidad uniforme iff convergencia l1](teo-integrabilidad-uniforme-iff-convergencia-l1)
+- [Teo parada opcional tiempo continuo](teo-parada-opcional-tiempo-continuo)
+- [Tiempo parada continuo](tiempo-parada-continuo)
 

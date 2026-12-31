@@ -21,6 +21,6 @@ tags:
 ![[prop-base-topologia.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [esp-topologico](./esp-topologico.md)
+- [Base de una topología](base-topologia)
+- [Espacio topológico](esp-topologico)
 

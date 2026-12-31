@@ -20,7 +20,7 @@ tags:
 ![[cor-min-fn-armonica.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-armonica](./fn-armonica.md)
-- [teo-max-fn-armonica](./teo-max-fn-armonica.md)
+- [Dominio](dominio)
+- [Función armónica](fn-armonica)
+- [Teo max fn armonica](teo-max-fn-armonica)
 

@@ -17,8 +17,8 @@ references:
 ![[lem-carac-densidad-esp-metrizable.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [con-denso](./con-denso.md)
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-metrizable](./esp-topologico-metrizable.md)
+- [Bola abierta](bola-abierta)
+- [Conjunto denso](con-denso)
+- [Espacio topológico](esp-topologico)
+- [Espacio topológico metrizable](esp-topologico-metrizable)
 

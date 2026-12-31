@@ -19,6 +19,6 @@ tags:
 ![[codificacion-recursiva-primitiva.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
+- [Estructura](estructura)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
 

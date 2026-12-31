@@ -18,6 +18,6 @@ backlinks:
 ![[con-totalmente-acotado.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [esp-metrico](./esp-metrico.md)
+- [Bola abierta](bola-abierta)
+- [Espacio métrico](esp-metrico)
 

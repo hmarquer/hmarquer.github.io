@@ -21,8 +21,8 @@ tags:
 ![[teo-separacion-estricta-convexos-cerrado-compacto.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [con-convexo](./con-convexo.md)
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
+- [Compacidad](compacidad)
+- [Conjunto convexo](con-convexo)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
 

@@ -21,6 +21,6 @@ tags:
 ![[lem-cerrado-debil-imp-cerrado-fuerte.pdf]]
 
 ## Referencias
-- [norma](./norma.md)
-- [topologia-debil](./topologia-debil.md)
+- [Norma](norma)
+- [Topología débil](topologia-debil)
 

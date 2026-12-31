@@ -23,5 +23,5 @@ backlinks:
 ![[fn-derivable.pdf]]
 
 ## Referencias
-- [limite-fn](./limite-fn.md)
+- [Límite de una función](limite-fn)
 

@@ -28,7 +28,7 @@ tags:
 ![[isomorfismo-estructuras.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [morfismo-estructuras](./morfismo-estructuras.md)
+- [Estructura](estructura)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Morfismo estructuras](morfismo-estructuras)
 

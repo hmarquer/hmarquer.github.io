@@ -17,5 +17,5 @@ backlinks:
 ![[clase-equivalencia.pdf]]
 
 ## Referencias
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Relación de equivalencia](relacion-equivalencia)
 

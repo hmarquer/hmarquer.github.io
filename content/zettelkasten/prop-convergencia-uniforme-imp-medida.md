@@ -19,6 +19,6 @@ tags:
 ![[prop-convergencia-uniforme-imp-medida.pdf]]
 
 ## Referencias
-- [convergencia-medida](./convergencia-medida.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
+- [Convergencia medida](convergencia-medida)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
 

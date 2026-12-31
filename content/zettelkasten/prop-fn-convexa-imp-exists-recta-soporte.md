@@ -25,10 +25,10 @@ tags:
 ![[prop-fn-convexa-imp-exists-recta-soporte.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [derivadas-laterales](./derivadas-laterales.md)
-- [fn-convexa](./fn-convexa.md)
-- [prop-carac-fn-convexa](./prop-carac-fn-convexa.md)
-- [prop-fn-convexa-derivadas-laterales](./prop-fn-convexa-derivadas-laterales.md)
-- [recta-soporte-fn](./recta-soporte-fn.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Derivadas laterales](derivadas-laterales)
+- [Función convexa](fn-convexa)
+- [Caracterizaciones de una función convexa](prop-carac-fn-convexa)
+- [Prop fn convexa derivadas laterales](prop-fn-convexa-derivadas-laterales)
+- [Recta soporte fn](recta-soporte-fn)
 

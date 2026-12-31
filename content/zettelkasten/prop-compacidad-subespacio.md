@@ -21,8 +21,8 @@ tags:
 ![[prop-compacidad-subespacio.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [cubrimiento](./cubrimiento.md)
-- [esp-topologico](./esp-topologico.md)
-- [topologia-subespacio](./topologia-subespacio.md)
+- [Compacidad](compacidad)
+- [Cubrimiento](cubrimiento)
+- [Espacio topológico](esp-topologico)
+- [Topología del subespacio](topologia-subespacio)
 

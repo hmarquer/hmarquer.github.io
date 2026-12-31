@@ -23,6 +23,6 @@ tags:
 ![[desigualdad-bessel.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Sistema ortonormal](sistema-ortonormal)
 

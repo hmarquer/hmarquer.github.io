@@ -22,7 +22,7 @@ tags:
 ![[teo-unicidad-descomposicion-con-algebraico-afin-irreducibles.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-algebraico-afin-irreducible](./con-algebraico-afin-irreducible.md)
-- [teo-descomposicion-con-algebraico-afin-irreducibles](./teo-descomposicion-con-algebraico-afin-irreducibles.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Conjunto algebraico afín irreducible](con-algebraico-afin-irreducible)
+- [Teorema de descomposición de un conjunto algebraico afín en irreducibles](teo-descomposicion-con-algebraico-afin-irreducibles)
 

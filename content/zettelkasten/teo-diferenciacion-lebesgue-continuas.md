@@ -21,6 +21,6 @@ tags:
 ![[teo-diferenciacion-lebesgue-continuas.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [convergencia](./convergencia.md)
+- [Continuidad](continuidad)
+- [Convergencia](convergencia)
 

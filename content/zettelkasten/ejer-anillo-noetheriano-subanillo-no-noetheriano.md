@@ -22,9 +22,9 @@ tags:
 ![[ejer-anillo-noetheriano-subanillo-no-noetheriano.pdf]]
 
 ## Referencias
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [dominio-integridad](./dominio-integridad.md)
-- [prop-carac-anillo-noetheriano](./prop-carac-anillo-noetheriano.md)
-- [prop-cuerpo-fracciones-racionales](./prop-cuerpo-fracciones-racionales.md)
-- [subanillo](./subanillo.md)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Dominio integridad](dominio-integridad)
+- [Caracterización de un anillo noetheriano](prop-carac-anillo-noetheriano)
+- [Prop cuerpo fracciones racionales](prop-cuerpo-fracciones-racionales)
+- [Subanillo](subanillo)
 

@@ -22,5 +22,5 @@ tags:
 ![[operador-hardy-littlewood.pdf]]
 
 ## Referencias
-- [fn-integrable-localmente](./fn-integrable-localmente.md)
+- [Función integrable localmente](fn-integrable-localmente)
 

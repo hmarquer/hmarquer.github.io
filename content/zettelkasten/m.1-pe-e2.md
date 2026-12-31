@@ -33,6 +33,6 @@ tags:
 ![[m.1-pe-e2.pdf]]
 
 ## Referencias
-- [teo-convergencia-martingalas](./teo-convergencia-martingalas.md)
-- [teo-ley-esperanza-total-var-no-negativa](./teo-ley-esperanza-total-var-no-negativa.md)
+- [Teorema de convergencia de martingalas](teo-convergencia-martingalas)
+- [teo-ley-esperanza-total-var-no-negativa](teo-ley-esperanza-total-var-no-negativa)
 

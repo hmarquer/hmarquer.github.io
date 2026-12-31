@@ -20,7 +20,7 @@ tags:
 ![[desigualdad-maximal-kolmogorov.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [var-aleatoria-centrada](./var-aleatoria-centrada.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [Var-aleatoria-centrada](var-aleatoria-centrada)
 

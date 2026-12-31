@@ -2,8 +2,8 @@
 title: 'Cor operador maximal bolas tipo fuerte'
 filename: 'cor-operador-maximal-bolas-tipo-fuerte'
 created: '2026-11-18T10:50:35.353294907+00:00'
-last_edit_date: '2026-11-20T17:05:07.027531515+00:00'
-last_build_date_pdf: '2026-11-30T19:21:31.686231009+00:00'
+last_edit_date: '2026-12-31T12:56:07.901550944+00:00'
+last_build_date_pdf: '2026-12-31T12:56:15.295456222+00:00'
 labels:
   - cor:operador-maximal-bolas-tipo-fuerte
 references:
@@ -28,12 +28,12 @@ tags:
 ![[cor-operador-maximal-bolas-tipo-fuerte.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [lem-cubrimiento-vitali](./lem-cubrimiento-vitali.md)
-- [lem-norma-lp-integral-fn-distribucion](./lem-norma-lp-integral-fn-distribucion.md)
-- [operador-maximal](./operador-maximal.md)
-- [operador-tipo-debil](./operador-tipo-debil.md)
-- [operador-tipo-fuerte](./operador-tipo-fuerte.md)
-- [teo-interpolacion-marcinkiewicz](./teo-interpolacion-marcinkiewicz.md)
-- [teo-operador-maximal-bolas-tipo-debil-1-1](./teo-operador-maximal-bolas-tipo-debil-1-1.md)
+- [Bola abierta](bola-abierta)
+- [Lema del cubrimiento de Vitali](lem-cubrimiento-vitali)
+- [Lem norma lp integral fn distribucion](lem-norma-lp-integral-fn-distribucion)
+- [Operador maximal](operador-maximal)
+- [Operador tipo débil](operador-tipo-debil)
+- [Operador tipo fuerte](operador-tipo-fuerte)
+- [Teorema de interpolación de Marcinkiewicz](teo-interpolacion-marcinkiewicz)
+- [Teo operador maximal bolas tipo debil 1 1](teo-operador-maximal-bolas-tipo-debil-1-1)
 

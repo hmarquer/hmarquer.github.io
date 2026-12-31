@@ -23,8 +23,8 @@ tags:
 ![[lem-propiedad-p2-imp-secciones-sparseness.pdf]]
 
 ## Referencias
-- [prop-propiedad-p1-imp-sparseness](./prop-propiedad-p1-imp-sparseness.md)
-- [propiedad-escasez-bilateral-p2](./propiedad-escasez-bilateral-p2.md)
-- [rectangulo-coordenado](./rectangulo-coordenado.md)
-- [sparseness](./sparseness.md)
+- [Prop propiedad p1 imp sparseness](prop-propiedad-p1-imp-sparseness)
+- [Propiedad escasez bilateral p2](propiedad-escasez-bilateral-p2)
+- [$d$-prisma coordenado](rectangulo-coordenado)
+- [Sparsness](sparseness)
 

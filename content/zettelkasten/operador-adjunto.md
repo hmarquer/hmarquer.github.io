@@ -26,7 +26,7 @@ tags:
 ![[operador-adjunto.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [norma](./norma.md)
+- [Dual topológico](dual-topologico)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Norma](norma)
 

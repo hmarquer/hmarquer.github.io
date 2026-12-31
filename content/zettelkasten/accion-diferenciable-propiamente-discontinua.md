@@ -19,6 +19,6 @@ tags:
 ![[accion-diferenciable-propiamente-discontinua.pdf]]
 
 ## Referencias
-- [accion-diferenciable](./accion-diferenciable.md)
-- [orbita-accion-grupo](./orbita-accion-grupo.md)
+- [Acción diferenciable](accion-diferenciable)
+- [órbita de una acción de grupo](orbita-accion-grupo)
 

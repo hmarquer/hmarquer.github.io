@@ -24,9 +24,9 @@ tags:
 ![[lem-transformada-fourier-convolucion.pdf]]
 
 ## Referencias
-- [desigualdad-young-convolucion](./desigualdad-young-convolucion.md)
-- [esp-lp](./esp-lp.md)
-- [fn-integrable](./fn-integrable.md)
-- [teo-fubini](./teo-fubini.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
+- [Desigualdad de Young para convoluciones](desigualdad-young-convolucion)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Función integrable](fn-integrable)
+- [Teorema de Fubini](teo-fubini)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
 

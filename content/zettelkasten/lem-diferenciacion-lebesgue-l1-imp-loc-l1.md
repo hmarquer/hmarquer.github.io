@@ -21,6 +21,6 @@ tags:
 ![[lem-diferenciacion-lebesgue-l1-imp-loc-l1.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [fn-integrable-localmente](./fn-integrable-localmente.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Función integrable localmente](fn-integrable-localmente)
 

@@ -28,7 +28,7 @@ tags:
 ![[producto-finito-blaschke.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [teo-formula-aut-disco-unidad](./teo-formula-aut-disco-unidad.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Fórmula general de los automorfismos del disco unidad](teo-formula-aut-disco-unidad)
 

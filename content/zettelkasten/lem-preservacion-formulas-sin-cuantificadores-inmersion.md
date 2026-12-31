@@ -29,14 +29,14 @@ tags:
 ![[lem-preservacion-formulas-sin-cuantificadores-inmersion.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [formula-atomica](./formula-atomica.md)
-- [formula-sin-cuantificadores](./formula-sin-cuantificadores.md)
-- [inmersion-estructuras](./inmersion-estructuras.md)
-- [lem-morfismo-interpretacion-terminos](./lem-morfismo-interpretacion-terminos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [satisfaccion](./satisfaccion.md)
+- [Complejidad](complejidad)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Fórmula atómica](formula-atomica)
+- [Fórmula sin cuantificadores](formula-sin-cuantificadores)
+- [Inmersión de estructuras](inmersion-estructuras)
+- [Lema de interpretación de términos a través de morfismos de estructuras](lem-morfismo-interpretacion-terminos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Satisfacción](satisfaccion)
 

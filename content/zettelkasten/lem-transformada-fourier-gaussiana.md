@@ -21,6 +21,6 @@ tags:
 ![[lem-transformada-fourier-gaussiana.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
 

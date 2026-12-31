@@ -20,7 +20,7 @@ tags:
 ![[prop-schwartz-imp-lp.pdf]]
 
 ## Referencias
-- [clase-schwart-r](./clase-schwart-r.md)
-- [esp-lp](./esp-lp.md)
-- [esp-vectorial](./esp-vectorial.md)
+- [Clase schwartz](clase-schwart-r)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio vectorial](esp-vectorial)
 

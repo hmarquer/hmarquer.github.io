@@ -20,6 +20,6 @@ tags:
 ![[lem-escalera-diablo-holder.pdf]]
 
 ## Referencias
-- [escalera-diablo](./escalera-diablo.md)
-- [fn-gamma-holder](./fn-gamma-holder.md)
+- [La escalera del diablo](escalera-diablo)
+- [Función $\gamma$-Hölder](fn-gamma-holder)
 

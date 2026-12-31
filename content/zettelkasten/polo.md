@@ -26,5 +26,5 @@ tags:
 ![[polo.pdf]]
 
 ## Referencias
-- [singularidad-aislada](./singularidad-aislada.md)
+- [Singularidad aislada](singularidad-aislada)
 

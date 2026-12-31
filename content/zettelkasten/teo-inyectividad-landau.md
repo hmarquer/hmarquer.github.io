@@ -19,6 +19,6 @@ tags:
 ![[teo-inyectividad-landau.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Bola abierta](bola-abierta)
+- [Función holomorfa](fn-holomorfa)
 

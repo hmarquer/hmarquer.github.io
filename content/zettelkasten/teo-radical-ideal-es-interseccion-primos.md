@@ -25,12 +25,12 @@ tags:
 ![[teo-radical-ideal-es-interseccion-primos.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [cadena](./cadena.md)
-- [ejer-union-ideales-encajados](./ejer-union-ideales-encajados.md)
-- [ideal](./ideal.md)
-- [ideal-primo](./ideal-primo.md)
-- [lem-ideal-primo-imp-radical](./lem-ideal-primo-imp-radical.md)
-- [lem-zorn](./lem-zorn.md)
-- [radical-ideal](./radical-ideal.md)
+- [Anillo](anillo)
+- [Cadena](cadena)
+- [La unión de ideales encajados es un ideal](ejer-union-ideales-encajados)
+- [Ideal](ideal)
+- [Ideal primo](ideal-primo)
+- [Todo ideal primo es radical](lem-ideal-primo-imp-radical)
+- [Lema de Zorn](lem-zorn)
+- [Radical de un ideal](radical-ideal)
 

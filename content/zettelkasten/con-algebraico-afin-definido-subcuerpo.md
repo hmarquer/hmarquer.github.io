@@ -27,10 +27,10 @@ tags:
 ![[con-algebraico-afin-definido-subcuerpo.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [cuerpo](./cuerpo.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [ideal-generado](./ideal-generado.md)
-- [subcuerpo](./subcuerpo.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Cuerpo](cuerpo)
+- [Ideal de anulación](ideal-anulacion)
+- [Ideal generado](ideal-generado)
+- [Subcuerpo](subcuerpo)
 

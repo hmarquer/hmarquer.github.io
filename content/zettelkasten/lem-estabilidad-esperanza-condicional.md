@@ -23,10 +23,10 @@ tags:
 ![[lem-estabilidad-esperanza-condicional.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [lem-esperanza-condicionada-var-medible](./lem-esperanza-condicionada-var-medible.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Esperanza condicionada de una variable aleatoria medible](lem-esperanza-condicionada-var-medible)
+- [$\sigma$-álgebra](sigma-algebra)
 

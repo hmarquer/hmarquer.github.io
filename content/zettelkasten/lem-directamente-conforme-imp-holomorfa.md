@@ -21,8 +21,8 @@ tags:
 ![[lem-directamente-conforme-imp-holomorfa.pdf]]
 
 ## Referencias
-- [apl-conforme](./apl-conforme.md)
-- [fn-diferenciable](./fn-diferenciable.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Aplicación conforme](apl-conforme)
+- [Función diferenciable](fn-diferenciable)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

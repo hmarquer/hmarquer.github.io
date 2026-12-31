@@ -22,7 +22,7 @@ tags:
 ![[curva-jordan.pdf]]
 
 ## Referencias
-- [curva-cerrada](./curva-cerrada.md)
-- [curva-simple](./curva-simple.md)
-- [curva-topologica](./curva-topologica.md)
+- [Curva cerrada](curva-cerrada)
+- [Curva simple](curva-simple)
+- [Curva topológica](curva-topologica)
 

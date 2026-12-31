@@ -23,6 +23,6 @@ tags:
 ![[lem-cuerpo-imp-di.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [dominio-integridad](./dominio-integridad.md)
+- [Cuerpo](cuerpo)
+- [Dominio integridad](dominio-integridad)
 

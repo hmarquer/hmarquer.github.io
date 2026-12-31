@@ -22,7 +22,7 @@ tags:
 ![[cor-base-hilbert-n-var.pdf]]
 
 ## Referencias
-- [anillo-noetheriano](./anillo-noetheriano.md)
-- [anillo-polinomios](./anillo-polinomios.md)
-- [teo-base-hilbert](./teo-base-hilbert.md)
+- [Anillo noetheriano](anillo-noetheriano)
+- [Anillo polinomios](anillo-polinomios)
+- [Teorema de la base de Hilbert](teo-base-hilbert)
 

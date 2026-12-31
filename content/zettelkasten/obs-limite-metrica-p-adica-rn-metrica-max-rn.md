@@ -19,6 +19,6 @@ tags:
 ![[obs-limite-metrica-p-adica-rn-metrica-max-rn.pdf]]
 
 ## Referencias
-- [ejem-metrica-max-rn](./ejem-metrica-max-rn.md)
-- [ejem-metrica-p-adica-rn](./ejem-metrica-p-adica-rn.md)
+- [Métrica del máximo en $\R^n$](ejem-metrica-max-rn)
+- [Ejem Metrica P Adica Rn](ejem-metrica-p-adica-rn)
 

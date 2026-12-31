@@ -20,7 +20,7 @@ tags:
 ![[convergencia-lp-imp-probabilidad.pdf]]
 
 ## Referencias
-- [convergencia-lp](./convergencia-lp.md)
-- [convergencia-probabilidad](./convergencia-probabilidad.md)
-- [desigualdad-chebyshev](./desigualdad-chebyshev.md)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Convergencia en probabilidad](convergencia-probabilidad)
+- [Desigualdad de Chebyshev](desigualdad-chebyshev)
 

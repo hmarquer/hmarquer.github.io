@@ -30,7 +30,7 @@ tags:
 ![[prop-sigma-algebra-caratheodory.pdf]]
 
 ## Referencias
-- [con-caratheodory-medible](./con-caratheodory-medible.md)
-- [medida-exterior](./medida-exterior.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Conjunto medible](con-caratheodory-medible)
+- [Medida exterior](medida-exterior)
+- [$\sigma$-álgebra](sigma-algebra)
 

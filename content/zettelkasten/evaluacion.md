@@ -46,8 +46,8 @@ tags:
 ![[evaluacion.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [variables](./variables.md)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Variables](variables)
 

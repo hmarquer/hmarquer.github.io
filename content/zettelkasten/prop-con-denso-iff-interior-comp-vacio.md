@@ -22,7 +22,7 @@ tags:
 ![[prop-con-denso-iff-interior-comp-vacio.pdf]]
 
 ## Referencias
-- [con-denso](./con-denso.md)
-- [esp-topologico](./esp-topologico.md)
-- [prop-con-denso](./prop-con-denso.md)
+- [Conjunto denso](con-denso)
+- [Espacio topológico](esp-topologico)
+- [Caracterización de un conjunto denso](prop-con-denso)
 

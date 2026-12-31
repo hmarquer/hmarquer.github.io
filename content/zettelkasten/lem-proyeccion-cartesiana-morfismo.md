@@ -20,7 +20,7 @@ tags:
 ![[lem-proyeccion-cartesiana-morfismo.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [estructura-producto](./estructura-producto.md)
-- [morfismo-estructuras](./morfismo-estructuras.md)
+- [Estructura](estructura)
+- [Estructura producto](estructura-producto)
+- [Morfismo estructuras](morfismo-estructuras)
 

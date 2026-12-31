@@ -17,6 +17,6 @@ backlinks:
 ![[monomio.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [anillo-polinomios](./anillo-polinomios.md)
+- [Anillo](anillo)
+- [Anillo polinomios](anillo-polinomios)
 

@@ -23,6 +23,6 @@ tags:
 ![[elemento-algebraico-sobre-anillo.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [extension-anillos](./extension-anillos.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Extensión de anillos](extension-anillos)
 

@@ -84,7 +84,6 @@ backlinks:
   - teo-dual-lp
   - teo-dual-lp-esp-medida-finito
   - teo-esp-lp-banach
-  - teo-fn-continua-soporte-compacto-denso-lp
   - teo-fn-suave-soporte-compacto-denso-lp
   - teo-hardy-littlewood
   - teo-inclusion-lp-lp-debil
@@ -114,7 +113,7 @@ tags:
 ![[esp-lp.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

@@ -23,8 +23,8 @@ tags:
 ![[fn-densidad.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [fn-integrable](./fn-integrable.md)
-- [medida-lebesgue](./medida-lebesgue.md)
-- [var-aleatoria-absolutamente-continua](./var-aleatoria-absolutamente-continua.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Función integrable](fn-integrable)
+- [Medida de Lebesgue](medida-lebesgue)
+- [Var aleatoria absolutamente continua](var-aleatoria-absolutamente-continua)
 

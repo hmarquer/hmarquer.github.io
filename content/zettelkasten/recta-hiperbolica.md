@@ -22,6 +22,6 @@ tags:
 ![[recta-hiperbolica.pdf]]
 
 ## Referencias
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [transformacion-mobius-circunferencias-generalizadas](./transformacion-mobius-circunferencias-generalizadas.md)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Toda transformación de Möbius manda circunferencias generalizadas a circunferencias generalizadas](transformacion-mobius-circunferencias-generalizadas)
 

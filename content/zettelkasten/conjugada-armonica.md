@@ -23,8 +23,8 @@ tags:
 ![[conjugada-armonica.pdf]]
 
 ## Referencias
-- [fn-armonica](./fn-armonica.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Función armónica](fn-armonica)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

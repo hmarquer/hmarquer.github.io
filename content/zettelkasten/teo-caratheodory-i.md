@@ -27,10 +27,10 @@ tags:
 ![[teo-caratheodory-i.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [esp-medida-completo](./esp-medida-completo.md)
-- [medida](./medida.md)
-- [medida-exterior](./medida-exterior.md)
-- [prop-sigma-algebra-caratheodory](./prop-sigma-algebra-caratheodory.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio medible](esp-medible)
+- [Espacio de medida completo](esp-medida-completo)
+- [Medida](medida)
+- [Medida exterior](medida-exterior)
+- [Prop sigma algebra caratheodory](prop-sigma-algebra-caratheodory)
+- [$\sigma$-álgebra](sigma-algebra)
 

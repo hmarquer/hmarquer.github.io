@@ -22,6 +22,6 @@ tags:
 ![[cor-biyeccion-nk-n-recursiva-primitiva.pdf]]
 
 ## Referencias
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
-- [lem-emparejamiento-cantor-recursiva-primitiva](./lem-emparejamiento-cantor-recursiva-primitiva.md)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
+- [La función de emparejamiento de Cantor es recursiva primitiva](lem-emparejamiento-cantor-recursiva-primitiva)
 

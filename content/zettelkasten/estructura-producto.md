@@ -22,6 +22,6 @@ tags:
 ![[estructura-producto.pdf]]
 
 ## Referencias
-- [constante](./constante.md)
-- [estructura](./estructura.md)
+- [Constante](constante)
+- [Estructura](estructura)
 

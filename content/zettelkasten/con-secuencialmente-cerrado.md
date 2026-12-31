@@ -18,6 +18,6 @@ backlinks:
 ![[con-secuencialmente-cerrado.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-topologico](./esp-topologico.md)
+- [Convergencia](convergencia)
+- [Espacio topológico](esp-topologico)
 

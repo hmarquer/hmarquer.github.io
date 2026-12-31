@@ -19,6 +19,6 @@ tags:
 ![[metrica-cordal.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
-- [plano-complejo-extendido](./plano-complejo-extendido.md)
+- [Métrica](metrica)
+- [Plano complejo extendido](plano-complejo-extendido)
 

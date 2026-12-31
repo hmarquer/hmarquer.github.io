@@ -28,8 +28,8 @@ tags:
 ![[esp-lp-sucesiones.pdf]]
 
 ## Referencias
-- [esp-conteo](./esp-conteo.md)
-- [esp-lp](./esp-lp.md)
-- [esp-secuencial](./esp-secuencial.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio conteo](esp-conteo)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio secuencial (de sucesiones)](esp-secuencial)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

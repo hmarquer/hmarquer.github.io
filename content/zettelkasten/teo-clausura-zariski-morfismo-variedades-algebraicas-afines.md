@@ -27,9 +27,9 @@ tags:
 ![[teo-clausura-zariski-morfismo-variedades-algebraicas-afines.pdf]]
 
 ## Referencias
-- [clausura-zariski](./clausura-zariski.md)
-- [con-ceros-polinomios-esp-afin](./con-ceros-polinomios-esp-afin.md)
-- [lem-clausura-zariski-con-ceros-ideal-anulacion](./lem-clausura-zariski-con-ceros-ideal-anulacion.md)
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
-- [morfismo-inducido-variedades-algebraicas-afines](./morfismo-inducido-variedades-algebraicas-afines.md)
+- [Clausura de Zariski](clausura-zariski)
+- [Conjunto de ceros comunes de una familia de polinomios en el espacio afín](con-ceros-polinomios-esp-afin)
+- [La clausura de Zariski es el conjunto de ceros del ideal de anulación](lem-clausura-zariski-con-ceros-ideal-anulacion)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
+- [Morfismo de $K$-álgebras inducido por un morfismo de variedades algebraicas afines](morfismo-inducido-variedades-algebraicas-afines)
 

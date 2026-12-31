@@ -22,7 +22,7 @@ tags:
 ![[fn-recursiva.pdf]]
 
 ## Referencias
-- [fn-extendida-aridad-finita-naturales](./fn-extendida-aridad-finita-naturales.md)
-- [fn-recursiva-atomica](./fn-recursiva-atomica.md)
-- [teo-recursion](./teo-recursion.md)
+- [Función extendida de aridad finita en los naturales](fn-extendida-aridad-finita-naturales)
+- [Función recursiva atómica](fn-recursiva-atomica)
+- [Teo Recursion](teo-recursion)
 

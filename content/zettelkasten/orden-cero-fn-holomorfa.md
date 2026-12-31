@@ -25,6 +25,6 @@ tags:
 ![[orden-cero-fn-holomorfa.pdf]]
 
 ## Referencias
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
 

@@ -37,8 +37,8 @@ tags:
 ![[convergencia-serie.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [serie](./serie.md)
+- [Convergencia](convergencia)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [Serie (de sumas parciales)](serie)
 

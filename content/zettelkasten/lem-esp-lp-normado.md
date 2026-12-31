@@ -31,10 +31,10 @@ tags:
 ![[lem-esp-lp-normado.pdf]]
 
 ## Referencias
-- [desigualdad-minkowski](./desigualdad-minkowski.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [lem-esp-lp-vectorial](./lem-esp-lp-vectorial.md)
-- [norma](./norma.md)
-- [norma-lp](./norma-lp.md)
+- [Desigualdad de Minkowski](desigualdad-minkowski)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Todo espacio $\mathcal{L}^p$ es un espacio vectorial](lem-esp-lp-vectorial)
+- [Norma](norma)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

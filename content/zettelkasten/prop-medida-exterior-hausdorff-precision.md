@@ -27,7 +27,7 @@ tags:
 ![[prop-medida-exterior-hausdorff-precision.pdf]]
 
 ## Referencias
-- [diametro-con](./diametro-con.md)
-- [medida-exterior](./medida-exterior.md)
-- [relacion-orden](./relacion-orden.md)
+- [Diámetro de un conjunto](diametro-con)
+- [Medida exterior](medida-exterior)
+- [Relación de orden](relacion-orden)
 

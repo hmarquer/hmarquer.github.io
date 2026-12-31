@@ -27,5 +27,5 @@ tags:
 ![[subcuerpo.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
+- [Cuerpo](cuerpo)
 

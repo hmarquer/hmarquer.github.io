@@ -34,8 +34,8 @@ tags:
 ![[norma-inducida.pdf]]
 
 ## Referencias
-- [desigualdad-cauchy-schwarz](./desigualdad-cauchy-schwarz.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [prod-interno](./prod-interno.md)
+- [Desigualdad cauchy schwarz](desigualdad-cauchy-schwarz)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [Producto interno](prod-interno)
 

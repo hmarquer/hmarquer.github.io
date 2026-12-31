@@ -26,10 +26,10 @@ tags:
 ![[teo-esp-vectorial-normado-dim-finita-imp-isomorfo-kn.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [isometria](./isometria.md)
-- [isomorfismo-esp-vec](./isomorfismo-esp-vec.md)
-- [lem-normas-kn-equivalentes](./lem-normas-kn-equivalentes.md)
-- [norma](./norma.md)
+- [Aplicación lineal](apl-lineal)
+- [Espacio vectorial](esp-vectorial)
+- [Isometría](isometria)
+- [Isomorfismo entre espacios vectoriales](isomorfismo-esp-vec)
+- [Lem normas kn equivalentes](lem-normas-kn-equivalentes)
+- [Norma](norma)
 

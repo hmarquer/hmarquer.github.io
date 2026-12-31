@@ -27,7 +27,7 @@ tags:
 ![[ideal-finitamente-generado.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
-- [ideal-generado](./ideal-generado.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
+- [Ideal generado](ideal-generado)
 

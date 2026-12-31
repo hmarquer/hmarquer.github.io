@@ -22,6 +22,6 @@ tags:
 ![[con-primera-categoria.pdf]]
 
 ## Referencias
-- [con-denso-ninguna-parte](./con-denso-ninguna-parte.md)
-- [esp-topologico](./esp-topologico.md)
+- [Conjunto denso en ninguna parte](con-denso-ninguna-parte)
+- [Espacio topológico](esp-topologico)
 

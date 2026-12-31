@@ -23,8 +23,8 @@ tags:
 ![[prop-fn-continua-cociente-iff-composicion-continua.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
-- [topologia](./topologia.md)
-- [topologia-cociente](./topologia-cociente.md)
+- [Continuidad](continuidad)
+- [Relación de equivalencia](relacion-equivalencia)
+- [Topología](topologia)
+- [Topología cociente](topologia-cociente)
 

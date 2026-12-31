@@ -21,6 +21,6 @@ tags:
 ![[lem-suma-producto-acotados-recurviva-primitiva.pdf]]
 
 ## Referencias
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
-- [teo-recursion](./teo-recursion.md)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
+- [Teo Recursion](teo-recursion)
 

@@ -17,5 +17,5 @@ backlinks:
 ![[ejem-metrica-p-adica-rn.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

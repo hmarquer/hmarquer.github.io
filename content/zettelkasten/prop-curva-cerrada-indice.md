@@ -22,9 +22,9 @@ tags:
 ![[prop-curva-cerrada-indice.pdf]]
 
 ## Referencias
-- [componente-conexa](./componente-conexa.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [curva-cerrada-indice](./curva-cerrada-indice.md)
-- [curva-simple](./curva-simple.md)
-- [fn-analitica](./fn-analitica.md)
+- [Componente conexa](componente-conexa)
+- [Curva cerrada](curva-cerrada)
+- [Índice de una curva cerrada](curva-cerrada-indice)
+- [Curva simple](curva-simple)
+- [Función analítica](fn-analitica)
 

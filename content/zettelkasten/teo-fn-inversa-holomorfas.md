@@ -24,9 +24,9 @@ tags:
 ![[teo-fn-inversa-holomorfas.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-diferenciable](./fn-diferenciable.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
-- [teo-fn-inversa](./teo-fn-inversa.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función diferenciable](fn-diferenciable)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
+- [Teorema de la función inversa](teo-fn-inversa)
 

@@ -23,6 +23,6 @@ tags:
 ![[cadena-markov-homogenea.pdf]]
 
 ## Referencias
-- [cadena-markov](./cadena-markov.md)
-- [nucleo-transicion](./nucleo-transicion.md)
+- [Cadena de Markov](cadena-markov)
+- [Núcleo de transición](nucleo-transicion)
 

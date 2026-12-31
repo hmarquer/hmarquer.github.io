@@ -20,7 +20,7 @@ tags:
 ![[esp-topologico-noetheriano.pdf]]
 
 ## Referencias
-- [cadena](./cadena.md)
-- [con-cerrado](./con-cerrado.md)
-- [esp-topologico](./esp-topologico.md)
+- [Cadena](cadena)
+- [Conjunto cerrado](con-cerrado)
+- [Espacio topológico](esp-topologico)
 

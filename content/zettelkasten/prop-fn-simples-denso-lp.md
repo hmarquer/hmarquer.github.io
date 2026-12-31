@@ -28,10 +28,10 @@ tags:
 ![[prop-fn-simples-denso-lp.pdf]]
 
 ## Referencias
-- [con-denso](./con-denso.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [fn-simple](./fn-simple.md)
-- [lem-aprox-fn-simple](./lem-aprox-fn-simple.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
+- [Conjunto denso](con-denso)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Función simple](fn-simple)
+- [Lema de aproximación por funciones simples](lem-aprox-fn-simple)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
 

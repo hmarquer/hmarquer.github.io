@@ -29,12 +29,12 @@ tags:
 ![[cor-isomorfismo-con-algebraicos-afines-iff-isomorfismo-ralgebras.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [ejer-composicion-morfismos-variedades-algebraicas-afines](./ejer-composicion-morfismos-variedades-algebraicas-afines.md)
-- [ejer-morfismo-inducido-identidad-con-algebraico-afin](./ejer-morfismo-inducido-identidad-con-algebraico-afin.md)
-- [isomorfismo-con-algebraicos-afines](./isomorfismo-con-algebraicos-afines.md)
-- [isomorfismo-ralgebras](./isomorfismo-ralgebras.md)
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
-- [morfismo-inducido-variedades-algebraicas-afines](./morfismo-inducido-variedades-algebraicas-afines.md)
-- [teo-morfismo-anillos-coordenadas-imp-morfismo-variedades-algebraicas-afines](./teo-morfismo-anillos-coordenadas-imp-morfismo-variedades-algebraicas-afines.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Ejer Composicion Morfismos Variedades Algebraicas Afines](ejer-composicion-morfismos-variedades-algebraicas-afines)
+- [Ejer Morfismo Inducido Identidad Variedad Algebraica Afin](ejer-morfismo-inducido-identidad-con-algebraico-afin)
+- [Isomorfismo de variedades algebraicas afines](isomorfismo-con-algebraicos-afines)
+- [Isomorfismo de $R$-álgebras](isomorfismo-ralgebras)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
+- [Morfismo de $K$-álgebras inducido por un morfismo de variedades algebraicas afines](morfismo-inducido-variedades-algebraicas-afines)
+- [Teo morfismo anillos coordenadas imp morfismo variedades algebraicas afines](teo-morfismo-anillos-coordenadas-imp-morfismo-variedades-algebraicas-afines)
 

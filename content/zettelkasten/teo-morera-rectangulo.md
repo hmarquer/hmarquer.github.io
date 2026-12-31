@@ -21,8 +21,8 @@ tags:
 ![[teo-morera-rectangulo.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [teo-cauchy-goursat-convexo](./teo-cauchy-goursat-convexo.md)
+- [Continuidad](continuidad)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Teo cauchy goursat convexo](teo-cauchy-goursat-convexo)
 

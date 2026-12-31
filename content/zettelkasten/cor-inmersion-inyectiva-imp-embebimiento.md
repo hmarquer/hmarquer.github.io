@@ -30,13 +30,13 @@ tags:
 ![[cor-inmersion-inyectiva-imp-embebimiento.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [apl-cerrada](./apl-cerrada.md)
-- [apl-propia](./apl-propia.md)
-- [compacidad](./compacidad.md)
-- [continuidad](./continuidad.md)
-- [embebimiento](./embebimiento.md)
-- [homeomorfismo](./homeomorfismo.md)
-- [inmersion](./inmersion.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Aplicación abierta](apl-abierta)
+- [Aplicación cerrada](apl-cerrada)
+- [Aplicación propia](apl-propia)
+- [Compacidad](compacidad)
+- [Continuidad](continuidad)
+- [Embebimiento](embebimiento)
+- [Homeomorfismo](homeomorfismo)
+- [Inmersión](inmersion)
+- [Variedad diferenciable](variedad-diferenciable)
 

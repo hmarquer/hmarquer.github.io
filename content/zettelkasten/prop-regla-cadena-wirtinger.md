@@ -22,7 +22,7 @@ tags:
 ![[prop-regla-cadena-wirtinger.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [lem-derivadas-parciales-wirtinger](./lem-derivadas-parciales-wirtinger.md)
-- [operadores-wirtinger](./operadores-wirtinger.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Derivadas parciales en función de las derivadas de Wirtinger](lem-derivadas-parciales-wirtinger)
+- [Operadores de Wirtinger](operadores-wirtinger)
 

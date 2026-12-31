@@ -13,7 +13,9 @@ references:
   - teo-fubini
 projects:
   - m-trabajo-de-fin-de-master
+  - m.1-fundamentos-de-analisis-matematico
 tags:
+  - fundamentos-de-analisis-matematico/tema3
   - trabajo-de-fin-de-master/m-trabajo-de-fin-de-master
 ---
 
@@ -21,8 +23,8 @@ tags:
 ![[teo-operador-maximal-fuerte-tipo-fuerte.pdf]]
 
 ## Referencias
-- [cor-operador-maximal-bolas-tipo-fuerte](./cor-operador-maximal-bolas-tipo-fuerte.md)
-- [operador-maximal-fuerte](./operador-maximal-fuerte.md)
-- [operador-tipo-fuerte](./operador-tipo-fuerte.md)
-- [teo-fubini](./teo-fubini.md)
+- [Cor operador maximal bolas tipo fuerte](cor-operador-maximal-bolas-tipo-fuerte)
+- [Operador maximal fuerte](operador-maximal-fuerte)
+- [Operador tipo fuerte](operador-tipo-fuerte)
+- [Teorema de Fubini](teo-fubini)
 

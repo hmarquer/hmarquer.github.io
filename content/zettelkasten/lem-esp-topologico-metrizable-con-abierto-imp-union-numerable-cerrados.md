@@ -18,7 +18,7 @@ backlinks:
 ![[lem-esp-topologico-metrizable-con-abierto-imp-union-numerable-cerrados.pdf]]
 
 ## Referencias
-- [con-cerrado](./con-cerrado.md)
-- [esp-topologico-metrizable](./esp-topologico-metrizable.md)
-- [topologia](./topologia.md)
+- [Conjunto cerrado](con-cerrado)
+- [Espacio topológico metrizable](esp-topologico-metrizable)
+- [Topología](topologia)
 

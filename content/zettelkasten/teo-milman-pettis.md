@@ -20,7 +20,7 @@ tags:
 ![[teo-milman-pettis.pdf]]
 
 ## Referencias
-- [esp-banach](./esp-banach.md)
-- [esp-normado-reflexivo](./esp-normado-reflexivo.md)
-- [norma-uniformemente-convexa](./norma-uniformemente-convexa.md)
+- [Espacio de Banach](esp-banach)
+- [Espacio normado reflexivo](esp-normado-reflexivo)
+- [Norma uniformemente convexa](norma-uniformemente-convexa)
 

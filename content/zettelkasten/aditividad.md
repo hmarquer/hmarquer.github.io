@@ -22,5 +22,5 @@ tags:
 ![[aditividad.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
+- [Espacio vectorial](esp-vectorial)
 

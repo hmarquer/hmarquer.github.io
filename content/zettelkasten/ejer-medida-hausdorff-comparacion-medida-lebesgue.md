@@ -21,6 +21,6 @@ tags:
 ![[ejer-medida-hausdorff-comparacion-medida-lebesgue.pdf]]
 
 ## Referencias
-- [medida-exterior-lebesgue](./medida-exterior-lebesgue.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
+- [Medida exterior de Lebesgue](medida-exterior-lebesgue)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
 

@@ -27,11 +27,11 @@ tags:
 ![[teo-medibilidad-borel-medida-exterior-metrica.pdf]]
 
 ## Referencias
-- [con-cerrado](./con-cerrado.md)
-- [esp-metrico](./esp-metrico.md)
-- [lem-continuidad-creciente-medida-exterior-metrica](./lem-continuidad-creciente-medida-exterior-metrica.md)
-- [medida-exterior-metrica](./medida-exterior-metrica.md)
-- [prop-sigma-algebra-caratheodory](./prop-sigma-algebra-caratheodory.md)
-- [sigma-algebra-borel](./sigma-algebra-borel.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
+- [Conjunto cerrado](con-cerrado)
+- [Espacio métrico](esp-metrico)
+- [Continuidad creciente de una medida exterior métrica](lem-continuidad-creciente-medida-exterior-metrica)
+- [Medida exterior métrica](medida-exterior-metrica)
+- [Prop sigma algebra caratheodory](prop-sigma-algebra-caratheodory)
+- [$\sigma$-álgebra de Borel](sigma-algebra-borel)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
 

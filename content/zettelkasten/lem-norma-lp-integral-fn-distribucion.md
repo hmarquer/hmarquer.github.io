@@ -33,12 +33,12 @@ tags:
 ![[lem-norma-lp-integral-fn-distribucion.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-distribucion](./fn-distribucion.md)
-- [fn-medible](./fn-medible.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
-- [norma-lp](./norma-lp.md)
-- [teo-fubini](./teo-fubini.md)
-- [teo-fundamental-calculo](./teo-fundamental-calculo.md)
+- [Espacio de medida](esp-medida)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Fn distribucion](fn-distribucion)
+- [Función medible](fn-medible)
+- [Medida sigma finita](medida-sigma-finita)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Teorema de Fubini](teo-fubini)
+- [Teorema fundamental del Cálculo](teo-fundamental-calculo)
 

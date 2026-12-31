@@ -21,8 +21,8 @@ tags:
 ![[teo-picard-fn-entera-omite-dos-puntos-imp-constante.pdf]]
 
 ## Referencias
-- [fn-entera](./fn-entera.md)
-- [radio-interno](./radio-interno.md)
-- [teo-entre-liouville-picard](./teo-entre-liouville-picard.md)
-- [teo-fn-holomorfa-dominio-simplemente-conexo-no-anula-imp-exp-potencia](./teo-fn-holomorfa-dominio-simplemente-conexo-no-anula-imp-exp-potencia.md)
+- [Función entera](fn-entera)
+- [Radio Interno](radio-interno)
+- [Teorema entre Liouville y Picard](teo-entre-liouville-picard)
+- [Toda función holomorfa en un dominio simplemente conexo que no se anula es una exponencial y una potencia](teo-fn-holomorfa-dominio-simplemente-conexo-no-anula-imp-exp-potencia)
 

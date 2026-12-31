@@ -64,6 +64,6 @@ tags:
 ![[var-aleatoria.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [fn-medible](./fn-medible.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Función medible](fn-medible)
 

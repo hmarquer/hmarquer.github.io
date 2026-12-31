@@ -24,9 +24,9 @@ tags:
 ![[diagrama-atomico-estructura.pdf]]
 
 ## Referencias
-- [ejem-expansion-estructura-parametros](./ejem-expansion-estructura-parametros.md)
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [formula-sin-cuantificadores](./formula-sin-cuantificadores.md)
-- [satisfaccion](./satisfaccion.md)
+- [Ejemplo de expansión de una estructura por parámetros](ejem-expansion-estructura-parametros)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Fórmula sin cuantificadores](formula-sin-cuantificadores)
+- [Satisfacción](satisfaccion)
 

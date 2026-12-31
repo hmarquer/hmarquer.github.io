@@ -25,7 +25,7 @@ tags:
 ![[independencia-var-aleatorias.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [independencia-sucesos](./independencia-sucesos.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Independencia de sucesos](independencia-sucesos)
+- [Variable aleatoria](var-aleatoria)
 

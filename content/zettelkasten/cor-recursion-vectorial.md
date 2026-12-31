@@ -20,7 +20,7 @@ tags:
 ![[cor-recursion-vectorial.pdf]]
 
 ## Referencias
-- [cor-biyeccion-nk-n-recursiva-primitiva](./cor-biyeccion-nk-n-recursiva-primitiva.md)
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
-- [teo-recursion](./teo-recursion.md)
+- [Biyección de $\N^k$ a $\N$ recursiva primitiva](cor-biyeccion-nk-n-recursiva-primitiva)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
+- [Teo Recursion](teo-recursion)
 

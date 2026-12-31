@@ -22,7 +22,7 @@ tags:
 ![[cor-extension-entera-anillos-transitiva.pdf]]
 
 ## Referencias
-- [extension-anillos-entera](./extension-anillos-entera.md)
-- [teo-extension-entero-modulo-finitamente-generado](./teo-extension-entero-modulo-finitamente-generado.md)
-- [teo-extension-modulo-finitamente-generado-imp-entera](./teo-extension-modulo-finitamente-generado-imp-entera.md)
+- [Extensión de anillos entera](extension-anillos-entera)
+- [Toda extensión sobre un entero es un módulo finitamente generado](teo-extension-entero-modulo-finitamente-generado)
+- [Toda extensión que sea un módulo finitamente generado, es entera](teo-extension-modulo-finitamente-generado-imp-entera)
 

@@ -18,5 +18,5 @@ tags:
 ![[ejer-medida-hausdorff-dim-0-contar.pdf]]
 
 ## Referencias
-- [medida-hausdorff](./medida-hausdorff.md)
+- [Medida de Hausdorff](medida-hausdorff)
 

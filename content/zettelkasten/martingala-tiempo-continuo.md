@@ -27,11 +27,11 @@ tags:
 ![[martingala-tiempo-continuo.pdf]]
 
 ## Referencias
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-integrable](./fn-integrable.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado-tiempo-continuo](./proceso-estocastico-adaptado-tiempo-continuo.md)
-- [submartingala-tiempo-continuo](./submartingala-tiempo-continuo.md)
-- [supermartingala-tiempo-continuo](./supermartingala-tiempo-continuo.md)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Función integrable](fn-integrable)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico adaptado tiempo continuo](proceso-estocastico-adaptado-tiempo-continuo)
+- [Submartingala tiempo continuo](submartingala-tiempo-continuo)
+- [Supermartingala tiempo continuo](supermartingala-tiempo-continuo)
 

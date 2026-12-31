@@ -30,5 +30,5 @@ tags:
 ![[curva-cerrada.pdf]]
 
 ## Referencias
-- [curva-topologica](./curva-topologica.md)
+- [Curva topológica](curva-topologica)
 

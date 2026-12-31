@@ -24,6 +24,6 @@ tags:
 ![[apl-conforme.pdf]]
 
 ## Referencias
-- [fn-diferenciable](./fn-diferenciable.md)
-- [matriz-ortogonal](./matriz-ortogonal.md)
+- [Función diferenciable](fn-diferenciable)
+- [Matriz ortogonal](matriz-ortogonal)
 

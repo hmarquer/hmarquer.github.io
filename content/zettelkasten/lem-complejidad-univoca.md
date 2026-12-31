@@ -23,8 +23,8 @@ tags:
 ![[lem-complejidad-univoca.pdf]]
 
 ## Referencias
-- [formula](./formula.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [palabra](./palabra.md)
-- [termino](./termino.md)
+- [Fórmula](formula)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Palabra](palabra)
+- [Término](termino)
 

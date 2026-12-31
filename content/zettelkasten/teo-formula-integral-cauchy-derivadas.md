@@ -22,7 +22,7 @@ tags:
 ![[teo-formula-integral-cauchy-derivadas.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [teo-fn-analitica-iff-holomorfa](./teo-fn-analitica-iff-holomorfa.md)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Teorema de equivalencia entre analiticidad y holomorfía](teo-fn-analitica-iff-holomorfa)
 

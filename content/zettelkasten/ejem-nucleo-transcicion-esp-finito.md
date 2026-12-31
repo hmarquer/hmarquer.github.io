@@ -20,7 +20,7 @@ tags:
 ![[ejem-nucleo-transcicion-esp-finito.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [nucleo-transicion](./nucleo-transicion.md)
-- [obs-nucleo-transicion-accion-fn-medible-medida-probabilidad](./obs-nucleo-transicion-accion-fn-medible-medida-probabilidad.md)
+- [Espacio medible](esp-medible)
+- [Núcleo de transición](nucleo-transicion)
+- [Acción de un núcleo de transición sobre funciones medibles y medidas de probabilidad](obs-nucleo-transicion-accion-fn-medible-medida-probabilidad)
 

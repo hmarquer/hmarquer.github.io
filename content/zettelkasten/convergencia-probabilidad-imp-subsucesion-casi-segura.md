@@ -22,7 +22,7 @@ tags:
 ![[convergencia-probabilidad-imp-subsucesion-casi-segura.pdf]]
 
 ## Referencias
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [convergencia-probabilidad](./convergencia-probabilidad.md)
-- [lem-borel-cantelli-i](./lem-borel-cantelli-i.md)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Convergencia en probabilidad](convergencia-probabilidad)
+- [Lema de Borel-Cantelli I](lem-borel-cantelli-i)
 

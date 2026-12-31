@@ -26,6 +26,6 @@ tags:
 ![[plano-complejo-extendido.pdf]]
 
 ## Referencias
-- [num-complejos](./num-complejos.md)
-- [proyeccion-estereografica](./proyeccion-estereografica.md)
+- [Números complejos](num-complejos)
+- [Proyección estereográfica](proyeccion-estereografica)
 

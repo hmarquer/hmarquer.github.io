@@ -22,5 +22,5 @@ tags:
 ![[num-complejo-conjugado.pdf]]
 
 ## Referencias
-- [num-complejos](./num-complejos.md)
+- [Números complejos](num-complejos)
 

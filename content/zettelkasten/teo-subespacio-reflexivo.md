@@ -25,10 +25,10 @@ tags:
 ![[teo-subespacio-reflexivo.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-bidual](./esp-bidual.md)
-- [esp-normado-reflexivo](./esp-normado-reflexivo.md)
-- [subesp-vectorial](./subesp-vectorial.md)
-- [teo-esp-normado-separacion-punto-subespacio-cerrado](./teo-esp-normado-separacion-punto-subespacio-cerrado.md)
-- [teo-hahn-banach-ii](./teo-hahn-banach-ii.md)
+- [Dual topológico](dual-topologico)
+- [Espacio bidual](esp-bidual)
+- [Espacio normado reflexivo](esp-normado-reflexivo)
+- [Subespacio vectorial](subesp-vectorial)
+- [Teorema de separación de un punto y un subespacio cerrado en un espacio normado](teo-esp-normado-separacion-punto-subespacio-cerrado)
+- [Teorema de Hahn-Banach II](teo-hahn-banach-ii)
 

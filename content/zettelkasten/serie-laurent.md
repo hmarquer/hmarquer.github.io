@@ -22,5 +22,5 @@ tags:
 ![[serie-laurent.pdf]]
 
 ## Referencias
-- [serie](./serie.md)
+- [Serie (de sumas parciales)](serie)
 

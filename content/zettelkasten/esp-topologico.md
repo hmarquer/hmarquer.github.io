@@ -115,5 +115,5 @@ tags:
 ![[esp-topologico.pdf]]
 
 ## Referencias
-- [topologia](./topologia.md)
+- [Topología](topologia)
 

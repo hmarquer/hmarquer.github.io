@@ -25,10 +25,10 @@ tags:
 ![[prop-fn-armonica-simplemente-conexo-imp-holomorfa.pdf]]
 
 ## Referencias
-- [conexion-simple](./conexion-simple.md)
-- [fn-armonica](./fn-armonica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [prop-fn-armonica-imp-derivada-holomorfa](./prop-fn-armonica-imp-derivada-holomorfa.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
-- [teo-fn-holomorfa-imp-exists-primitiva](./teo-fn-holomorfa-imp-exists-primitiva.md)
+- [Conexión simple](conexion-simple)
+- [Función armónica](fn-armonica)
+- [Función holomorfa](fn-holomorfa)
+- [Función holomorfa a partir de función armónica](prop-fn-armonica-imp-derivada-holomorfa)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
+- [Toda función holomorfa tiene primitiva holomorfa](teo-fn-holomorfa-imp-exists-primitiva)
 

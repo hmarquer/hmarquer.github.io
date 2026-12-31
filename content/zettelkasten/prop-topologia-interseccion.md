@@ -19,6 +19,6 @@ tags:
 ![[prop-topologia-interseccion.pdf]]
 
 ## Referencias
-- [comparacion-topologias](./comparacion-topologias.md)
-- [topologia](./topologia.md)
+- [Comparación de topologías](comparacion-topologias)
+- [Topología](topologia)
 

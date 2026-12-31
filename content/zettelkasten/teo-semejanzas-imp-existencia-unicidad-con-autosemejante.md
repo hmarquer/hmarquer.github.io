@@ -23,8 +23,8 @@ tags:
 ![[teo-semejanzas-imp-existencia-unicidad-con-autosemejante.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [lem-operador-hutchinson-lipschitz](./lem-operador-hutchinson-lipschitz.md)
-- [semejanza](./semejanza.md)
-- [teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados](./teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados.md)
+- [Compacidad](compacidad)
+- [Lem operador hutchinson lipschitz](lem-operador-hutchinson-lipschitz)
+- [Semejanza](semejanza)
+- [La distancia de Hausdorff implica una métrica en el espacio de cerrados acotados](teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados)
 

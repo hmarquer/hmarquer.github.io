@@ -25,7 +25,6 @@ backlinks:
   - ley-debil-grandes-numeros
   - prop-convergencia-lp-imp-subsucesion-ctp
   - teo-esp-lp-banach
-  - teo-fn-continua-soporte-compacto-denso-lp
 projects:
   - 3.2-probabilidad-ii
   - 4.1-variable-real
@@ -40,10 +39,10 @@ tags:
 ![[desigualdad-minkowski.pdf]]
 
 ## Referencias
-- [desigualdad-holder](./desigualdad-holder.md)
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [norma](./norma.md)
-- [norma-lp](./norma-lp.md)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Linealidad de la integral](linealidad-integral)
+- [Norma](norma)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

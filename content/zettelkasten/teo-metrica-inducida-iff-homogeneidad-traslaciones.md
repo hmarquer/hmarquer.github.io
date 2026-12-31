@@ -21,8 +21,8 @@ tags:
 ![[teo-metrica-inducida-iff-homogeneidad-traslaciones.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [metrica](./metrica.md)
-- [metrica-inducida](./metrica-inducida.md)
-- [norma](./norma.md)
+- [Espacio vectorial](esp-vectorial)
+- [Métrica](metrica)
+- [Métrica inducida](metrica-inducida)
+- [Norma](norma)
 

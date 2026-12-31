@@ -33,10 +33,10 @@ tags:
 ![[desigualdad-jensen.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [esp-medida-finito](./esp-medida-finito.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [fn-convexa](./fn-convexa.md)
-- [prop-carac-fn-convexa](./prop-carac-fn-convexa.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Espacio medida finito](esp-medida-finito)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Función convexa](fn-convexa)
+- [Caracterizaciones de una función convexa](prop-carac-fn-convexa)
 

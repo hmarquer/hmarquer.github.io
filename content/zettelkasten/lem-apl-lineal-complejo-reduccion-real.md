@@ -21,6 +21,6 @@ tags:
 ![[lem-apl-lineal-complejo-reduccion-real.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [esp-vectorial](./esp-vectorial.md)
+- [Aplicación lineal](apl-lineal)
+- [Espacio vectorial](esp-vectorial)
 

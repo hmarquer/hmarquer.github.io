@@ -18,5 +18,5 @@ tags:
 ![[accion-grupo-libre.pdf]]
 
 ## Referencias
-- [accion-grupo](./accion-grupo.md)
+- [Acción de grupo](accion-grupo)
 

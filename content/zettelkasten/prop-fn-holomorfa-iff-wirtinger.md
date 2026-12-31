@@ -24,9 +24,9 @@ tags:
 ![[prop-fn-holomorfa-iff-wirtinger.pdf]]
 
 ## Referencias
-- [fn-antiholomorfa](./fn-antiholomorfa.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [operadores-wirtinger](./operadores-wirtinger.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Función antiholomorfa](fn-antiholomorfa)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función holomorfa](fn-holomorfa)
+- [Operadores de Wirtinger](operadores-wirtinger)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

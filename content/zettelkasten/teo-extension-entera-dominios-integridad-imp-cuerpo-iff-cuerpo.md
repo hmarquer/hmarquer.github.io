@@ -24,7 +24,7 @@ tags:
 ![[teo-extension-entera-dominios-integridad-imp-cuerpo-iff-cuerpo.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
-- [dominio-integridad](./dominio-integridad.md)
-- [extension-anillos-entera](./extension-anillos-entera.md)
+- [Cuerpo](cuerpo)
+- [Dominio integridad](dominio-integridad)
+- [Extensión de anillos entera](extension-anillos-entera)
 

@@ -23,5 +23,5 @@ tags:
 ![[lem-medida-exterior-hausdorff-dimensiones-ordenadas.pdf]]
 
 ## Referencias
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
 

@@ -21,6 +21,6 @@ tags:
 ![[cor-convergencia-serie-cualquier-n0.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [serie](./serie.md)
+- [Convergencia-serie](convergencia-serie)
+- [Serie (de sumas parciales)](serie)
 

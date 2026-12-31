@@ -20,7 +20,7 @@ tags:
 ![[teo-separacion-convexos-abierto.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
+- [Conjunto convexo](con-convexo)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
 

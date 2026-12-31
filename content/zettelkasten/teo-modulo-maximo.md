@@ -32,8 +32,8 @@ tags:
 ![[teo-modulo-maximo.pdf]]
 
 ## Referencias
-- [cor-continuacion-analitica](./cor-continuacion-analitica.md)
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-formula-integral-cauchy-disco](./teo-formula-integral-cauchy-disco.md)
+- [Principio de continuación analítica](cor-continuacion-analitica)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Fórmula integral de Cauchy para discos](teo-formula-integral-cauchy-disco)
 

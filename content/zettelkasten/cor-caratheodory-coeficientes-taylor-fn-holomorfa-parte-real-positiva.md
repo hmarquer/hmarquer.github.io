@@ -22,7 +22,7 @@ tags:
 ![[cor-caratheodory-coeficientes-taylor-fn-holomorfa-parte-real-positiva.pdf]]
 
 ## Referencias
-- [cor-caratheodory-coeficientes-taylor-fn-holomorfa-parte-real-positiva](./cor-caratheodory-coeficientes-taylor-fn-holomorfa-parte-real-positiva.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [prop-subordinacion-parte-real-positiva](./prop-subordinacion-parte-real-positiva.md)
+- [Cor Caratheodory Coeficientes Taylor Fn Holomorfa Parte Real Positiva](cor-caratheodory-coeficientes-taylor-fn-holomorfa-parte-real-positiva)
+- [Función holomorfa](fn-holomorfa)
+- [Prop Subordinacion Parte Real Positiva](prop-subordinacion-parte-real-positiva)
 

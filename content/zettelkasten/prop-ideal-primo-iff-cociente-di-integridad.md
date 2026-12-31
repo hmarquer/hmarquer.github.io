@@ -26,7 +26,7 @@ tags:
 ![[prop-ideal-primo-iff-cociente-di-integridad.pdf]]
 
 ## Referencias
-- [dominio-integridad](./dominio-integridad.md)
-- [ideal](./ideal.md)
-- [ideal-primo](./ideal-primo.md)
+- [Dominio integridad](dominio-integridad)
+- [Ideal](ideal)
+- [Ideal primo](ideal-primo)
 

@@ -24,7 +24,7 @@ tags:
 ![[media-integral.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [integral](./integral.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Integral](integral)
 

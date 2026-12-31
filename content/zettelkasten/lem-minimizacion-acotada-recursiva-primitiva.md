@@ -24,7 +24,7 @@ tags:
 ![[lem-minimizacion-acotada-recursiva-primitiva.pdf]]
 
 ## Referencias
-- [fn-recursiva-primitiva](./fn-recursiva-primitiva.md)
-- [lem-operaciones-aritmeticas-recursivas-primitivas](./lem-operaciones-aritmeticas-recursivas-primitivas.md)
-- [lem-suma-producto-acotados-recurviva-primitiva](./lem-suma-producto-acotados-recurviva-primitiva.md)
+- [Función recursiva primitiva](fn-recursiva-primitiva)
+- [Lema de Operaciones aritméticas](lem-operaciones-aritmeticas-recursivas-primitivas)
+- [La suma y el producto acotados son funciones recursivas primitivas](lem-suma-producto-acotados-recurviva-primitiva)
 

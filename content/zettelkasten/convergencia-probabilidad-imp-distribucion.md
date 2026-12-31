@@ -21,6 +21,6 @@ tags:
 ![[convergencia-probabilidad-imp-distribucion.pdf]]
 
 ## Referencias
-- [convergencia-distribucion](./convergencia-distribucion.md)
-- [convergencia-probabilidad](./convergencia-probabilidad.md)
+- [Convergencia en distribución](convergencia-distribucion)
+- [Convergencia en probabilidad](convergencia-probabilidad)
 

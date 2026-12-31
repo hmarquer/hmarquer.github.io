@@ -29,9 +29,9 @@ tags:
 ![[prop-localizacion-anillo.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [clase-equivalencia](./clase-equivalencia.md)
-- [con-cociente](./con-cociente.md)
-- [parte-multiplicativa-anillo](./parte-multiplicativa-anillo.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Anillo](anillo)
+- [Clase equivalencia](clase-equivalencia)
+- [Conjunto cociente](con-cociente)
+- [Parte multiplicativa de un anillo](parte-multiplicativa-anillo)
+- [Relación de equivalencia](relacion-equivalencia)
 

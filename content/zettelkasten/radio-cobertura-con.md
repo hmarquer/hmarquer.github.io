@@ -20,5 +20,5 @@ tags:
 ![[radio-cobertura-con.pdf]]
 
 ## Referencias
-- [con-delta-ubicuo](./con-delta-ubicuo.md)
+- [Con Delta Ubicuo](con-delta-ubicuo)
 

@@ -21,8 +21,8 @@ tags:
 ![[prop-fn-exp-compleja-igualdad-fn-continuas.pdf]]
 
 ## Referencias
-- [conexion](./conexion.md)
-- [continuidad](./continuidad.md)
-- [dominio](./dominio.md)
-- [fn-exp-compleja](./fn-exp-compleja.md)
+- [Conexión](conexion)
+- [Continuidad](continuidad)
+- [Dominio](dominio)
+- [Función exponencial compleja](fn-exp-compleja)
 

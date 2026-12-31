@@ -17,6 +17,6 @@ backlinks:
 ![[grupo-cociente.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
-- [subgrupo-normal](./subgrupo-normal.md)
+- [Grupo](grupo)
+- [Subgrupo normal](subgrupo-normal)
 

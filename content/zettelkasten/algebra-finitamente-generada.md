@@ -23,6 +23,6 @@ tags:
 ![[algebra-finitamente-generada.pdf]]
 
 ## Referencias
-- [algebra](./algebra.md)
-- [anillo-polinomios](./anillo-polinomios.md)
+- [Álgebra](algebra)
+- [Anillo polinomios](anillo-polinomios)
 

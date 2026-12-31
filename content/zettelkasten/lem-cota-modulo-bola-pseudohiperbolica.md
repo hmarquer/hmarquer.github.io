@@ -22,6 +22,6 @@ tags:
 ![[lem-cota-modulo-bola-pseudohiperbolica.pdf]]
 
 ## Referencias
-- [prop-bola-pseudohiperbolica-bola-euclidea](./prop-bola-pseudohiperbolica-bola-euclidea.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
+- [Prop bola pseudohiperbolica bola euclidea](prop-bola-pseudohiperbolica-bola-euclidea)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
 

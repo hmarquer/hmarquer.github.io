@@ -21,8 +21,8 @@ tags:
 ![[lem-dim-hausdorff-con-cantor-cota-superior.pdf]]
 
 ## Referencias
-- [con-cantor](./con-cantor.md)
-- [cor-dim-hausdorff](./cor-dim-hausdorff.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
-- [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
+- [Conjunto de Cantor](con-cantor)
+- [Dimensión de Hausdorff](cor-dim-hausdorff)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
+- [Medida exterior de Hausdorff con precisión](prop-medida-exterior-hausdorff-precision)
 

@@ -18,5 +18,5 @@ tags:
 ![[prod-cauchy.pdf]]
 
 ## Referencias
-- [serie](./serie.md)
+- [Serie (de sumas parciales)](serie)
 

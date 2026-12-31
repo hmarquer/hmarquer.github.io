@@ -22,7 +22,7 @@ tags:
 ![[lem-laplaciano-wirtinger.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [laplaciano](./laplaciano.md)
-- [operadores-wirtinger](./operadores-wirtinger.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Laplaciano](laplaciano)
+- [Operadores de Wirtinger](operadores-wirtinger)
 

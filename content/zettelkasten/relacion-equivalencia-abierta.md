@@ -25,6 +25,6 @@ tags:
 ![[relacion-equivalencia-abierta.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Espacio topológico](esp-topologico)
+- [Relación de equivalencia](relacion-equivalencia)
 

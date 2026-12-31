@@ -25,8 +25,8 @@ tags:
 ![[obs-propiedades-transformada-fourier-l1.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [esp-lp](./esp-lp.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
+- [Aplicación lineal](apl-lineal)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
 

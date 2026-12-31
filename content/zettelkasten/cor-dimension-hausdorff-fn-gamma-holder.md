@@ -20,7 +20,7 @@ tags:
 ![[cor-dimension-hausdorff-fn-gamma-holder.pdf]]
 
 ## Referencias
-- [cor-dim-hausdorff](./cor-dim-hausdorff.md)
-- [fn-gamma-holder](./fn-gamma-holder.md)
-- [lem-medida-exterior-hausdorff-fn-gamma-holder](./lem-medida-exterior-hausdorff-fn-gamma-holder.md)
+- [Dimensión de Hausdorff](cor-dim-hausdorff)
+- [Función $\gamma$-Hölder](fn-gamma-holder)
+- [Medida exterior de Hausdorff a través de una función $\gamma$-Hölder](lem-medida-exterior-hausdorff-fn-gamma-holder)
 

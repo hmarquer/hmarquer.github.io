@@ -25,6 +25,6 @@ tags:
 ![[lem-ideal-generado.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal-generado](./ideal-generado.md)
+- [Anillo](anillo)
+- [Ideal generado](ideal-generado)
 

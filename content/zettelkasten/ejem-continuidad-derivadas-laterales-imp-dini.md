@@ -21,6 +21,6 @@ tags:
 ![[ejem-continuidad-derivadas-laterales-imp-dini.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [prop-criterio-dini](./prop-criterio-dini.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Criterio de Dini](prop-criterio-dini)
 

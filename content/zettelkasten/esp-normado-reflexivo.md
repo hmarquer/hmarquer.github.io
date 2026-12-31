@@ -26,6 +26,6 @@ tags:
 ![[esp-normado-reflexivo.pdf]]
 
 ## Referencias
-- [ejem-funcional-evaluacion-bidual](./ejem-funcional-evaluacion-bidual.md)
-- [norma](./norma.md)
+- [El funcional de evaluación como elemento del bidual](ejem-funcional-evaluacion-bidual)
+- [Norma](norma)
 

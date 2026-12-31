@@ -24,6 +24,6 @@ tags:
 ![[palabra.pdf]]
 
 ## Referencias
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [variables](./variables.md)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Variables](variables)
 

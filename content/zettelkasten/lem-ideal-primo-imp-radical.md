@@ -22,7 +22,7 @@ tags:
 ![[lem-ideal-primo-imp-radical.pdf]]
 
 ## Referencias
-- [ideal-primo](./ideal-primo.md)
-- [ideal-radical](./ideal-radical.md)
-- [radical-ideal](./radical-ideal.md)
+- [Ideal primo](ideal-primo)
+- [Ideal radical](ideal-radical)
+- [Radical de un ideal](radical-ideal)
 

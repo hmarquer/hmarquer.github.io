@@ -14,5 +14,5 @@ references:
 ![[matriz-hermitica.pdf]]
 
 ## Referencias
-- [num-complejo-conjugado](./num-complejo-conjugado.md)
+- [Conjugado de un número complejo](num-complejo-conjugado)
 

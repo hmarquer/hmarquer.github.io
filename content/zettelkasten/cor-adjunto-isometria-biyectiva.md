@@ -25,10 +25,10 @@ tags:
 ![[cor-adjunto-isometria-biyectiva.pdf]]
 
 ## Referencias
-- [ejer-adjunto-identidad](./ejer-adjunto-identidad.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [isometria](./isometria.md)
-- [lem-adjunto-composicion](./lem-adjunto-composicion.md)
-- [norma](./norma.md)
-- [operador-adjunto](./operador-adjunto.md)
+- [El adjunto de la identidad es la identidad](ejer-adjunto-identidad)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Isometría](isometria)
+- [Operador adjunto de la composición](lem-adjunto-composicion)
+- [Norma](norma)
+- [Operador adjunto](operador-adjunto)
 

@@ -19,6 +19,6 @@ tags:
 ![[fibrado-tangente.pdf]]
 
 ## Referencias
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
+- [Variedad diferenciable](variedad-diferenciable)
 

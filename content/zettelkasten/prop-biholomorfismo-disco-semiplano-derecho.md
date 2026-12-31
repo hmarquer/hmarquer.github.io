@@ -27,8 +27,8 @@ tags:
 ![[prop-biholomorfismo-disco-semiplano-derecho.pdf]]
 
 ## Referencias
-- [fn-biholomorfa](./fn-biholomorfa.md)
-- [prop-fn-compleja-derivable](./prop-fn-compleja-derivable.md)
-- [transformacion-mobius](./transformacion-mobius.md)
-- [transformacion-mobius-circunferencias-generalizadas](./transformacion-mobius-circunferencias-generalizadas.md)
+- [Función biholomorfa](fn-biholomorfa)
+- [Propiedades de la $\C$-derivabilidad](prop-fn-compleja-derivable)
+- [Transformación de Möbius](transformacion-mobius)
+- [Toda transformación de Möbius manda circunferencias generalizadas a circunferencias generalizadas](transformacion-mobius-circunferencias-generalizadas)
 

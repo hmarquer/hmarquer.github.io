@@ -40,10 +40,10 @@ tags:
 ![[num-complejos.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [cuerpo](./cuerpo.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [extension](./extension.md)
-- [grupo](./grupo.md)
-- [morfismo-anillos](./morfismo-anillos.md)
+- [Anillo](anillo)
+- [Cuerpo](cuerpo)
+- [Espacio vectorial](esp-vectorial)
+- [Extensión de cuerpos](extension)
+- [Grupo](grupo)
+- [Morfismo de anillos](morfismo-anillos)
 

@@ -22,7 +22,7 @@ tags:
 ![[con-nulo.pdf]]
 
 ## Referencias
-- [con-negativo](./con-negativo.md)
-- [con-positivo](./con-positivo.md)
-- [esp-medida](./esp-medida.md)
+- [Conjunto negativo para una medida](con-negativo)
+- [Conjunto positivo para una medida](con-positivo)
+- [Espacio de medida](esp-medida)
 

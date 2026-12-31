@@ -22,7 +22,7 @@ tags:
 ![[prop-sigma-algebra-generada.pdf]]
 
 ## Referencias
-- [prop-interseccion-sigma-algebra](./prop-interseccion-sigma-algebra.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [sigma-algebra-generada](./sigma-algebra-generada.md)
+- [Intersección $\sigma$-álgebra](prop-interseccion-sigma-algebra)
+- [$\sigma$-álgebra](sigma-algebra)
+- [$\sigma$ álgebra generada por una familia](sigma-algebra-generada)
 

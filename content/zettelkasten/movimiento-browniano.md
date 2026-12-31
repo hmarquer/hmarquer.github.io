@@ -24,8 +24,8 @@ tags:
 ![[movimiento-browniano.pdf]]
 
 ## Referencias
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [independencia-var-aleatoria-sigma-algebra](./independencia-var-aleatoria-sigma-algebra.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [proceso-estocastico-adaptado-tiempo-continuo](./proceso-estocastico-adaptado-tiempo-continuo.md)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Independencia de una variable aleatoria respecto a una $\sigma$-álgebra](independencia-var-aleatoria-sigma-algebra)
+- [Proceso estocástico](proceso-estocastico)
+- [Proceso estocastico adaptado tiempo continuo](proceso-estocastico-adaptado-tiempo-continuo)
 

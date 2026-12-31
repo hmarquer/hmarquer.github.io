@@ -24,8 +24,8 @@ tags:
 ![[variedades-difeomorfas.pdf]]
 
 ## Referencias
-- [difeomorfismo](./difeomorfismo.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
-- [variedades-difeomorfas](./variedades-difeomorfas.md)
+- [Difeomorfismo](difeomorfismo)
+- [Relación de equivalencia](relacion-equivalencia)
+- [Variedad diferenciable](variedad-diferenciable)
+- [Variedades difeomorfas difeomorfas](variedades-difeomorfas)
 

@@ -13,6 +13,6 @@ references:
 ![[morfismos.pdf]]
 
 ## Referencias
-- [morfismo-anillos](./morfismo-anillos.md)
-- [morfismo-grupos](./morfismo-grupos.md)
+- [Morfismo de anillos](morfismo-anillos)
+- [Morfismo de grupos](morfismo-grupos)
 

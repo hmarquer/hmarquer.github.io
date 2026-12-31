@@ -23,8 +23,8 @@ tags:
 ![[lem-procesos-estocasticos-modificados-trayectorias-continuas-imp-indistinguibles.pdf]]
 
 ## Referencias
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [procesos-estocasticos-indistinguibles](./procesos-estocasticos-indistinguibles.md)
-- [procesos-estocasticos-modificados](./procesos-estocasticos-modificados.md)
+- [Fn continua derecha](fn-continua-derecha)
+- [Proceso estocástico](proceso-estocastico)
+- [Procesos estocasticos indistinguibles](procesos-estocasticos-indistinguibles)
+- [Procesos estocasticos modificados](procesos-estocasticos-modificados)
 

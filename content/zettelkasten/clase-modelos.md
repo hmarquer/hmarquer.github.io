@@ -22,7 +22,7 @@ tags:
 ![[clase-modelos.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [modelo](./modelo.md)
-- [teoria-semantica](./teoria-semantica.md)
+- [Estructura](estructura)
+- [Modelo](modelo)
+- [Teoría semántica](teoria-semantica)
 

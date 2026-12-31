@@ -26,7 +26,7 @@ backlinks:
 ![[teo-fubini.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-integrable](./fn-integrable.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
+- [Espacio de medida](esp-medida)
+- [Función integrable](fn-integrable)
+- [Medida sigma finita](medida-sigma-finita)
 

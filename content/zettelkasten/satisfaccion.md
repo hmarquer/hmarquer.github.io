@@ -43,10 +43,10 @@ tags:
 ![[satisfaccion.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
+- [Complejidad](complejidad)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
 

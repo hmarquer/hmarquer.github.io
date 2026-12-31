@@ -19,6 +19,6 @@ tags:
 ![[velocidad-curva-diferenciable.pdf]]
 
 ## Referencias
-- [curva-diferenciable](./curva-diferenciable.md)
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
+- [Curva diferenciable](curva-diferenciable)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
 

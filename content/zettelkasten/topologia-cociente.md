@@ -25,7 +25,7 @@ tags:
 ![[topologia-cociente.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [prop-topologia-inducida-fn-sobre](./prop-topologia-inducida-fn-sobre.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Espacio topológico](esp-topologico)
+- [Topología inducida por función sobreyectiva](prop-topologia-inducida-fn-sobre)
+- [Relación de equivalencia](relacion-equivalencia)
 

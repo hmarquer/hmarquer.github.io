@@ -28,11 +28,11 @@ tags:
 ![[lem-carac-dual-norma-lp-fn-simple.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esp-medida](./esp-medida.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [medida-sigma-finita](./medida-sigma-finita.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de medida](esp-medida)
+- [Exponente conjugado](exponente-conjugado)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Medida sigma finita](medida-sigma-finita)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

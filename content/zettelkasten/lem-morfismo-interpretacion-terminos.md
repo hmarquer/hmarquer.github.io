@@ -27,12 +27,12 @@ tags:
 ![[lem-morfismo-interpretacion-terminos.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [morfismo-estructuras](./morfismo-estructuras.md)
-- [termino](./termino.md)
-- [variable-simple-termino-real-ficticia](./variable-simple-termino-real-ficticia.md)
+- [Complejidad](complejidad)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Morfismo estructuras](morfismo-estructuras)
+- [Término](termino)
+- [Tipo de variable simple en un término: real o ficticia](variable-simple-termino-real-ficticia)
 

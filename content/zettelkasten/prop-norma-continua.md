@@ -22,7 +22,7 @@ tags:
 ![[prop-norma-continua.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [norma](./norma.md)
-- [prop-desigualdad-triangular-inversa-norma](./prop-desigualdad-triangular-inversa-norma.md)
+- [Continuidad](continuidad)
+- [Norma](norma)
+- [Desigualdad triangular inversa para normas](prop-desigualdad-triangular-inversa-norma)
 

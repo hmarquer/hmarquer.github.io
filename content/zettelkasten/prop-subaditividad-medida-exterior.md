@@ -20,5 +20,5 @@ tags:
 ![[prop-subaditividad-medida-exterior.pdf]]
 
 ## Referencias
-- [medida-exterior](./medida-exterior.md)
+- [Medida exterior](medida-exterior)
 

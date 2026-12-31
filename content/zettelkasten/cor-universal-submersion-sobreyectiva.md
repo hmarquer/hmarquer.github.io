@@ -24,11 +24,11 @@ tags:
 ![[cor-universal-submersion-sobreyectiva.pdf]]
 
 ## Referencias
-- [apl-cociente](./apl-cociente.md)
-- [apl-diferenciable](./apl-diferenciable.md)
-- [continuidad](./continuidad.md)
-- [cor-submersion-sobreyectiva-imp-cociente](./cor-submersion-sobreyectiva-imp-cociente.md)
-- [submersion](./submersion.md)
-- [teo-universal-apl-cociente](./teo-universal-apl-cociente.md)
-- [teo-universal-submersion-sobreyectiva](./teo-universal-submersion-sobreyectiva.md)
+- [Aplicación cociente](apl-cociente)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Continuidad](continuidad)
+- [Toda submersión sobreyectiva es una aplicación cociente](cor-submersion-sobreyectiva-imp-cociente)
+- [Submersión](submersion)
+- [Teorema universal de las aplicaciones cocientes](teo-universal-apl-cociente)
+- [Propiedad universal de las submersiones sobreyectivas](teo-universal-submersion-sobreyectiva)
 

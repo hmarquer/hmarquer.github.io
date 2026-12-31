@@ -22,5 +22,5 @@ tags:
 ![[longitud-hiperbolica.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
+- [Camino](camino)
 

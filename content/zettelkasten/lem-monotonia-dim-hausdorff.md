@@ -21,6 +21,6 @@ tags:
 ![[lem-monotonia-dim-hausdorff.pdf]]
 
 ## Referencias
-- [cor-dim-hausdorff](./cor-dim-hausdorff.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
+- [Dimensión de Hausdorff](cor-dim-hausdorff)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
 

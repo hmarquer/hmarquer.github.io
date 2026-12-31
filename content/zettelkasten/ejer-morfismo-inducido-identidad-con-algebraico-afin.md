@@ -21,6 +21,6 @@ tags:
 ![[ejer-morfismo-inducido-identidad-con-algebraico-afin.pdf]]
 
 ## Referencias
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
-- [morfismo-inducido-variedades-algebraicas-afines](./morfismo-inducido-variedades-algebraicas-afines.md)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
+- [Morfismo de $K$-álgebras inducido por un morfismo de variedades algebraicas afines](morfismo-inducido-variedades-algebraicas-afines)
 

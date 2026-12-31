@@ -21,8 +21,8 @@ tags:
 ![[prop-sistema-ortogonal-indep-lineal.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [indep-lineal](./indep-lineal.md)
-- [sistema-ortogonal](./sistema-ortogonal.md)
-- [teo-pitagoras](./teo-pitagoras.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Independencia lineal](indep-lineal)
+- [Sistema ortogonal](sistema-ortogonal)
+- [Teorema de Pitágoras](teo-pitagoras)
 

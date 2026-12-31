@@ -21,8 +21,8 @@ tags:
 ![[teo-operador-maximal-fuerte-cota-orlicz.pdf]]
 
 ## Referencias
-- [fn-medible](./fn-medible.md)
-- [prop-tranformada-legendre-fn-orlicz-cota-exponencial](./prop-tranformada-legendre-fn-orlicz-cota-exponencial.md)
-- [teo-cubrimiento-cordoba-fefferman](./teo-cubrimiento-cordoba-fefferman.md)
-- [teo-desigualdad-young-generalizada](./teo-desigualdad-young-generalizada.md)
+- [Función medible](fn-medible)
+- [Prop tranformada legendre fn orlicz cota exponencial](prop-tranformada-legendre-fn-orlicz-cota-exponencial)
+- [Teo cubrimiento cordoba fefferman](teo-cubrimiento-cordoba-fefferman)
+- [Teo desigualdad young generalizada](teo-desigualdad-young-generalizada)
 

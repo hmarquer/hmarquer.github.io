@@ -25,10 +25,10 @@ tags:
 ![[teo-fn-convexa-semicontinua-fuerte-imp-debil.pdf]]
 
 ## Referencias
-- [fn-convexa](./fn-convexa.md)
-- [fn-semicontinua-inferior](./fn-semicontinua-inferior.md)
-- [lem-carac-fn-semicontinua-inferior-topologia-debil](./lem-carac-fn-semicontinua-inferior-topologia-debil.md)
-- [norma](./norma.md)
-- [teo-convexo-imp-cerrado-debil-iff-fuerte](./teo-convexo-imp-cerrado-debil-iff-fuerte.md)
-- [topologia-debil](./topologia-debil.md)
+- [Función convexa](fn-convexa)
+- [Función semicontinua inferior](fn-semicontinua-inferior)
+- [Caracterización de funciones semicontinuas inferiores en la topología débil](lem-carac-fn-semicontinua-inferior-topologia-debil)
+- [Norma](norma)
+- [Teo convexo imp cerrado debil iff fuerte](teo-convexo-imp-cerrado-debil-iff-fuerte)
+- [Topología débil](topologia-debil)
 

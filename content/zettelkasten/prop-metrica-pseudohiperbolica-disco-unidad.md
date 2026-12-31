@@ -31,5 +31,5 @@ tags:
 ![[prop-metrica-pseudohiperbolica-disco-unidad.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

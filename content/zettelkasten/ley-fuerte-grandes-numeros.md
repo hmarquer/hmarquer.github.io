@@ -34,15 +34,15 @@ tags:
 ![[ley-fuerte-grandes-numeros.pdf]]
 
 ## Referencias
-- [convergencia-casi-segura](./convergencia-casi-segura.md)
-- [desigualdad-chebyshev](./desigualdad-chebyshev.md)
-- [esperanza](./esperanza.md)
-- [fn-integrable](./fn-integrable.md)
-- [igualdad-distribucion](./igualdad-distribucion.md)
-- [lem-borel-cantelli-i](./lem-borel-cantelli-i.md)
-- [lem-borel-cantelli-ii](./lem-borel-cantelli-ii.md)
-- [limsup-con](./limsup-con.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [prop-varianza-sum-var-aleatorias-indep](./prop-varianza-sum-var-aleatorias-indep.md)
-- [teo-fubini](./teo-fubini.md)
+- [Convergencia casi segura](convergencia-casi-segura)
+- [Desigualdad de Chebyshev](desigualdad-chebyshev)
+- [Esperanza](esperanza)
+- [Función integrable](fn-integrable)
+- [Igualdad distribución](igualdad-distribucion)
+- [Lema de Borel-Cantelli I](lem-borel-cantelli-i)
+- [Lema de Borel-Cantelli II](lem-borel-cantelli-ii)
+- [Límite superior de una sucesión de conjuntos](limsup-con)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [Prop varianza sum var aleatorias indep](prop-varianza-sum-var-aleatorias-indep)
+- [Teorema de Fubini](teo-fubini)
 

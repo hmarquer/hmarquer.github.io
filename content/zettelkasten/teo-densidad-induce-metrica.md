@@ -24,9 +24,9 @@ tags:
 ![[teo-densidad-induce-metrica.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [con-convexo](./con-convexo.md)
-- [continuidad](./continuidad.md)
-- [metrica](./metrica.md)
-- [norma](./norma.md)
+- [Camino](camino)
+- [Conjunto convexo](con-convexo)
+- [Continuidad](continuidad)
+- [Métrica](metrica)
+- [Norma](norma)
 

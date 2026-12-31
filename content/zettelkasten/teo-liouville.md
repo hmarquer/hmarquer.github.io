@@ -27,9 +27,9 @@ tags:
 ![[teo-liouville.pdf]]
 
 ## Referencias
-- [cor-lem-schwarz-desnormalizado](./cor-lem-schwarz-desnormalizado.md)
-- [fn-entera](./fn-entera.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [lem-schwarz](./lem-schwarz.md)
-- [teo-formula-integral-cauchy-disco](./teo-formula-integral-cauchy-disco.md)
+- [Lema de Schwarz desnormalizado](cor-lem-schwarz-desnormalizado)
+- [Función entera](fn-entera)
+- [Función holomorfa](fn-holomorfa)
+- [Lema de Schwarz](lem-schwarz)
+- [Fórmula integral de Cauchy para discos](teo-formula-integral-cauchy-disco)
 

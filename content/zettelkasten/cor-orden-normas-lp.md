@@ -23,8 +23,8 @@ tags:
 ![[cor-orden-normas-lp.pdf]]
 
 ## Referencias
-- [desigualdad-jensen](./desigualdad-jensen.md)
-- [esp-lp](./esp-lp.md)
-- [fn-convexa](./fn-convexa.md)
-- [norma-lp](./norma-lp.md)
+- [Desigualdad de Jensen](desigualdad-jensen)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Función convexa](fn-convexa)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

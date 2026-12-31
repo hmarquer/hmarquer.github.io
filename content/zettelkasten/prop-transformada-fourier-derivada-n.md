@@ -21,8 +21,8 @@ tags:
 ![[prop-transformada-fourier-derivada-n.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [lem-transformada-fourier-derivada](./lem-transformada-fourier-derivada.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Lem transformada fourier derivada](lem-transformada-fourier-derivada)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
 

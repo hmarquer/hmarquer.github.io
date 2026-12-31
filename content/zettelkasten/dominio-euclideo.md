@@ -18,5 +18,5 @@ tags:
 ![[dominio-euclideo.pdf]]
 
 ## Referencias
-- [dominio-integridad](./dominio-integridad.md)
+- [Dominio integridad](dominio-integridad)
 

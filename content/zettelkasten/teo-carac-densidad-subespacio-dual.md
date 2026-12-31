@@ -22,9 +22,9 @@ tags:
 ![[teo-carac-densidad-subespacio-dual.pdf]]
 
 ## Referencias
-- [con-denso](./con-denso.md)
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
-- [subesp-vectorial](./subesp-vectorial.md)
-- [teo-esp-normado-separacion-punto-subespacio-cerrado](./teo-esp-normado-separacion-punto-subespacio-cerrado.md)
+- [Conjunto denso](con-denso)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
+- [Subespacio vectorial](subesp-vectorial)
+- [Teorema de separación de un punto y un subespacio cerrado en un espacio normado](teo-esp-normado-separacion-punto-subespacio-cerrado)
 

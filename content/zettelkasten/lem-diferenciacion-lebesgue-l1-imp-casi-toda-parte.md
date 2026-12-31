@@ -25,9 +25,9 @@ tags:
 ![[lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [medida-lebesgue](./medida-lebesgue.md)
-- [teo-diferenciacion-lebesgue-continuas](./teo-diferenciacion-lebesgue-continuas.md)
-- [teo-fn-continua-soporte-compacto-denso-lp](./teo-fn-continua-soporte-compacto-denso-lp.md)
-- [teo-hardy-littlewood](./teo-hardy-littlewood.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Medida de Lebesgue](medida-lebesgue)
+- [Teorema de diferenciación de Lebesgue para funciones continuas](teo-diferenciacion-lebesgue-continuas)
+- [Teo fn continua soporte compacto denso lp](teo-fn-continua-soporte-compacto-denso-lp)
+- [Teorema de Hardy-Littlewood](teo-hardy-littlewood)
 

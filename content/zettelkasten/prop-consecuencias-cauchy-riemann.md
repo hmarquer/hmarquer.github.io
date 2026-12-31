@@ -20,7 +20,7 @@ tags:
 ![[prop-consecuencias-cauchy-riemann.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

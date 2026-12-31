@@ -69,5 +69,5 @@ tags:
 ![[esp-metrico.pdf]]
 
 ## Referencias
-- [metrica](./metrica.md)
+- [Métrica](metrica)
 

@@ -25,6 +25,6 @@ tags:
 ![[sigma-algebra-producto.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio medible](esp-medible)
+- [$\sigma$-álgebra](sigma-algebra)
 

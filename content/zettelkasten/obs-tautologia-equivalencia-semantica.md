@@ -20,7 +20,7 @@ tags:
 ![[obs-tautologia-equivalencia-semantica.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [equivalencia-semantica](./equivalencia-semantica.md)
-- [tautologia](./tautologia.md)
+- [Enunciado](enunciado)
+- [Equivalencia semantica](equivalencia-semantica)
+- [Tautología](tautologia)
 

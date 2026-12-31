@@ -23,6 +23,6 @@ tags:
 ![[fn-antiholomorfa.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [num-complejo-conjugado](./num-complejo-conjugado.md)
+- [Función holomorfa](fn-holomorfa)
+- [Conjugado de un número complejo](num-complejo-conjugado)
 

@@ -27,8 +27,8 @@ tags:
 ![[prop-desigualdad-chebyshev-general.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [integral](./integral.md)
-- [norma-lp](./norma-lp.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Integral](integral)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

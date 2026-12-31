@@ -22,6 +22,6 @@ tags:
 ![[prop-fn-compleja-derivable.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
+- [Continuidad](continuidad)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
 

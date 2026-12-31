@@ -20,5 +20,5 @@ tags:
 ![[caracteristica-cuerpo.pdf]]
 
 ## Referencias
-- [cuerpo](./cuerpo.md)
+- [Cuerpo](cuerpo)
 

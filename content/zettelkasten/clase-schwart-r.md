@@ -21,6 +21,6 @@ tags:
 ![[clase-schwart-r.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-derivable](./fn-derivable.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función derivable](fn-derivable)
 

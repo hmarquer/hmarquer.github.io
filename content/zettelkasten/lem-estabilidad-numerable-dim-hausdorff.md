@@ -19,6 +19,6 @@ tags:
 ![[lem-estabilidad-numerable-dim-hausdorff.pdf]]
 
 ## Referencias
-- [cor-dim-hausdorff](./cor-dim-hausdorff.md)
-- [lem-monotonia-dim-hausdorff](./lem-monotonia-dim-hausdorff.md)
+- [Dimensión de Hausdorff](cor-dim-hausdorff)
+- [Monotonía de la dimensión de Hausdorff](lem-monotonia-dim-hausdorff)
 

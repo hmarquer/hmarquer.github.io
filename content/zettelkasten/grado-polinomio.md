@@ -26,5 +26,5 @@ tags:
 ![[grado-polinomio.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
+- [Anillo polinomios](anillo-polinomios)
 

@@ -21,6 +21,6 @@ tags:
 ![[prop-ideal-primo-localizacion-extendido-contraido.pdf]]
 
 ## Referencias
-- [ideal-primo](./ideal-primo.md)
-- [parte-multiplicativa-anillo](./parte-multiplicativa-anillo.md)
+- [Ideal primo](ideal-primo)
+- [Parte multiplicativa de un anillo](parte-multiplicativa-anillo)
 

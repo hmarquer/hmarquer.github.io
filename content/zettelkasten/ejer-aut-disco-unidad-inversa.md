@@ -21,8 +21,8 @@ tags:
 ![[ejer-aut-disco-unidad-inversa.pdf]]
 
 ## Referencias
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
-- [lem-involucion-disco-unidad](./lem-involucion-disco-unidad.md)
-- [lem-involucion-disco-unidad-rho](./lem-involucion-disco-unidad-rho.md)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [Involución del disco unidad](involucion-disco-unidad)
+- [Propiedades de las involuciones del disco unidad](lem-involucion-disco-unidad)
+- [Lem involucion disco unidad rho](lem-involucion-disco-unidad-rho)
 

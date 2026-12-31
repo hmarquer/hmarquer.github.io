@@ -20,7 +20,7 @@ tags:
 ![[obs-consecuencia-semantica-conjuntos-finitos.pdf]]
 
 ## Referencias
-- [consecuencia-semantica](./consecuencia-semantica.md)
-- [enunciado](./enunciado.md)
-- [tautologia](./tautologia.md)
+- [Consecuencia semántica](consecuencia-semantica)
+- [Enunciado](enunciado)
+- [Tautología](tautologia)
 

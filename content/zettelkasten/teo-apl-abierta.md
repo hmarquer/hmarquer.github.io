@@ -24,9 +24,9 @@ tags:
 ![[teo-apl-abierta.pdf]]
 
 ## Referencias
-- [apl-abierta](./apl-abierta.md)
-- [ejer-esp-banach-union-cerrados-imp-interior-no-vacio](./ejer-esp-banach-union-cerrados-imp-interior-no-vacio.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-banach](./esp-banach.md)
-- [lem-apl-lineal-continua-sobreyectiva-esp-banach-bola-abierta](./lem-apl-lineal-continua-sobreyectiva-esp-banach-bola-abierta.md)
+- [Aplicación abierta](apl-abierta)
+- [Ejer espacio banach union cerrados imp interior no vacio](ejer-esp-banach-union-cerrados-imp-interior-no-vacio)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio de Banach](esp-banach)
+- [Lema técnico sobre una aplicación lineal continua y sobreyectiva entre espacios de Banach](lem-apl-lineal-continua-sobreyectiva-esp-banach-bola-abierta)
 

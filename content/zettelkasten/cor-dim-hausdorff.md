@@ -28,7 +28,7 @@ tags:
 ![[cor-dim-hausdorff.pdf]]
 
 ## Referencias
-- [lem-medida-exterior-hausdorff-anulacion](./lem-medida-exterior-hausdorff-anulacion.md)
-- [lem-medida-exterior-hausdorff-dimensiones-ordenadas](./lem-medida-exterior-hausdorff-dimensiones-ordenadas.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
+- [La medida exterior de Hausdorff se anula para dimensiones mayores que la dimensión ambiente](lem-medida-exterior-hausdorff-anulacion)
+- [Medida exterior de Hausdorff con dimensiones ordenadas](lem-medida-exterior-hausdorff-dimensiones-ordenadas)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
 

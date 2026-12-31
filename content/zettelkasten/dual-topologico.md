@@ -57,9 +57,9 @@ tags:
 ![[dual-topologico.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [continuidad](./continuidad.md)
-- [cuerpo-topologico](./cuerpo-topologico.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-vectorial-topologico](./esp-vectorial-topologico.md)
+- [Aplicación lineal](apl-lineal)
+- [Continuidad](continuidad)
+- [Cuerpo topológico](cuerpo-topologico)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio vectorial topológico](esp-vectorial-topologico)
 

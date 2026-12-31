@@ -21,6 +21,6 @@ tags:
 ![[propiedad-cubridora-vpsi.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-young](./fn-young.md)
+- [Espacio de medida](esp-medida)
+- [Fn young](fn-young)
 

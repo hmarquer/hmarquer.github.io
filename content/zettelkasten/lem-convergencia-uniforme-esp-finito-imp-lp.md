@@ -23,10 +23,10 @@ tags:
 ![[lem-convergencia-uniforme-esp-finito-imp-lp.pdf]]
 
 ## Referencias
-- [convergencia-lp](./convergencia-lp.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [esp-medida](./esp-medida.md)
-- [esp-medida-finito](./esp-medida-finito.md)
-- [fn-medible](./fn-medible.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Espacio de medida](esp-medida)
+- [Espacio medida finito](esp-medida-finito)
+- [Función medible](fn-medible)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
 

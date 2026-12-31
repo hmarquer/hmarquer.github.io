@@ -21,8 +21,8 @@ tags:
 ![[teo-metrizacion-urysohn.pdf]]
 
 ## Referencias
-- [esp-metrizable](./esp-metrizable.md)
-- [esp-topologico-regular](./esp-topologico-regular.md)
-- [esp-topologico-segundo-numerable](./esp-topologico-segundo-numerable.md)
-- [frechet-topologia](./frechet-topologia.md)
+- [Espacio topológico metrizable](esp-metrizable)
+- [Espacio topológico regular](esp-topologico-regular)
+- [Espacio segundo numerable](esp-topologico-segundo-numerable)
+- [Topología de Fréchet](frechet-topologia)
 

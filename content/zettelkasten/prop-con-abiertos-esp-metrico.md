@@ -21,6 +21,6 @@ tags:
 ![[prop-con-abiertos-esp-metrico.pdf]]
 
 ## Referencias
-- [con-abierto-esp-metrico](./con-abierto-esp-metrico.md)
-- [esp-metrico](./esp-metrico.md)
+- [Conjunto abierto en un espacio métrico](con-abierto-esp-metrico)
+- [Espacio métrico](esp-metrico)
 

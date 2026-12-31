@@ -26,7 +26,7 @@ tags:
 ![[prop-grado-polinomio.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [dominio-integridad](./dominio-integridad.md)
-- [grado-polinomio](./grado-polinomio.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Dominio integridad](dominio-integridad)
+- [Grado polinomio](grado-polinomio)
 

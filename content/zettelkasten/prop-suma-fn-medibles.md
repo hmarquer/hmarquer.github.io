@@ -15,6 +15,6 @@ references:
 ![[prop-suma-fn-medibles.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [fn-medible](./fn-medible.md)
+- [Espacio medible](esp-medible)
+- [Función medible](fn-medible)
 

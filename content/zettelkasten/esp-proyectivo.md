@@ -28,11 +28,11 @@ tags:
 ![[esp-proyectivo.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [prop-topologia-inducida-fn-sobre](./prop-topologia-inducida-fn-sobre.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
-- [relacion-equivalencia-abierta](./relacion-equivalencia-abierta.md)
-- [topologia-cociente](./topologia-cociente.md)
-- [topologia-subespacio](./topologia-subespacio.md)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [Topología inducida por función sobreyectiva](prop-topologia-inducida-fn-sobre)
+- [Relación de equivalencia](relacion-equivalencia)
+- [Relación de equivalencia abierta](relacion-equivalencia-abierta)
+- [Topología cociente](topologia-cociente)
+- [Topología del subespacio](topologia-subespacio)
 

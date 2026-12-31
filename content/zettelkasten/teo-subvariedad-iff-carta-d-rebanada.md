@@ -22,7 +22,7 @@ tags:
 ![[teo-subvariedad-iff-carta-d-rebanada.pdf]]
 
 ## Referencias
-- [carta-d-rebanada](./carta-d-rebanada.md)
-- [subvariedad-diferenciable](./subvariedad-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Carta $d$-rebanada](carta-d-rebanada)
+- [Subvariedad](subvariedad-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
 

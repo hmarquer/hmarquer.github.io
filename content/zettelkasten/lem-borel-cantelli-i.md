@@ -26,7 +26,7 @@ tags:
 ![[lem-borel-cantelli-i.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [limsup-con](./limsup-con.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Límite superior de una sucesión de conjuntos](limsup-con)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
 

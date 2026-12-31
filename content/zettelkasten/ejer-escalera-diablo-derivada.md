@@ -21,8 +21,8 @@ tags:
 ![[ejer-escalera-diablo-derivada.pdf]]
 
 ## Referencias
-- [con-cantor](./con-cantor.md)
-- [escalera-diablo](./escalera-diablo.md)
-- [fn-derivable](./fn-derivable.md)
-- [integral](./integral.md)
+- [Conjunto de Cantor](con-cantor)
+- [La escalera del diablo](escalera-diablo)
+- [Función derivable](fn-derivable)
+- [Integral](integral)
 

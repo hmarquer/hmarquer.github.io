@@ -39,5 +39,5 @@ tags:
 ![[morfismo-anillos.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
+- [Anillo](anillo)
 

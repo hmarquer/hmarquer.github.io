@@ -21,9 +21,9 @@ backlinks:
 ![[esp-vectorial-topologico.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [cuerpo-topologico](./cuerpo-topologico.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [topologia](./topologia.md)
-- [topologia-producto](./topologia-producto.md)
+- [Continuidad](continuidad)
+- [Cuerpo topológico](cuerpo-topologico)
+- [Espacio vectorial](esp-vectorial)
+- [Topología](topologia)
+- [Topología producto](topologia-producto)
 

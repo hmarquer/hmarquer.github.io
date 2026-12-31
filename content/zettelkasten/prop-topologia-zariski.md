@@ -28,10 +28,10 @@ tags:
 ![[prop-topologia-zariski.pdf]]
 
 ## Referencias
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [esp-afin](./esp-afin.md)
-- [producto-ideales](./producto-ideales.md)
-- [prop-con-algebraico-afin-ideal](./prop-con-algebraico-afin-ideal.md)
-- [suma-ideales](./suma-ideales.md)
-- [topologia](./topologia.md)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Espacio afín](esp-afin)
+- [Producto de ideales](producto-ideales)
+- [Todo conjunto algebraico afín es el conjunto de ceros de un ideal](prop-con-algebraico-afin-ideal)
+- [Suma de ideales](suma-ideales)
+- [Topología](topologia)
 

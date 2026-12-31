@@ -35,9 +35,9 @@ tags:
 ![[cadena-markov.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [filtracion](./filtracion.md)
-- [nucleo-transicion](./nucleo-transicion.md)
-- [probabilidad-condicionada-sigma-algebra](./probabilidad-condicionada-sigma-algebra.md)
-- [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
+- [Espacio medible](esp-medible)
+- [Filtración](filtracion)
+- [Núcleo de transición](nucleo-transicion)
+- [Probabilidad condicionada a una $\sigma$-álgebra](probabilidad-condicionada-sigma-algebra)
+- [Proceso estocástico adaptado](proceso-estocastico-adaptado)
 

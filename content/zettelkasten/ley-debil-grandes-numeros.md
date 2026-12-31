@@ -30,15 +30,15 @@ tags:
 ![[ley-debil-grandes-numeros.pdf]]
 
 ## Referencias
-- [convergencia-lp](./convergencia-lp.md)
-- [cor-orden-normas-lp](./cor-orden-normas-lp.md)
-- [desigualdad-minkowski](./desigualdad-minkowski.md)
-- [esp-lp](./esp-lp.md)
-- [esperanza](./esperanza.md)
-- [fn-integrable](./fn-integrable.md)
-- [igualdad-distribucion](./igualdad-distribucion.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [prop-varianza-sum-var-aleatorias-indep](./prop-varianza-sum-var-aleatorias-indep.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
-- [varianza](./varianza.md)
+- [Convergencia en $\mathcal{L}^p$](convergencia-lp)
+- [Corolario del orden de las normas $\mathcal{L}^p$](cor-orden-normas-lp)
+- [Desigualdad de Minkowski](desigualdad-minkowski)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Esperanza](esperanza)
+- [Función integrable](fn-integrable)
+- [Igualdad distribución](igualdad-distribucion)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [Prop varianza sum var aleatorias indep](prop-varianza-sum-var-aleatorias-indep)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
+- [Varianza](varianza)
 

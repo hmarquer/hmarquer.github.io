@@ -25,8 +25,8 @@ tags:
 ![[tautologia.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [satisfaccion](./satisfaccion.md)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Satisfacción](satisfaccion)
 

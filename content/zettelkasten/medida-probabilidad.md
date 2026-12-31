@@ -19,6 +19,6 @@ backlinks:
 ![[medida-probabilidad.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
-- [medida](./medida.md)
+- [Espacio medible](esp-medible)
+- [Medida](medida)
 

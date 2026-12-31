@@ -20,7 +20,7 @@ tags:
 ![[ideal-nilradical.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
-- [nilpotencia-anillos](./nilpotencia-anillos.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
+- [Nilpotencia en anillos](nilpotencia-anillos)
 

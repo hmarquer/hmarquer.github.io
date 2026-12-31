@@ -24,11 +24,11 @@ tags:
 ![[prop-teoria-semantica-generada-estructura-parametros.pdf]]
 
 ## Referencias
-- [ejem-expansion-estructura-parametros](./ejem-expansion-estructura-parametros.md)
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [satisfaccion](./satisfaccion.md)
-- [satisfacibilidad](./satisfacibilidad.md)
-- [teoria-semantica](./teoria-semantica.md)
-- [teoria-semantica-completa](./teoria-semantica-completa.md)
+- [Ejemplo de expansión de una estructura por parámetros](ejem-expansion-estructura-parametros)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Satisfacción](satisfaccion)
+- [Satisfacibilidad](satisfacibilidad)
+- [Teoría semántica](teoria-semantica)
+- [Teoría completa](teoria-semantica-completa)
 

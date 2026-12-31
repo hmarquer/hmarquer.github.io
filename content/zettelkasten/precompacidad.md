@@ -24,7 +24,7 @@ tags:
 ![[precompacidad.pdf]]
 
 ## Referencias
-- [clausura](./clausura.md)
-- [compacidad](./compacidad.md)
-- [esp-topologico](./esp-topologico.md)
+- [Clausura](clausura)
+- [Compacidad](compacidad)
+- [Espacio topológico](esp-topologico)
 

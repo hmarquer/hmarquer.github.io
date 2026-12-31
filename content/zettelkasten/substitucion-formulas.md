@@ -27,9 +27,9 @@ tags:
 ![[substitucion-formulas.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [complejidad](./complejidad.md)
-- [formula](./formula.md)
-- [termino](./termino.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Complejidad](complejidad)
+- [Fórmula](formula)
+- [Término](termino)
+- [Variables](variables)
 

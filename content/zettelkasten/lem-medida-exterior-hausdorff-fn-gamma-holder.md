@@ -22,7 +22,7 @@ tags:
 ![[lem-medida-exterior-hausdorff-fn-gamma-holder.pdf]]
 
 ## Referencias
-- [fn-gamma-holder](./fn-gamma-holder.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
-- [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
+- [Función $\gamma$-Hölder](fn-gamma-holder)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
+- [Medida exterior de Hausdorff con precisión](prop-medida-exterior-hausdorff-precision)
 

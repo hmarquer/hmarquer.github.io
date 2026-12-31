@@ -26,9 +26,9 @@ tags:
 ![[prop-principio-subordinacion.pdf]]
 
 ## Referencias
-- [ejem-rotacion-disco-unidad](./ejem-rotacion-disco-unidad.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [lem-schwarz](./lem-schwarz.md)
-- [subordinacion](./subordinacion.md)
+- [Rotación como automorfismo del disco unidad](ejem-rotacion-disco-unidad)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
+- [Lema de Schwarz](lem-schwarz)
+- [Subordinación](subordinacion)
 

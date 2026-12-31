@@ -18,5 +18,5 @@ tags:
 ![[pnt-acumulacion.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
+- [Espacio topológico](esp-topologico)
 

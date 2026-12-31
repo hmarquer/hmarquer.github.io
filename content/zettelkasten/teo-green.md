@@ -20,9 +20,9 @@ backlinks:
 ![[teo-green.pdf]]
 
 ## Referencias
-- [curva-cerrada](./curva-cerrada.md)
-- [curva-simple](./curva-simple.md)
-- [curva-topologica](./curva-topologica.md)
-- [dominio](./dominio.md)
-- [fn-clase-ck](./fn-clase-ck.md)
+- [Curva cerrada](curva-cerrada)
+- [Curva simple](curva-simple)
+- [Curva topológica](curva-topologica)
+- [Dominio](dominio)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
 

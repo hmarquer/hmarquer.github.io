@@ -26,10 +26,10 @@ tags:
 ![[prop-varianza-sum-var-aleatorias-indep.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [mindependencia-var-aleatorias](./mindependencia-var-aleatorias.md)
-- [obs-linealidad-esperanza](./obs-linealidad-esperanza.md)
-- [prop-esperanza-prod-var-aleatorias-indep](./prop-esperanza-prod-var-aleatorias-indep.md)
-- [prop-formula-varianza](./prop-formula-varianza.md)
-- [varianza](./varianza.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Independencia de más de dos variables aleatorias](mindependencia-var-aleatorias)
+- [Linealidad de la esperanza](obs-linealidad-esperanza)
+- [Prop espacioeranza prod var aleatorias indep](prop-esperanza-prod-var-aleatorias-indep)
+- [Fórmula de la varianza](prop-formula-varianza)
+- [Varianza](varianza)
 

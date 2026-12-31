@@ -17,6 +17,6 @@ backlinks:
 ![[cor-truco-tercio-rectangulo-diadico.pdf]]
 
 ## Referencias
-- [rectangulo-coordenado](./rectangulo-coordenado.md)
-- [teo-truco-tercio-intervalo-diadico](./teo-truco-tercio-intervalo-diadico.md)
+- [$d$-prisma coordenado](rectangulo-coordenado)
+- [Truco del tercio para un intervalo diádico](teo-truco-tercio-intervalo-diadico)
 

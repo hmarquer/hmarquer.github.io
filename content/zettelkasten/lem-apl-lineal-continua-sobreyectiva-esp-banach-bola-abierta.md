@@ -24,9 +24,9 @@ tags:
 ![[lem-apl-lineal-continua-sobreyectiva-esp-banach-bola-abierta.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [clausura](./clausura.md)
-- [con-denso](./con-denso.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-banach](./esp-banach.md)
+- [Bola abierta](bola-abierta)
+- [Clausura](clausura)
+- [Conjunto denso](con-denso)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio de Banach](esp-banach)
 

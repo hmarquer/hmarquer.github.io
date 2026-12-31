@@ -24,9 +24,9 @@ tags:
 ![[prop-formula-varianza.pdf]]
 
 ## Referencias
-- [esperanza](./esperanza.md)
-- [fn-integrable](./fn-integrable.md)
-- [obs-linealidad-esperanza](./obs-linealidad-esperanza.md)
-- [var-aleatoria](./var-aleatoria.md)
-- [varianza](./varianza.md)
+- [Esperanza](esperanza)
+- [Función integrable](fn-integrable)
+- [Linealidad de la esperanza](obs-linealidad-esperanza)
+- [Variable aleatoria](var-aleatoria)
+- [Varianza](varianza)
 

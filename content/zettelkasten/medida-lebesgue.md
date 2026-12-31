@@ -12,7 +12,6 @@ references:
   - sigma-algebra-lebesgue
 backlinks:
   - fn-densidad
-  - lem-aprox-indicatriz-continua-norma-lp
   - lem-diferenciacion-lebesgue-l1-imp-casi-toda-parte
   - operador-maximal-fuerte
   - teo-l2-unico-esp-hilbert
@@ -23,7 +22,7 @@ backlinks:
 ![[medida-lebesgue.pdf]]
 
 ## Referencias
-- [esp-medida-completo](./esp-medida-completo.md)
-- [medida-exterior-lebesgue](./medida-exterior-lebesgue.md)
-- [sigma-algebra-lebesgue](./sigma-algebra-lebesgue.md)
+- [Espacio de medida completo](esp-medida-completo)
+- [Medida exterior de Lebesgue](medida-exterior-lebesgue)
+- [$\sigma$-álgebra de Lebesgue](sigma-algebra-lebesgue)
 

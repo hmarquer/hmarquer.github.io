@@ -22,5 +22,5 @@ tags:
 ![[circunferencia-generalizada.pdf]]
 
 ## Referencias
-- [num-complejos](./num-complejos.md)
+- [Números complejos](num-complejos)
 

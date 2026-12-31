@@ -25,8 +25,8 @@ tags:
 ![[automorfismo-estructuras.pdf]]
 
 ## Referencias
-- [estructura](./estructura.md)
-- [isomorfismo-estructuras](./isomorfismo-estructuras.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [morfismo-estructuras](./morfismo-estructuras.md)
+- [Estructura](estructura)
+- [Isomorfismo estructuras](isomorfismo-estructuras)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Morfismo estructuras](morfismo-estructuras)
 

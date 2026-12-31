@@ -28,9 +28,9 @@ tags:
 ![[desigualdad-jensen-condicional.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [fn-convexa](./fn-convexa.md)
-- [fn-integrable](./fn-integrable.md)
-- [sigma-algebra](./sigma-algebra.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Función convexa](fn-convexa)
+- [Función integrable](fn-integrable)
+- [$\sigma$-álgebra](sigma-algebra)
 

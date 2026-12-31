@@ -24,9 +24,9 @@ tags:
 ![[prop-transformada-fourier-traslacion-modulacion-dilatacion.pdf]]
 
 ## Referencias
-- [dilatacion](./dilatacion.md)
-- [esp-lp](./esp-lp.md)
-- [modulacion](./modulacion.md)
-- [transformada-fourier-l1](./transformada-fourier-l1.md)
-- [traslacion](./traslacion.md)
+- [Dilatación](dilatacion)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Modulación](modulacion)
+- [Transformada de Fourier en $\mathcal{L}^1$](transformada-fourier-l1)
+- [Traslación](traslacion)
 

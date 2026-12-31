@@ -33,6 +33,6 @@ tags:
 ![[fn-recursiva-primitiva.pdf]]
 
 ## Referencias
-- [fn-recursiva-atomica](./fn-recursiva-atomica.md)
-- [teo-recursion](./teo-recursion.md)
+- [Función recursiva atómica](fn-recursiva-atomica)
+- [Teo Recursion](teo-recursion)
 

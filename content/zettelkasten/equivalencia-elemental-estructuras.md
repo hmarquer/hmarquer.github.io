@@ -24,8 +24,8 @@ tags:
 ![[equivalencia-elemental-estructuras.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [satisfaccion](./satisfaccion.md)
-- [teoria-semantica-generada-estructura](./teoria-semantica-generada-estructura.md)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Satisfacción](satisfaccion)
+- [Prop teoria generada estructura](teoria-semantica-generada-estructura)
 

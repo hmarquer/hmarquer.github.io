@@ -17,6 +17,6 @@ backlinks:
 ![[residuo.pdf]]
 
 ## Referencias
-- [serie-laurent](./serie-laurent.md)
-- [singularidad-aislada](./singularidad-aislada.md)
+- [Serie de Laurent](serie-laurent)
+- [Singularidad aislada](singularidad-aislada)
 

@@ -26,8 +26,8 @@ backlinks:
 ![[topologia-producto.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [esp-topologico](./esp-topologico.md)
-- [prop-base-alguna-topologia](./prop-base-alguna-topologia.md)
-- [topologia](./topologia.md)
+- [Base de una topología](base-topologia)
+- [Espacio topológico](esp-topologico)
+- [Condiciones necesarias y suficientes para ser base de alguna topología](prop-base-alguna-topologia)
+- [Topología](topologia)
 

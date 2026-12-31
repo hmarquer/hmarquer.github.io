@@ -26,11 +26,11 @@ tags:
 ![[teo-esp-reflexivo-iff-dual-reflexivo.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [ejem-funcional-evaluacion-bidual](./ejem-funcional-evaluacion-bidual.md)
-- [esp-normado-reflexivo](./esp-normado-reflexivo.md)
-- [norma](./norma.md)
-- [teo-carac-continuidad-apl-lineal](./teo-carac-continuidad-apl-lineal.md)
-- [teo-isometria-biyectiva-reflexividad](./teo-isometria-biyectiva-reflexividad.md)
-- [teo-subespacio-reflexivo](./teo-subespacio-reflexivo.md)
+- [Dual topológico](dual-topologico)
+- [El funcional de evaluación como elemento del bidual](ejem-funcional-evaluacion-bidual)
+- [Espacio normado reflexivo](esp-normado-reflexivo)
+- [Norma](norma)
+- [Caracterización de la continuidad de una aplicación lineal](teo-carac-continuidad-apl-lineal)
+- [Dos espacios normados relacionados por una isometría biyectiva son reflexivos simultáneamente](teo-isometria-biyectiva-reflexividad)
+- [Todo subespacio de un espacio reflexivo es reflexivo](teo-subespacio-reflexivo)
 

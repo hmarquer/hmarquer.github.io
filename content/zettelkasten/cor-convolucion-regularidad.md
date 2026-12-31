@@ -24,11 +24,11 @@ tags:
 ![[cor-convolucion-regularidad.pdf]]
 
 ## Referencias
-- [convolucion](./convolucion.md)
-- [esp-lp](./esp-lp.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-diferenciable](./fn-diferenciable.md)
-- [lem-convolucion](./lem-convolucion.md)
-- [norma-lp](./norma-lp.md)
-- [teo-derivacion-bajo-el-signo-integral](./teo-derivacion-bajo-el-signo-integral.md)
+- [Convolución de dos funciones](convolucion)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función diferenciable](fn-diferenciable)
+- [Propiedades de la convolución](lem-convolucion)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Teorema de derivación bajo el signo integral](teo-derivacion-bajo-el-signo-integral)
 

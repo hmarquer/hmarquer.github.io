@@ -23,8 +23,8 @@ tags:
 ![[fn-suave-soporte-compacto.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [fn-continua-soporte-compacto](./fn-continua-soporte-compacto.md)
-- [fn-suave](./fn-suave.md)
-- [soporte-cerrado](./soporte-cerrado.md)
+- [Compacidad](compacidad)
+- [Fn continua soporte compacto](fn-continua-soporte-compacto)
+- [Fn suave](fn-suave)
+- [Soporte cerrado](soporte-cerrado)
 

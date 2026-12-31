@@ -24,7 +24,7 @@ tags:
 ![[prop-esp-tangente-abierto-isomorfismo.pdf]]
 
 ## Referencias
-- [diferencial-apl-diferenciable](./diferencial-apl-diferenciable.md)
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Diferencial de una aplicación diferenciable](diferencial-apl-diferenciable)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
+- [Variedad diferenciable](variedad-diferenciable)
 

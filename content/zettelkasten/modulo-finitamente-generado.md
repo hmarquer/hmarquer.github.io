@@ -22,5 +22,5 @@ tags:
 ![[modulo-finitamente-generado.pdf]]
 
 ## Referencias
-- [modulo](./modulo.md)
+- [Módulo](modulo)
 

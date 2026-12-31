@@ -23,7 +23,7 @@ tags:
 ![[axiomatizacion-teoria-semantica.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [teoria-semantica](./teoria-semantica.md)
-- [teoria-semantica-generada-enunciados](./teoria-semantica-generada-enunciados.md)
+- [Enunciado](enunciado)
+- [Teoría semántica](teoria-semantica)
+- [Teoría generada por un conjunto de enunciados](teoria-semantica-generada-enunciados)
 

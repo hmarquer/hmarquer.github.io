@@ -19,6 +19,6 @@ tags:
 ![[teo-abiertos-topologia-inicial.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [topologia-inicial](./topologia-inicial.md)
+- [Espacio topológico](esp-topologico)
+- [Topología inicial](topologia-inicial)
 

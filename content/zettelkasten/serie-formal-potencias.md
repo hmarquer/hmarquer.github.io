@@ -30,8 +30,8 @@ tags:
 ![[serie-formal-potencias.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [esp-secuencial](./esp-secuencial.md)
-- [esp-vectorial](./esp-vectorial.md)
-- [serie](./serie.md)
+- [Anillo](anillo)
+- [Espacio secuencial (de sucesiones)](esp-secuencial)
+- [Espacio vectorial](esp-vectorial)
+- [Serie (de sumas parciales)](serie)
 

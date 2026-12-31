@@ -20,7 +20,7 @@ tags:
 ![[probabilidad-total.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [medida](./medida.md)
-- [probabilidad-condicionada](./probabilidad-condicionada.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Medida](medida)
+- [Probabilidad condicionada](probabilidad-condicionada)
 

@@ -17,5 +17,5 @@ backlinks:
 ![[subgrupo.pdf]]
 
 ## Referencias
-- [grupo](./grupo.md)
+- [Grupo](grupo)
 

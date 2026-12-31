@@ -19,7 +19,7 @@ backlinks:
 ![[forma-bilineal.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [cuerpo](./cuerpo.md)
-- [esp-vectorial](./esp-vectorial.md)
+- [Aplicación lineal](apl-lineal)
+- [Cuerpo](cuerpo)
+- [Espacio vectorial](esp-vectorial)
 

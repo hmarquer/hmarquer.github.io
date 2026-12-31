@@ -27,11 +27,11 @@ tags:
 ![[lem-independencia-variables-no-libres.pdf]]
 
 ## Referencias
-- [complejidad](./complejidad.md)
-- [cor-independencia-dominio-evaluacion](./cor-independencia-dominio-evaluacion.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [formula](./formula.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [satisfaccion](./satisfaccion.md)
+- [Complejidad](complejidad)
+- [Corolario de independencia del dominio de evaluación](cor-independencia-dominio-evaluacion)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Fórmula](formula)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Satisfacción](satisfaccion)
 

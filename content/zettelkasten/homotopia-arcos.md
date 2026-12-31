@@ -22,7 +22,7 @@ tags:
 ![[homotopia-arcos.pdf]]
 
 ## Referencias
-- [arco](./arco.md)
-- [esp-topologico](./esp-topologico.md)
-- [homotopia](./homotopia.md)
+- [Arco](arco)
+- [Espacio topológico](esp-topologico)
+- [Homotopía](homotopia)
 

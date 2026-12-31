@@ -24,9 +24,9 @@ tags:
 ![[lem-acotado-dual-imp-acotado.pdf]]
 
 ## Referencias
-- [con-acotado](./con-acotado.md)
-- [dual-topologico](./dual-topologico.md)
-- [ejem-funcional-evaluacion-bidual](./ejem-funcional-evaluacion-bidual.md)
-- [esp-banach](./esp-banach.md)
-- [teo-banach-steinhaus](./teo-banach-steinhaus.md)
+- [Conjunto acotado](con-acotado)
+- [Dual topológico](dual-topologico)
+- [El funcional de evaluación como elemento del bidual](ejem-funcional-evaluacion-bidual)
+- [Espacio de Banach](esp-banach)
+- [Teorema de Banach-Steinhaus](teo-banach-steinhaus)
 

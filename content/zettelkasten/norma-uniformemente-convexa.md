@@ -23,6 +23,6 @@ tags:
 ![[norma-uniformemente-convexa.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
 

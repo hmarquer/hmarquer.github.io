@@ -26,10 +26,10 @@ tags:
 ![[prop-fn-armonica-imp-derivada-holomorfa.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-armonica](./fn-armonica.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [laplaciano](./laplaciano.md)
-- [teo-cauchy-riemann](./teo-cauchy-riemann.md)
+- [Dominio](dominio)
+- [Función armónica](fn-armonica)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función holomorfa](fn-holomorfa)
+- [Laplaciano](laplaciano)
+- [Teorema de Cauchy-Riemann](teo-cauchy-riemann)
 

@@ -23,8 +23,8 @@ tags:
 ![[prop-sistema-ortonormal-isometria.pdf]]
 
 ## Referencias
-- [esp-prehilbert](./esp-prehilbert.md)
-- [isometria](./isometria.md)
-- [sistema-ortonormal](./sistema-ortonormal.md)
-- [subesp-vectorial-generado](./subesp-vectorial-generado.md)
+- [Espacio prehilbert](esp-prehilbert)
+- [Isometría](isometria)
+- [Sistema ortonormal](sistema-ortonormal)
+- [Subespacio vectorial generado](subesp-vectorial-generado)
 

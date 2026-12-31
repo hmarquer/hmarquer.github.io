@@ -27,6 +27,6 @@ tags:
 ![[fn-cubrimiento-landau.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [homeomorfismo](./homeomorfismo.md)
+- [Continuidad](continuidad)
+- [Homeomorfismo](homeomorfismo)
 

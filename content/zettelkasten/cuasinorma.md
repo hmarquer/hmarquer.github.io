@@ -24,5 +24,5 @@ tags:
 ![[cuasinorma.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
+- [Espacio vectorial](esp-vectorial)
 

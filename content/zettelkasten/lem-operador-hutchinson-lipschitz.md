@@ -25,10 +25,10 @@ tags:
 ![[lem-operador-hutchinson-lipschitz.pdf]]
 
 ## Referencias
-- [distancia-hausdorff](./distancia-hausdorff.md)
-- [esp-metrico](./esp-metrico.md)
-- [fn-lipschitz](./fn-lipschitz.md)
-- [relacion-orden](./relacion-orden.md)
-- [semejanza](./semejanza.md)
-- [teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados](./teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados.md)
+- [Distancia de Hausdorff](distancia-hausdorff)
+- [Espacio métrico](esp-metrico)
+- [Función Lipschitz](fn-lipschitz)
+- [Relación de orden](relacion-orden)
+- [Semejanza](semejanza)
+- [La distancia de Hausdorff implica una métrica en el espacio de cerrados acotados](teo-distancia-hausdorff-imp-metrica-esp-con-cerrados-acotados)
 

@@ -24,8 +24,8 @@ tags:
 ![[prop-abs-integral-linea-compleja-leq-longitud.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [integral-linea-compleja-longitud](./integral-linea-compleja-longitud.md)
-- [longitud-camino](./longitud-camino.md)
+- [Camino](camino)
+- [Integral linea compleja](integral-linea-compleja)
+- [Integral linea compleja longitud](integral-linea-compleja-longitud)
+- [Longitud de un camino](longitud-camino)
 

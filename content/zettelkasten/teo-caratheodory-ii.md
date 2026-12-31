@@ -29,14 +29,14 @@ tags:
 ![[teo-caratheodory-ii.pdf]]
 
 ## Referencias
-- [algebra-conjuntos](./algebra-conjuntos.md)
-- [con-caratheodory-medible](./con-caratheodory-medible.md)
-- [esp-medida-completo](./esp-medida-completo.md)
-- [medida](./medida.md)
-- [medida-exterior](./medida-exterior.md)
-- [premedida](./premedida.md)
-- [prop-medida-exterior-asociada](./prop-medida-exterior-asociada.md)
-- [prop-sigma-algebra-caratheodory](./prop-sigma-algebra-caratheodory.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [teo-caratheodory-i](./teo-caratheodory-i.md)
+- [Álgebra de conjuntos](algebra-conjuntos)
+- [Conjunto medible](con-caratheodory-medible)
+- [Espacio de medida completo](esp-medida-completo)
+- [Medida](medida)
+- [Medida exterior](medida-exterior)
+- [Premedida](premedida)
+- [Medida exterior asociada](prop-medida-exterior-asociada)
+- [Prop sigma algebra caratheodory](prop-sigma-algebra-caratheodory)
+- [$\sigma$-álgebra](sigma-algebra)
+- [Teorema de Caratheodory I](teo-caratheodory-i)
 

@@ -23,10 +23,10 @@ tags:
 ![[lem-carac-polo.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
-- [orden-cero-fn-holomorfa](./orden-cero-fn-holomorfa.md)
-- [polo](./polo.md)
-- [singularidad-aislada](./singularidad-aislada.md)
-- [singularidad-evitable](./singularidad-evitable.md)
-- [teo-singularidad-evitable-riemann](./teo-singularidad-evitable-riemann.md)
+- [Función holomorfa](fn-holomorfa)
+- [Orden de un cero de una función holomorfa](orden-cero-fn-holomorfa)
+- [Polo](polo)
+- [Singularidad aislada](singularidad-aislada)
+- [Singularidad evitable](singularidad-evitable)
+- [Teorema de la singularidad evitable de Riemann](teo-singularidad-evitable-riemann)
 

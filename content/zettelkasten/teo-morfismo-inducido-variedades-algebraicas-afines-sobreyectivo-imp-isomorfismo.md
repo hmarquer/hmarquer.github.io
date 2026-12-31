@@ -22,9 +22,9 @@ tags:
 ![[teo-morfismo-inducido-variedades-algebraicas-afines-sobreyectivo-imp-isomorfismo.pdf]]
 
 ## Referencias
-- [cor-isomorfismo-con-algebraicos-afines-iff-isomorfismo-ralgebras](./cor-isomorfismo-con-algebraicos-afines-iff-isomorfismo-ralgebras.md)
-- [isomorfismo-con-algebraicos-afines](./isomorfismo-con-algebraicos-afines.md)
-- [morfismo-con-algebraicos-afines](./morfismo-con-algebraicos-afines.md)
-- [morfismo-inducido-variedades-algebraicas-afines](./morfismo-inducido-variedades-algebraicas-afines.md)
-- [teo-clausura-zariski-morfismo-variedades-algebraicas-afines](./teo-clausura-zariski-morfismo-variedades-algebraicas-afines.md)
+- [Cor isomorfismo variedades algebraicas afines iff isomorfismo ralgebras](cor-isomorfismo-con-algebraicos-afines-iff-isomorfismo-ralgebras)
+- [Isomorfismo de variedades algebraicas afines](isomorfismo-con-algebraicos-afines)
+- [Morfismo de variedades algebraicas afines](morfismo-con-algebraicos-afines)
+- [Morfismo de $K$-álgebras inducido por un morfismo de variedades algebraicas afines](morfismo-inducido-variedades-algebraicas-afines)
+- [Fórmula para la clausura de Zariski de un morfismo de variedades algebraicas afines](teo-clausura-zariski-morfismo-variedades-algebraicas-afines)
 

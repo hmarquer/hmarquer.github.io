@@ -27,7 +27,7 @@ tags:
 ![[conexion-simple.pdf]]
 
 ## Referencias
-- [conexion-arcos](./conexion-arcos.md)
-- [esp-topologico](./esp-topologico.md)
-- [primer-grupo-fundamental](./primer-grupo-fundamental.md)
+- [Conexión por arcos](conexion-arcos)
+- [Espacio topológico](esp-topologico)
+- [Primer grupo fundamental](primer-grupo-fundamental)
 

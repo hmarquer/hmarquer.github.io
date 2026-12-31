@@ -19,6 +19,6 @@ tags:
 ![[lem-prod-combinacion-convexa-prod-finito-blaschke.pdf]]
 
 ## Referencias
-- [combinacion-convexa](./combinacion-convexa.md)
-- [producto-finito-blaschke](./producto-finito-blaschke.md)
+- [Combinación convexa](combinacion-convexa)
+- [Producto finito de Blaschke](producto-finito-blaschke)
 

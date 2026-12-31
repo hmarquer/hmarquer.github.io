@@ -29,9 +29,9 @@ tags:
 ![[esp-metrizable.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [esp-topologico](./esp-topologico.md)
-- [metrica](./metrica.md)
-- [topologia](./topologia.md)
-- [topologia-metrica](./topologia-metrica.md)
+- [Base de una topología](base-topologia)
+- [Espacio topológico](esp-topologico)
+- [Métrica](metrica)
+- [Topología](topologia)
+- [Topología métrica](topologia-metrica)
 

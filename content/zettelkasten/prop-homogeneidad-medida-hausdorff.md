@@ -22,9 +22,9 @@ tags:
 ![[prop-homogeneidad-medida-hausdorff.pdf]]
 
 ## Referencias
-- [diametro-con](./diametro-con.md)
-- [homogeneidad](./homogeneidad.md)
-- [medida-hausdorff](./medida-hausdorff.md)
-- [prop-medida-exterior-hausdorff](./prop-medida-exterior-hausdorff.md)
-- [prop-medida-exterior-hausdorff-precision](./prop-medida-exterior-hausdorff-precision.md)
+- [Diámetro de un conjunto](diametro-con)
+- [Homogeneidad](homogeneidad)
+- [Medida de Hausdorff](medida-hausdorff)
+- [Medida exterior de Hausdorff](prop-medida-exterior-hausdorff)
+- [Medida exterior de Hausdorff con precisión](prop-medida-exterior-hausdorff-precision)
 

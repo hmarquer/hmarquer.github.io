@@ -25,12 +25,12 @@ tags:
 ![[cor-subestructura-modelo-teoria-universal.pdf]]
 
 ## Referencias
-- [enunciado](./enunciado.md)
-- [estructura](./estructura.md)
-- [formula-universal](./formula-universal.md)
-- [lem-preservacion-formulas-universales-subestructuras](./lem-preservacion-formulas-universales-subestructuras.md)
-- [modelo](./modelo.md)
-- [subestructura](./subestructura.md)
-- [teoria-semantica-generada-enunciados](./teoria-semantica-generada-enunciados.md)
-- [teoria-semantica-universal](./teoria-semantica-universal.md)
+- [Enunciado](enunciado)
+- [Estructura](estructura)
+- [Fórmula universal](formula-universal)
+- [Preservación de fórmulas universales en subestructuras](lem-preservacion-formulas-universales-subestructuras)
+- [Modelo](modelo)
+- [Subestructura](subestructura)
+- [Teoría generada por un conjunto de enunciados](teoria-semantica-generada-enunciados)
+- [Teoría universal](teoria-semantica-universal)
 

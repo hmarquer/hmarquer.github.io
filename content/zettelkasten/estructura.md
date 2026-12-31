@@ -80,7 +80,7 @@ tags:
 ![[estructura.pdf]]
 
 ## Referencias
-- [constante](./constante.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [signatura](./signatura.md)
+- [Constante](constante)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Signatura](signatura)
 

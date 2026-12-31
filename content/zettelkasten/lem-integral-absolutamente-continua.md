@@ -22,7 +22,7 @@ tags:
 ![[lem-integral-absolutamente-continua.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-integrable](./fn-integrable.md)
-- [lem-fn-integrable-iff-lim-colas-0](./lem-fn-integrable-iff-lim-colas-0.md)
+- [Espacio de medida](esp-medida)
+- [Función integrable](fn-integrable)
+- [Lem fn integrable iff lim colas 0](lem-fn-integrable-iff-lim-colas-0)
 

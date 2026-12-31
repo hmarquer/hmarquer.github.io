@@ -24,11 +24,11 @@ tags:
 ![[prop-con-algebraico-afin-carac-definido-subcuerpo.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [con-algebraico-afin](./con-algebraico-afin.md)
-- [con-algebraico-afin-definido-subcuerpo](./con-algebraico-afin-definido-subcuerpo.md)
-- [cuerpo](./cuerpo.md)
-- [ideal-anulacion](./ideal-anulacion.md)
-- [ideal-anulacion-subcuerpo](./ideal-anulacion-subcuerpo.md)
-- [subcuerpo](./subcuerpo.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Conjunto algebraico afín](con-algebraico-afin)
+- [Con algebraico afín definido subcuerpo](con-algebraico-afin-definido-subcuerpo)
+- [Cuerpo](cuerpo)
+- [Ideal de anulación](ideal-anulacion)
+- [Ideal de anulación sobre un subcuerpo](ideal-anulacion-subcuerpo)
+- [Subcuerpo](subcuerpo)
 

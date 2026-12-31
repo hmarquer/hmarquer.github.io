@@ -17,6 +17,6 @@ backlinks:
 ![[independencia-2a2-sucesos.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [independencia-sucesos](./independencia-sucesos.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Independencia de sucesos](independencia-sucesos)
 

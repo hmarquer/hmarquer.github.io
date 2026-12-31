@@ -16,7 +16,7 @@ references:
 ![[teo-reflexion-schwarz.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [fn-entera](./fn-entera.md)
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Continuidad](continuidad)
+- [Función entera](fn-entera)
+- [Función holomorfa](fn-holomorfa)
 

@@ -21,6 +21,6 @@ tags:
 ![[formula-prenexa.pdf]]
 
 ## Referencias
-- [formula](./formula.md)
-- [formula-sin-cuantificadores](./formula-sin-cuantificadores.md)
+- [Fórmula](formula)
+- [Fórmula sin cuantificadores](formula-sin-cuantificadores)
 

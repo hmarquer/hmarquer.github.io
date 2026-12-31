@@ -22,8 +22,8 @@ tags:
 ![[prop-dual-c0-l1-sucesiones.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-c0](./esp-c0.md)
-- [esp-lp](./esp-lp.md)
-- [norma](./norma.md)
+- [Dual topológico](dual-topologico)
+- [Espacio c0](esp-c0)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Norma](norma)
 

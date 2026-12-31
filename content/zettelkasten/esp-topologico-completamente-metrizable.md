@@ -23,7 +23,7 @@ tags:
 ![[esp-topologico-completamente-metrizable.pdf]]
 
 ## Referencias
-- [completitud-metrica](./completitud-metrica.md)
-- [esp-metrizable](./esp-metrizable.md)
-- [esp-topologico](./esp-topologico.md)
+- [Completitud métrica](completitud-metrica)
+- [Espacio topológico metrizable](esp-metrizable)
+- [Espacio topológico](esp-topologico)
 

@@ -24,7 +24,7 @@ tags:
 ![[independencia-pi-sistemas.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [independencia-sucesos](./independencia-sucesos.md)
-- [pi-sistema](./pi-sistema.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Independencia de sucesos](independencia-sucesos)
+- [$\pi$-sistema](pi-sistema)
 

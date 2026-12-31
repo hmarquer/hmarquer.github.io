@@ -2,24 +2,20 @@
 title: 'Fn continua soporte compacto'
 filename: 'fn-continua-soporte-compacto'
 created: '2025-11-01 00:00:00'
-last_edit_date: '2026-09-03T09:44:22.595457295+00:00'
-last_build_date_pdf: '2026-09-15T23:12:49.566736687+00:00'
+last_edit_date: '2026-12-31T13:47:51.131496784+00:00'
+last_build_date_pdf: '2026-12-31T13:47:58.975408125+00:00'
 labels:
   - defn:fn-continua-soporte-compacto
 references:
   - compacidad
   - continuidad
-  - esp-medible
-  - sigma-algebra-borel
   - soporte-cerrado
 backlinks:
   - ejem-transformada-fourier-indicatriz-intervalo
   - fn-suave-soporte-compacto
   - lem-aprox-indicatriz-compacto-abierto-continua
-  - lem-aprox-indicatriz-continua
   - lem-aprox-indicatriz-continua-norma-lp
   - teo-diferenciacion-lebesgue-rn
-  - teo-fn-continua-soporte-compacto-denso-lp
 projects:
   - 4.1-variable-real
 tags:
@@ -30,9 +26,7 @@ tags:
 ![[fn-continua-soporte-compacto.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [continuidad](./continuidad.md)
-- [esp-medible](./esp-medible.md)
-- [sigma-algebra-borel](./sigma-algebra-borel.md)
-- [soporte-cerrado](./soporte-cerrado.md)
+- [Compacidad](compacidad)
+- [Continuidad](continuidad)
+- [Soporte cerrado](soporte-cerrado)
 

@@ -20,7 +20,7 @@ tags:
 ![[ejer-desigualdad-schwarz-pick.pdf]]
 
 ## Referencias
-- [clase-schur](./clase-schur.md)
-- [ejer-identidad-auxiliar-disco-unidad](./ejer-identidad-auxiliar-disco-unidad.md)
-- [teo-schwarz-pick](./teo-schwarz-pick.md)
+- [La clase de Schur](clase-schur)
+- [Ejer identidad auxiliar disco unidad](ejer-identidad-auxiliar-disco-unidad)
+- [Teorema de Schwarz-Pick](teo-schwarz-pick)
 

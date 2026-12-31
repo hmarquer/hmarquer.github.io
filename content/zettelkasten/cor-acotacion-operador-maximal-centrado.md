@@ -25,10 +25,10 @@ tags:
 ![[cor-acotacion-operador-maximal-centrado.pdf]]
 
 ## Referencias
-- [cor-operador-maximal-bolas-tipo-fuerte](./cor-operador-maximal-bolas-tipo-fuerte.md)
-- [lem-comparacion-operador-maximal-bolas-centrado](./lem-comparacion-operador-maximal-bolas-centrado.md)
-- [operador-maximal-centrado](./operador-maximal-centrado.md)
-- [operador-tipo-debil](./operador-tipo-debil.md)
-- [operador-tipo-fuerte](./operador-tipo-fuerte.md)
-- [teo-operador-maximal-bolas-tipo-debil-1-1](./teo-operador-maximal-bolas-tipo-debil-1-1.md)
+- [Cor operador maximal bolas tipo fuerte](cor-operador-maximal-bolas-tipo-fuerte)
+- [Lem comparacion operador maximal bolas centrado](lem-comparacion-operador-maximal-bolas-centrado)
+- [Operador maximal centrado](operador-maximal-centrado)
+- [Operador tipo débil](operador-tipo-debil)
+- [Operador tipo fuerte](operador-tipo-fuerte)
+- [Teo operador maximal bolas tipo debil 1 1](teo-operador-maximal-bolas-tipo-debil-1-1)
 

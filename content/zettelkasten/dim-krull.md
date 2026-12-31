@@ -26,8 +26,8 @@ tags:
 ![[dim-krull.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [cadena](./cadena.md)
-- [ideal-primo](./ideal-primo.md)
-- [long-cadena-ideales-primos](./long-cadena-ideales-primos.md)
+- [Anillo](anillo)
+- [Cadena](cadena)
+- [Ideal primo](ideal-primo)
+- [Longitud de una cadena de ideales primos](long-cadena-ideales-primos)
 

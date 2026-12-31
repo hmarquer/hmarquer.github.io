@@ -29,13 +29,13 @@ tags:
 ![[lem-sigma-algebra-parada-esperanza-condicionada.pdf]]
 
 ## Referencias
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [filtracion](./filtracion.md)
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [lem-esperanza-condicionada](./lem-esperanza-condicionada.md)
-- [proceso-estocastico-adaptado](./proceso-estocastico-adaptado.md)
-- [sigma-algebra-tiempo-parada](./sigma-algebra-tiempo-parada.md)
-- [tiempo-parada](./tiempo-parada.md)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Filtración](filtracion)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Propiedades de la esperanza condicionada](lem-esperanza-condicionada)
+- [Proceso estocástico adaptado](proceso-estocastico-adaptado)
+- [$\sigma$-álgebra de parada](sigma-algebra-tiempo-parada)
+- [Tiempo parada](tiempo-parada)
 

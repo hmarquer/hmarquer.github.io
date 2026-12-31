@@ -21,8 +21,8 @@ tags:
 ![[ejem-fn-young-conjugadas.pdf]]
 
 ## Referencias
-- [ejem-fn-young](./ejem-fn-young.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [fn-young](./fn-young.md)
-- [transformada-legendre](./transformada-legendre.md)
+- [Ejemplo clásico de función de Young](ejem-fn-young)
+- [Exponente conjugado](exponente-conjugado)
+- [Fn young](fn-young)
+- [Transformada legendre](transformada-legendre)
 

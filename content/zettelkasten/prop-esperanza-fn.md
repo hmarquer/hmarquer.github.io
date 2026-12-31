@@ -32,12 +32,12 @@ tags:
 ![[prop-esperanza-fn.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [esperanza](./esperanza.md)
-- [fn-medible](./fn-medible.md)
-- [fn-simple](./fn-simple.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [medida-inducida](./medida-inducida.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Esperanza](esperanza)
+- [Función medible](fn-medible)
+- [Función simple](fn-simple)
+- [Linealidad de la integral](linealidad-integral)
+- [Medida inducida](medida-inducida)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
+- [Variable aleatoria](var-aleatoria)
 

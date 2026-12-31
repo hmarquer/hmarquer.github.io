@@ -24,8 +24,8 @@ tags:
 ![[teo-existencia-unicidad-estructura-diferenciable.pdf]]
 
 ## Referencias
-- [atlas-diferenciable](./atlas-diferenciable.md)
-- [c-infty-compatibilidad](./c-infty-compatibilidad.md)
-- [esp-topologico](./esp-topologico.md)
-- [estructura-diferenciable](./estructura-diferenciable.md)
+- [Atlas diferenciable](atlas-diferenciable)
+- [Compatibilidad $\mathcal{C}^\infty$ entre cartas](c-infty-compatibilidad)
+- [Espacio topológico](esp-topologico)
+- [Estructura diferenciable](estructura-diferenciable)
 

@@ -27,5 +27,5 @@ tags:
 ![[lem-ideal.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
+- [Anillo](anillo)
 

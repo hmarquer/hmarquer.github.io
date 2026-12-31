@@ -16,7 +16,7 @@ references:
 ![[fn-meromorfa.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [polo](./polo.md)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Polo](polo)
 

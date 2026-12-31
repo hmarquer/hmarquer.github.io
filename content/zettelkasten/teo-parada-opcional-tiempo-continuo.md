@@ -25,10 +25,10 @@ tags:
 ![[teo-parada-opcional-tiempo-continuo.pdf]]
 
 ## Referencias
-- [esperanza-condicionada-sigma-algebra](./esperanza-condicionada-sigma-algebra.md)
-- [filtracion-tiempo-continuo](./filtracion-tiempo-continuo.md)
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [submartingala-tiempo-continuo](./submartingala-tiempo-continuo.md)
-- [tiempo-parada-continuo](./tiempo-parada-continuo.md)
-- [tiempo-parada-opcional](./tiempo-parada-opcional.md)
+- [Esperanza condicionada a una $\sigma$-álgebra](esperanza-condicionada-sigma-algebra)
+- [Filtración tiempo continuo](filtracion-tiempo-continuo)
+- [Fn continua derecha](fn-continua-derecha)
+- [Submartingala tiempo continuo](submartingala-tiempo-continuo)
+- [Tiempo parada continuo](tiempo-parada-continuo)
+- [Tiempo parada opcional](tiempo-parada-opcional)
 

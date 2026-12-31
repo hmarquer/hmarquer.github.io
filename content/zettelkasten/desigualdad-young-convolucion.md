@@ -25,8 +25,8 @@ tags:
 ![[desigualdad-young-convolucion.pdf]]
 
 ## Referencias
-- [convolucion](./convolucion.md)
-- [esp-lp](./esp-lp.md)
-- [norma-lp](./norma-lp.md)
-- [teo-fubini](./teo-fubini.md)
+- [Convolución de dos funciones](convolucion)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Teorema de Fubini](teo-fubini)
 

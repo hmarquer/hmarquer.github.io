@@ -22,7 +22,7 @@ tags:
 ![[teo-entre-liouville-picard.pdf]]
 
 ## Referencias
-- [fn-entera](./fn-entera.md)
-- [radio-interno](./radio-interno.md)
-- [teo-cubrimiento-bloch-invariante](./teo-cubrimiento-bloch-invariante.md)
+- [Función entera](fn-entera)
+- [Radio Interno](radio-interno)
+- [Teorema del cubrimiento de Bloch invariante](teo-cubrimiento-bloch-invariante)
 

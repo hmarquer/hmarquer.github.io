@@ -35,7 +35,7 @@ tags:
 ![[completitud-metrica.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [metrica](./metrica.md)
-- [sucesion-cauchy](./sucesion-cauchy.md)
+- [Convergencia](convergencia)
+- [Métrica](metrica)
+- [Sucesión de Cauchy](sucesion-cauchy)
 

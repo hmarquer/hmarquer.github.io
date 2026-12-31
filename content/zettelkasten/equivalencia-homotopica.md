@@ -21,6 +21,6 @@ tags:
 ![[equivalencia-homotopica.pdf]]
 
 ## Referencias
-- [apl-homotopas](./apl-homotopas.md)
-- [continuidad](./continuidad.md)
+- [Aplicaciones homótopas](apl-homotopas)
+- [Continuidad](continuidad)
 

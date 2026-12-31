@@ -17,8 +17,8 @@ references:
 ![[variedad-riemanniana.pdf]]
 
 ## Referencias
-- [esp-tangente-variedad](./esp-tangente-variedad.md)
-- [fn-diferenciable-variedad](./fn-diferenciable-variedad.md)
-- [prod-escalar](./prod-escalar.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Espacio tangente a una variedad diferenciable](esp-tangente-variedad)
+- [Función diferenciable en una variedad](fn-diferenciable-variedad)
+- [Producto escalar](prod-escalar)
+- [Variedad diferenciable](variedad-diferenciable)
 

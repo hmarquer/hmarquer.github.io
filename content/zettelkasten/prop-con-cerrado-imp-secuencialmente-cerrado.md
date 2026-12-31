@@ -18,7 +18,7 @@ backlinks:
 ![[prop-con-cerrado-imp-secuencialmente-cerrado.pdf]]
 
 ## Referencias
-- [con-cerrado](./con-cerrado.md)
-- [con-secuencialmente-cerrado](./con-secuencialmente-cerrado.md)
-- [esp-topologico](./esp-topologico.md)
+- [Conjunto cerrado](con-cerrado)
+- [Conjunto secuencialmente cerrado](con-secuencialmente-cerrado)
+- [Espacio topológico](esp-topologico)
 

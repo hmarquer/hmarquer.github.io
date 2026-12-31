@@ -15,6 +15,6 @@ references:
 ![[ejem-metrica-euclidea-rn.pdf]]
 
 ## Referencias
-- [ejem-metrica-p-adica-rn](./ejem-metrica-p-adica-rn.md)
-- [metrica](./metrica.md)
+- [Ejem Metrica P Adica Rn](ejem-metrica-p-adica-rn)
+- [Métrica](metrica)
 

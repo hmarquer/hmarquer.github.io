@@ -43,7 +43,7 @@ tags:
 ![[integral.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [fn-simple](./fn-simple.md)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Función simple](fn-simple)
 

@@ -26,6 +26,6 @@ backlinks:
 ![[fn-continua-derecha.pdf]]
 
 ## Referencias
-- [esp-topologico](./esp-topologico.md)
-- [relacion-orden](./relacion-orden.md)
+- [Espacio topológico](esp-topologico)
+- [Relación de orden](relacion-orden)
 

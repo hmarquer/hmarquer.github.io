@@ -19,6 +19,6 @@ tags:
 ![[obs-comparacion-metricas-pseudohiperbolica-euclidea.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
+- [Compacidad](compacidad)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
 

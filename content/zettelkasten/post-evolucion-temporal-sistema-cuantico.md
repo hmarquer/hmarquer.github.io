@@ -21,8 +21,8 @@ tags:
 ![[post-evolucion-temporal-sistema-cuantico.pdf]]
 
 ## Referencias
-- [esp-hilbert](./esp-hilbert.md)
-- [esp-proyectivo](./esp-proyectivo.md)
-- [operador-unitario](./operador-unitario.md)
-- [post-sistema-cuantico](./post-sistema-cuantico.md)
+- [Espacio de Hilbert](esp-hilbert)
+- [Espacio proyectivo](esp-proyectivo)
+- [Operador unitario](operador-unitario)
+- [Postulado sobre sistemas cuánticos](post-sistema-cuantico)
 

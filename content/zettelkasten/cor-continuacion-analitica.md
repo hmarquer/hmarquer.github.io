@@ -24,5 +24,5 @@ tags:
 ![[cor-continuacion-analitica.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
+- [Dominio](dominio)
 

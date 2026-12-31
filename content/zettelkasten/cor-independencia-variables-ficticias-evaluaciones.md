@@ -27,12 +27,12 @@ tags:
 ![[cor-independencia-variables-ficticias-evaluaciones.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [estructura](./estructura.md)
-- [evaluacion](./evaluacion.md)
-- [interpretacion-terminos](./interpretacion-terminos.md)
-- [lenguaje-primer-orden](./lenguaje-primer-orden.md)
-- [termino](./termino.md)
-- [variable-simple-termino-real-ficticia](./variable-simple-termino-real-ficticia.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Estructura](estructura)
+- [Evaluación](evaluacion)
+- [Interpretación de términos](interpretacion-terminos)
+- [Lenguaje primer orden](lenguaje-primer-orden)
+- [Término](termino)
+- [Tipo de variable simple en un término: real o ficticia](variable-simple-termino-real-ficticia)
+- [Variables](variables)
 

@@ -24,5 +24,5 @@ tags:
 ![[clase-schur.pdf]]
 
 ## Referencias
-- [fn-holomorfa](./fn-holomorfa.md)
+- [Función holomorfa](fn-holomorfa)
 

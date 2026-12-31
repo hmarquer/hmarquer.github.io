@@ -25,12 +25,12 @@ tags:
 ![[lem-subvariedad-diferenciable-imp-variedad-diferenciable.pdf]]
 
 ## Referencias
-- [embebimiento](./embebimiento.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [estructura-diferenciable](./estructura-diferenciable.md)
-- [herencia-segundo-numerable](./herencia-segundo-numerable.md)
-- [prop-estructura-diferenciable-inducida-homeomorfismo](./prop-estructura-diferenciable-inducida-homeomorfismo.md)
-- [subvariedad-diferenciable](./subvariedad-diferenciable.md)
-- [topologia-subespacio](./topologia-subespacio.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Embebimiento](embebimiento)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Estructura diferenciable](estructura-diferenciable)
+- [La propiedad de segundo numerable es hereditaria](herencia-segundo-numerable)
+- [Estructura diferenciable inducida por un homeomorfismo](prop-estructura-diferenciable-inducida-homeomorfismo)
+- [Subvariedad](subvariedad-diferenciable)
+- [Topología del subespacio](topologia-subespacio)
+- [Variedad diferenciable](variedad-diferenciable)
 

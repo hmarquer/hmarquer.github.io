@@ -35,8 +35,8 @@ tags:
 ![[fn-armonica.pdf]]
 
 ## Referencias
-- [fn-clase-ck](./fn-clase-ck.md)
-- [fn-subarmonica](./fn-subarmonica.md)
-- [fn-superarmonica](./fn-superarmonica.md)
-- [laplaciano](./laplaciano.md)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Función subarmónica](fn-subarmonica)
+- [Función superarmónica](fn-superarmonica)
+- [Laplaciano](laplaciano)
 

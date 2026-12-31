@@ -37,6 +37,6 @@ tags:
 ![[lem-involucion-disco-unidad.pdf]]
 
 ## Referencias
-- [automorfismo-disco-unidad](./automorfismo-disco-unidad.md)
-- [involucion-disco-unidad](./involucion-disco-unidad.md)
+- [Automorfismo disco unidad](automorfismo-disco-unidad)
+- [Involución del disco unidad](involucion-disco-unidad)
 

@@ -20,7 +20,7 @@ tags:
 ![[obs-metrica-pseudohiperbolica-induce-topologia-usual.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [prop-bola-pseudohiperbolica-bola-euclidea](./prop-bola-pseudohiperbolica-bola-euclidea.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
+- [Bola abierta](bola-abierta)
+- [Prop bola pseudohiperbolica bola euclidea](prop-bola-pseudohiperbolica-bola-euclidea)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
 

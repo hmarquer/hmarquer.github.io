@@ -20,7 +20,7 @@ tags:
 ![[lem-producto-ideales.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal-generado](./ideal-generado.md)
-- [producto-ideales](./producto-ideales.md)
+- [Anillo](anillo)
+- [Ideal generado](ideal-generado)
+- [Producto de ideales](producto-ideales)
 

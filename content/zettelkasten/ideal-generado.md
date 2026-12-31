@@ -34,6 +34,6 @@ tags:
 ![[ideal-generado.pdf]]
 
 ## Referencias
-- [anillo](./anillo.md)
-- [ideal](./ideal.md)
+- [Anillo](anillo)
+- [Ideal](ideal)
 

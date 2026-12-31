@@ -24,9 +24,9 @@ tags:
 ![[lem-unicidad-armonica.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-armonica](./fn-armonica.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [prop-fn-armonica-imp-derivada-holomorfa](./prop-fn-armonica-imp-derivada-holomorfa.md)
-- [teo-ceros-aislados](./teo-ceros-aislados.md)
+- [Dominio](dominio)
+- [Función armónica](fn-armonica)
+- [Función holomorfa](fn-holomorfa)
+- [Función holomorfa a partir de función armónica](prop-fn-armonica-imp-derivada-holomorfa)
+- [Principio de los ceros aislados](teo-ceros-aislados)
 

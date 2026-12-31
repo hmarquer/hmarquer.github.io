@@ -26,10 +26,10 @@ tags:
 ![[operador-maximal-centrado.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [esp-medida](./esp-medida.md)
-- [fn-medible](./fn-medible.md)
-- [media-integral](./media-integral.md)
-- [metrica](./metrica.md)
-- [relacion-orden](./relacion-orden.md)
+- [Bola abierta](bola-abierta)
+- [Espacio de medida](esp-medida)
+- [Función medible](fn-medible)
+- [Media integral](media-integral)
+- [Métrica](metrica)
+- [Relación de orden](relacion-orden)
 

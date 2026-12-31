@@ -27,10 +27,10 @@ tags:
 ![[prop-criterio-dini.pdf]]
 
 ## Referencias
-- [convergencia-puntual](./convergencia-puntual.md)
-- [esp-lp](./esp-lp.md)
-- [lem-formula-nucleo-dirichlet](./lem-formula-nucleo-dirichlet.md)
-- [lem-riemann-lebesgue-l1](./lem-riemann-lebesgue-l1.md)
-- [obs-integral-nucleo-dirichlet](./obs-integral-nucleo-dirichlet.md)
-- [serie-fourier-l1](./serie-fourier-l1.md)
+- [Convergencia puntual de funciones](convergencia-puntual)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Fórmula del núcleo de Dirichlet](lem-formula-nucleo-dirichlet)
+- [Lem riemann lebesgue l1](lem-riemann-lebesgue-l1)
+- [Integral del núcleo de Dirichlet](obs-integral-nucleo-dirichlet)
+- [Serie de Fourier en $\mathcal{L}^1$](serie-fourier-l1)
 

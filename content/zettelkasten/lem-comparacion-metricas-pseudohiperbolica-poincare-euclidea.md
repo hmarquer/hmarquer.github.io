@@ -21,6 +21,6 @@ tags:
 ![[lem-comparacion-metricas-pseudohiperbolica-poincare-euclidea.pdf]]
 
 ## Referencias
-- [prop-metrica-poincare](./prop-metrica-poincare.md)
-- [prop-metrica-pseudohiperbolica-disco-unidad](./prop-metrica-pseudohiperbolica-disco-unidad.md)
+- [Prop metrica poincare](prop-metrica-poincare)
+- [Prop metrica pseudohiperbolica disco unidad](prop-metrica-pseudohiperbolica-disco-unidad)
 

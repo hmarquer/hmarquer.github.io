@@ -13,7 +13,6 @@ backlinks:
   - lem-aprox-fn-simple
   - prop-esperanza-fn
   - prop-fn-simples-denso-lp
-  - teo-fn-continua-soporte-compacto-denso-lp
   - teo-medida-inducida-integral-fn-medible
 projects:
   - 3.2-probabilidad-ii
@@ -29,5 +28,5 @@ tags:
 ![[fn-simple.pdf]]
 
 ## Referencias
-- [esp-medible](./esp-medible.md)
+- [Espacio medible](esp-medible)
 

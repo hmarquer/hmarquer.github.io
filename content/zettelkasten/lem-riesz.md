@@ -22,7 +22,7 @@ tags:
 ![[lem-riesz.pdf]]
 
 ## Referencias
-- [esp-vectorial](./esp-vectorial.md)
-- [norma](./norma.md)
-- [subesp-vectorial](./subesp-vectorial.md)
+- [Espacio vectorial](esp-vectorial)
+- [Norma](norma)
+- [Subespacio vectorial](subesp-vectorial)
 

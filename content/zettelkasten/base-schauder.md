@@ -21,6 +21,6 @@ tags:
 ![[base-schauder.pdf]]
 
 ## Referencias
-- [convergencia-serie](./convergencia-serie.md)
-- [esp-banach](./esp-banach.md)
+- [Convergencia-serie](convergencia-serie)
+- [Espacio de Banach](esp-banach)
 

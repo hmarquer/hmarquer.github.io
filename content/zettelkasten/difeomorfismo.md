@@ -31,6 +31,6 @@ tags:
 ![[difeomorfismo.pdf]]
 
 ## Referencias
-- [apl-diferenciable](./apl-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Aplicación diferenciable](apl-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
 

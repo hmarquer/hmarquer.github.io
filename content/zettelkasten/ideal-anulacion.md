@@ -33,6 +33,6 @@ tags:
 ![[ideal-anulacion.pdf]]
 
 ## Referencias
-- [anillo-polinomios](./anillo-polinomios.md)
-- [esp-afin](./esp-afin.md)
+- [Anillo polinomios](anillo-polinomios)
+- [Espacio afín](esp-afin)
 

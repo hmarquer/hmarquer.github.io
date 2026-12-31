@@ -23,10 +23,10 @@ tags:
 ![[teo-cauchy-goursat-disco.pdf]]
 
 ## Referencias
-- [camino](./camino.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [regla-barrow-compleja](./regla-barrow-compleja.md)
-- [teo-fn-holomorfa-imp-exists-primitiva](./teo-fn-holomorfa-imp-exists-primitiva.md)
+- [Camino](camino)
+- [Curva cerrada](curva-cerrada)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Regla de Barrow compleja](regla-barrow-compleja)
+- [Toda función holomorfa tiene primitiva holomorfa](teo-fn-holomorfa-imp-exists-primitiva)
 

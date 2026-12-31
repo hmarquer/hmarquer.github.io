@@ -20,7 +20,7 @@ tags:
 ![[ejem-propiedad-vq-bolas.pdf]]
 
 ## Referencias
-- [bola-abierta](./bola-abierta.md)
-- [lem-cubrimiento-vitali](./lem-cubrimiento-vitali.md)
-- [propiedad-cubridora-vq](./propiedad-cubridora-vq.md)
+- [Bola abierta](bola-abierta)
+- [Lema del cubrimiento de Vitali](lem-cubrimiento-vitali)
+- [Propiedad cubridora $V_q$](propiedad-cubridora-vq)
 

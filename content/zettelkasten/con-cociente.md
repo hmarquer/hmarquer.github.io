@@ -18,6 +18,6 @@ backlinks:
 ![[con-cociente.pdf]]
 
 ## Referencias
-- [clase-equivalencia](./clase-equivalencia.md)
-- [relacion-equivalencia](./relacion-equivalencia.md)
+- [Clase equivalencia](clase-equivalencia)
+- [Relación de equivalencia](relacion-equivalencia)
 

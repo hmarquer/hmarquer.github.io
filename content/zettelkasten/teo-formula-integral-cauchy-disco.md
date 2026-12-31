@@ -25,8 +25,8 @@ tags:
 ![[teo-formula-integral-cauchy-disco.pdf]]
 
 ## Referencias
-- [con-convexo](./con-convexo.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [teo-cauchy-goursat-convexo](./teo-cauchy-goursat-convexo.md)
+- [Conjunto convexo](con-convexo)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Teo cauchy goursat convexo](teo-cauchy-goursat-convexo)
 

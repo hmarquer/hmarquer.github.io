@@ -104,6 +104,6 @@ tags:
 ![[fn-holomorfa.pdf]]
 
 ## Referencias
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [num-complejos](./num-complejos.md)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Números complejos](num-complejos)
 

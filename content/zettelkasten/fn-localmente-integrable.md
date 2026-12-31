@@ -19,8 +19,8 @@ backlinks:
 ![[fn-localmente-integrable.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [topologia](./topologia.md)
+- [Espacio de medida](esp-medida)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Topología](topologia)
 

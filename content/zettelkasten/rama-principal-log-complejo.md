@@ -23,7 +23,7 @@ tags:
 ![[rama-principal-log-complejo.pdf]]
 
 ## Referencias
-- [log-complejo](./log-complejo.md)
-- [num-complejos](./num-complejos.md)
-- [rama-log-complejo](./rama-log-complejo.md)
+- [Logaritmo complejo](log-complejo)
+- [Números complejos](num-complejos)
+- [Rama del logaritmo complejo](rama-log-complejo)
 

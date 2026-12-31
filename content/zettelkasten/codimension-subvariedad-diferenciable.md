@@ -21,6 +21,6 @@ tags:
 ![[codimension-subvariedad-diferenciable.pdf]]
 
 ## Referencias
-- [subvariedad-diferenciable](./subvariedad-diferenciable.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Subvariedad](subvariedad-diferenciable)
+- [Variedad diferenciable](variedad-diferenciable)
 

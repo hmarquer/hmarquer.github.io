@@ -26,9 +26,9 @@ tags:
 ![[teo-esp-normado-separacion-punto-cero.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
-- [subesp-vectorial](./subesp-vectorial.md)
-- [teo-hahn-banach-ii](./teo-hahn-banach-ii.md)
+- [Aplicación lineal](apl-lineal)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
+- [Subespacio vectorial](subesp-vectorial)
+- [Teorema de Hahn-Banach II](teo-hahn-banach-ii)
 

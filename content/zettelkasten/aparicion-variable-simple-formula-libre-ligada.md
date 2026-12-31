@@ -24,8 +24,8 @@ tags:
 ![[aparicion-variable-simple-formula-libre-ligada.pdf]]
 
 ## Referencias
-- [aparicion](./aparicion.md)
-- [formula](./formula.md)
-- [subformula](./subformula.md)
-- [variables](./variables.md)
+- [Aparición](aparicion)
+- [Fórmula](formula)
+- [Subfórmula](subformula)
+- [Variables](variables)
 

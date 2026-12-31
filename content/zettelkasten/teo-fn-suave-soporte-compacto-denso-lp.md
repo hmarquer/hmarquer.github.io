@@ -22,9 +22,9 @@ tags:
 ![[teo-fn-suave-soporte-compacto-denso-lp.pdf]]
 
 ## Referencias
-- [con-denso](./con-denso.md)
-- [esp-lp](./esp-lp.md)
-- [fn-suave-soporte-compacto](./fn-suave-soporte-compacto.md)
-- [lem-aprox-indicatriz-continua-norma-lp](./lem-aprox-indicatriz-continua-norma-lp.md)
-- [teo-fn-continua-soporte-compacto-denso-lp](./teo-fn-continua-soporte-compacto-denso-lp.md)
+- [Conjunto denso](con-denso)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Fn suave soporte compacto](fn-suave-soporte-compacto)
+- [Aproximación en norma $L^p$ de la indicatriz por funciones continuas con soporte compacto en $\R^n$](lem-aprox-indicatriz-continua-norma-lp)
+- [Teo fn continua soporte compacto denso lp](teo-fn-continua-soporte-compacto-denso-lp)
 

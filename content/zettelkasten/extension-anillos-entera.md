@@ -31,6 +31,6 @@ tags:
 ![[extension-anillos-entera.pdf]]
 
 ## Referencias
-- [elemento-entero-sobre-anillo](./elemento-entero-sobre-anillo.md)
-- [extension-anillos](./extension-anillos.md)
+- [Elemento entero sobre un anillo](elemento-entero-sobre-anillo)
+- [Extensión de anillos](extension-anillos)
 

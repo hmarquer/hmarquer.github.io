@@ -29,8 +29,8 @@ tags:
 ![[convergencia-debil.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [dual-topologico](./dual-topologico.md)
-- [norma](./norma.md)
-- [sucesion](./sucesion.md)
+- [Convergencia](convergencia)
+- [Dual topológico](dual-topologico)
+- [Norma](norma)
+- [Sucesión](sucesion)
 

@@ -17,5 +17,5 @@ backlinks:
 ![[con-negativo.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
+- [Espacio de medida](esp-medida)
 

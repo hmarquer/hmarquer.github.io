@@ -25,9 +25,9 @@ tags:
 ![[teo-fn-holomorfa-disco-unidad-no-anula-cota-derivada.pdf]]
 
 ## Referencias
-- [conexion-simple](./conexion-simple.md)
-- [fn-compleja-derivable-pnt](./fn-compleja-derivable-pnt.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [prop-subordinacion-parte-real-positiva](./prop-subordinacion-parte-real-positiva.md)
-- [teo-fn-holomorfa-dominio-simplemente-conexo-no-anula-imp-exp-potencia](./teo-fn-holomorfa-dominio-simplemente-conexo-no-anula-imp-exp-potencia.md)
+- [Conexión simple](conexion-simple)
+- [$\C$-derivabilidad en un punto](fn-compleja-derivable-pnt)
+- [Función holomorfa](fn-holomorfa)
+- [Prop Subordinacion Parte Real Positiva](prop-subordinacion-parte-real-positiva)
+- [Toda función holomorfa en un dominio simplemente conexo que no se anula es una exponencial y una potencia](teo-fn-holomorfa-dominio-simplemente-conexo-no-anula-imp-exp-potencia)
 

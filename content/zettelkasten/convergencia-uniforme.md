@@ -37,6 +37,6 @@ tags:
 ![[convergencia-uniforme.pdf]]
 
 ## Referencias
-- [convergencia](./convergencia.md)
-- [esp-metrico](./esp-metrico.md)
+- [Convergencia](convergencia)
+- [Espacio métrico](esp-metrico)
 

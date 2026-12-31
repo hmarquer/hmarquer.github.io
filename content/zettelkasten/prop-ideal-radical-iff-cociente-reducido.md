@@ -24,9 +24,9 @@ tags:
 ![[prop-ideal-radical-iff-cociente-reducido.pdf]]
 
 ## Referencias
-- [anillo-cociente](./anillo-cociente.md)
-- [anillo-reducido](./anillo-reducido.md)
-- [ideal](./ideal.md)
-- [ideal-radical](./ideal-radical.md)
-- [radical-ideal](./radical-ideal.md)
+- [Anillo cociente](anillo-cociente)
+- [Anillo reducido](anillo-reducido)
+- [Ideal](ideal)
+- [Ideal radical](ideal-radical)
+- [Radical de un ideal](radical-ideal)
 

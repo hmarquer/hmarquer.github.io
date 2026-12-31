@@ -18,5 +18,5 @@ tags:
 ![[fn-extendida-aridad-finita-naturales-total.pdf]]
 
 ## Referencias
-- [fn-extendida-aridad-finita-naturales](./fn-extendida-aridad-finita-naturales.md)
+- [Función extendida de aridad finita en los naturales](fn-extendida-aridad-finita-naturales)
 

@@ -18,5 +18,5 @@ tags:
 ![[exponente-complejo.pdf]]
 
 ## Referencias
-- [log-complejo](./log-complejo.md)
+- [Logaritmo complejo](log-complejo)
 

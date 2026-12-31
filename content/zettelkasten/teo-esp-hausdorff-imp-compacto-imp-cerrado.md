@@ -22,9 +22,9 @@ tags:
 ![[teo-esp-hausdorff-imp-compacto-imp-cerrado.pdf]]
 
 ## Referencias
-- [compacidad](./compacidad.md)
-- [con-cerrado](./con-cerrado.md)
-- [esp-topologico](./esp-topologico.md)
-- [esp-topologico-hausdorff](./esp-topologico-hausdorff.md)
-- [lem-esp-hausdorff-imp-separacion-compacto-pnt](./lem-esp-hausdorff-imp-separacion-compacto-pnt.md)
+- [Compacidad](compacidad)
+- [Conjunto cerrado](con-cerrado)
+- [Espacio topológico](esp-topologico)
+- [Topología de Hausdorff](esp-topologico-hausdorff)
+- [Lem esp hausdorff imp separacion compacto pnt](lem-esp-hausdorff-imp-separacion-compacto-pnt)
 

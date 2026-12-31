@@ -28,13 +28,13 @@ backlinks:
 ![[teo-medida-inducida-integral-fn-medible.pdf]]
 
 ## Referencias
-- [fn-integrable](./fn-integrable.md)
-- [fn-medible](./fn-medible.md)
-- [fn-simple](./fn-simple.md)
-- [lem-aprox-fn-simple](./lem-aprox-fn-simple.md)
-- [linealidad-integral](./linealidad-integral.md)
-- [medida-inducida](./medida-inducida.md)
-- [sigma-algebra-borel](./sigma-algebra-borel.md)
-- [teo-convergencia-monotona](./teo-convergencia-monotona.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Función integrable](fn-integrable)
+- [Función medible](fn-medible)
+- [Función simple](fn-simple)
+- [Lema de aproximación por funciones simples](lem-aprox-fn-simple)
+- [Linealidad de la integral](linealidad-integral)
+- [Medida inducida](medida-inducida)
+- [$\sigma$-álgebra de Borel](sigma-algebra-borel)
+- [Teorema de convergencia monótona](teo-convergencia-monotona)
+- [Variable aleatoria](var-aleatoria)
 

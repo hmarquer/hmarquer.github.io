@@ -22,7 +22,7 @@ tags:
 ![[lazo.pdf]]
 
 ## Referencias
-- [arco](./arco.md)
-- [continuidad](./continuidad.md)
-- [esp-topologico](./esp-topologico.md)
+- [Arco](arco)
+- [Continuidad](continuidad)
+- [Espacio topológico](esp-topologico)
 

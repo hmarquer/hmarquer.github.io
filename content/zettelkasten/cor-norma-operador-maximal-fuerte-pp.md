@@ -19,6 +19,6 @@ citations:
 ![[cor-norma-operador-maximal-fuerte-pp.pdf]]
 
 ## Referencias
-- [esp-lp](./esp-lp.md)
-- [operador-maximal-fuerte](./operador-maximal-fuerte.md)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Operador maximal fuerte](operador-maximal-fuerte)
 

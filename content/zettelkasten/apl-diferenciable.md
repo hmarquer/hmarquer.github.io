@@ -54,8 +54,8 @@ tags:
 ![[apl-diferenciable.pdf]]
 
 ## Referencias
-- [carta](./carta.md)
-- [continuidad](./continuidad.md)
-- [fn-clase-ck](./fn-clase-ck.md)
-- [variedad-diferenciable](./variedad-diferenciable.md)
+- [Carta](carta)
+- [Continuidad](continuidad)
+- [Función de clase $\mathcal{C}^k$](fn-clase-ck)
+- [Variedad diferenciable](variedad-diferenciable)
 

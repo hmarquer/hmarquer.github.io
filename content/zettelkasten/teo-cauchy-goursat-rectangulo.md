@@ -25,9 +25,9 @@ tags:
 ![[teo-cauchy-goursat-rectangulo.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-holomorfa](./fn-holomorfa.md)
-- [integral-linea-compleja](./integral-linea-compleja.md)
-- [prop-abs-integral-linea-compleja-leq-longitud](./prop-abs-integral-linea-compleja-leq-longitud.md)
-- [regla-barrow-compleja](./regla-barrow-compleja.md)
+- [Dominio](dominio)
+- [Función holomorfa](fn-holomorfa)
+- [Integral linea compleja](integral-linea-compleja)
+- [Prop abs integral linea compleja leq longitud](prop-abs-integral-linea-compleja-leq-longitud)
+- [Regla de Barrow compleja](regla-barrow-compleja)
 

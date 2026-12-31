@@ -20,7 +20,7 @@ tags:
 ![[obs-consecuencia-semantica-orden-parcial.pdf]]
 
 ## Referencias
-- [consecuencia-semantica](./consecuencia-semantica.md)
-- [enunciado](./enunciado.md)
-- [relacion-orden](./relacion-orden.md)
+- [Consecuencia semántica](consecuencia-semantica)
+- [Enunciado](enunciado)
+- [Relación de orden](relacion-orden)
 

@@ -23,8 +23,8 @@ tags:
 ![[lem-proceso-trayectorias-continuas-imp-medible.pdf]]
 
 ## Referencias
-- [fn-continua-derecha](./fn-continua-derecha.md)
-- [fn-medible](./fn-medible.md)
-- [proceso-estocastico](./proceso-estocastico.md)
-- [sigma-algebra-producto](./sigma-algebra-producto.md)
+- [Fn continua derecha](fn-continua-derecha)
+- [Función medible](fn-medible)
+- [Proceso estocástico](proceso-estocastico)
+- [$\sigma$-álgebra producto](sigma-algebra-producto)
 

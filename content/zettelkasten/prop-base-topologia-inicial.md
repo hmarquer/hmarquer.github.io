@@ -22,7 +22,7 @@ tags:
 ![[prop-base-topologia-inicial.pdf]]
 
 ## Referencias
-- [base-topologia](./base-topologia.md)
-- [esp-topologico](./esp-topologico.md)
-- [topologia-inicial](./topologia-inicial.md)
+- [Base de una topología](base-topologia)
+- [Espacio topológico](esp-topologico)
+- [Topología inicial](topologia-inicial)
 

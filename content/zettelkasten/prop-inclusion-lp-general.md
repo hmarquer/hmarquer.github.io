@@ -23,8 +23,8 @@ tags:
 ![[prop-inclusion-lp-general.pdf]]
 
 ## Referencias
-- [desigualdad-holder](./desigualdad-holder.md)
-- [esp-lp](./esp-lp.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [norma-lp](./norma-lp.md)
+- [Desigualdad de Hölder](desigualdad-holder)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Exponente conjugado](exponente-conjugado)
+- [Norma $\mathcal{L}^p$](norma-lp)
 

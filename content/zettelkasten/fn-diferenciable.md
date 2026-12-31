@@ -23,5 +23,5 @@ backlinks:
 ![[fn-diferenciable.pdf]]
 
 ## Referencias
-- [apl-lineal](./apl-lineal.md)
+- [Aplicación lineal](apl-lineal)
 

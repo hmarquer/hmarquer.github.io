@@ -20,5 +20,5 @@ tags:
 ![[obs-integral-nucleo-dirichlet.pdf]]
 
 ## Referencias
-- [nucleo-dirichlet](./nucleo-dirichlet.md)
+- [Núcleo de Dirichlet](nucleo-dirichlet)
 

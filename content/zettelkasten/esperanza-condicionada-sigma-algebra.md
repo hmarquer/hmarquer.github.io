@@ -55,12 +55,12 @@ tags:
 ![[esperanza-condicionada-sigma-algebra.pdf]]
 
 ## Referencias
-- [continuidad-absoluta](./continuidad-absoluta.md)
-- [esp-lp](./esp-lp.md)
-- [esp-probabilidad](./esp-probabilidad.md)
-- [esperanza](./esperanza.md)
-- [medida-signo](./medida-signo.md)
-- [sigma-algebra](./sigma-algebra.md)
-- [teo-convergencia-dominada](./teo-convergencia-dominada.md)
-- [teo-radon-nikodym](./teo-radon-nikodym.md)
+- [Continuidad absoluta](continuidad-absoluta)
+- [Espacio \texorpdfstring{$\mathcal{L}^p$}{Lp}](esp-lp)
+- [Espacio de probabilidad](esp-probabilidad)
+- [Esperanza](esperanza)
+- [Medida con signo](medida-signo)
+- [$\sigma$-álgebra](sigma-algebra)
+- [Teorema de la convergencia dominada](teo-convergencia-dominada)
+- [Teorema de Radon-Nikodym](teo-radon-nikodym)
 

@@ -24,9 +24,9 @@ tags:
 ![[teo-max-fn-armonica.pdf]]
 
 ## Referencias
-- [dominio](./dominio.md)
-- [fn-armonica](./fn-armonica.md)
-- [lem-unicidad-armonica](./lem-unicidad-armonica.md)
-- [prop-fn-armonica-simplemente-conexo-imp-holomorfa](./prop-fn-armonica-simplemente-conexo-imp-holomorfa.md)
-- [teo-modulo-maximo](./teo-modulo-maximo.md)
+- [Dominio](dominio)
+- [Función armónica](fn-armonica)
+- [Lema de unicidad para funciones armónicas](lem-unicidad-armonica)
+- [Función holomorfa cuya parte real es una armónica dada](prop-fn-armonica-simplemente-conexo-imp-holomorfa)
+- [Principio del módulo máximo](teo-modulo-maximo)
 

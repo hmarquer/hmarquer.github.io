@@ -22,9 +22,9 @@ backlinks:
 ![[interior-curva.pdf]]
 
 ## Referencias
-- [componente-conexa](./componente-conexa.md)
-- [con-acotado](./con-acotado.md)
-- [curva-cerrada](./curva-cerrada.md)
-- [curva-simple](./curva-simple.md)
-- [curva-topologica](./curva-topologica.md)
+- [Componente conexa](componente-conexa)
+- [Conjunto acotado](con-acotado)
+- [Curva cerrada](curva-cerrada)
+- [Curva simple](curva-simple)
+- [Curva topológica](curva-topologica)
 

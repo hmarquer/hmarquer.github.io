@@ -23,8 +23,8 @@ tags:
 ![[var-aleatoria-absolutamente-continua.pdf]]
 
 ## Referencias
-- [continuidad-absoluta](./continuidad-absoluta.md)
-- [medida-inducida](./medida-inducida.md)
-- [medida-lebesgue](./medida-lebesgue.md)
-- [var-aleatoria](./var-aleatoria.md)
+- [Continuidad absoluta](continuidad-absoluta)
+- [Medida inducida](medida-inducida)
+- [Medida de Lebesgue](medida-lebesgue)
+- [Variable aleatoria](var-aleatoria)
 

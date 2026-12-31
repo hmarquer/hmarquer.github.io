@@ -24,9 +24,9 @@ tags:
 ![[teo-isomorfismos-banach.pdf]]
 
 ## Referencias
-- [continuidad](./continuidad.md)
-- [esp-apl-lineales-continuas](./esp-apl-lineales-continuas.md)
-- [esp-banach](./esp-banach.md)
-- [homeomorfismo](./homeomorfismo.md)
-- [teo-apl-abierta](./teo-apl-abierta.md)
+- [Continuidad](continuidad)
+- [Espacio de aplicaciones lineales continuas](esp-apl-lineales-continuas)
+- [Espacio de Banach](esp-banach)
+- [Homeomorfismo](homeomorfismo)
+- [Teorema de la aplicación abierta](teo-apl-abierta)
 

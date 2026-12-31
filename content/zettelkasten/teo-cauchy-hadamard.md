@@ -21,8 +21,8 @@ tags:
 ![[teo-cauchy-hadamard.pdf]]
 
 ## Referencias
-- [convergencia-absoluta-serie](./convergencia-absoluta-serie.md)
-- [convergencia-uniforme](./convergencia-uniforme.md)
-- [serie-formal-potencias](./serie-formal-potencias.md)
-- [serie-formal-potencias-radio-convergencia](./serie-formal-potencias-radio-convergencia.md)
+- [Convergencia absoluta serie](convergencia-absoluta-serie)
+- [Convergencia uniforme de funciones](convergencia-uniforme)
+- [Serie formal de potencias](serie-formal-potencias)
+- [Radio de convergencia de una serie de potencias](serie-formal-potencias-radio-convergencia)
 

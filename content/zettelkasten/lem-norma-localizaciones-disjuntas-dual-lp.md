@@ -21,8 +21,8 @@ tags:
 ![[lem-norma-localizaciones-disjuntas-dual-lp.pdf]]
 
 ## Referencias
-- [dual-topologico](./dual-topologico.md)
-- [esp-medida](./esp-medida.md)
-- [exponente-conjugado](./exponente-conjugado.md)
-- [prop-apl-lineales-continuas-norma](./prop-apl-lineales-continuas-norma.md)
+- [Dual topológico](dual-topologico)
+- [Espacio de medida](esp-medida)
+- [Exponente conjugado](exponente-conjugado)
+- [La norma en el espacio de aplicaciones lineales continuas](prop-apl-lineales-continuas-norma)
 

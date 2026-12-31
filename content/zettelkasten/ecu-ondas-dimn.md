@@ -20,7 +20,7 @@ tags:
 ![[ecu-ondas-dimn.pdf]]
 
 ## Referencias
-- [ecu-derivadas-parciales](./ecu-derivadas-parciales.md)
-- [laplaciano](./laplaciano.md)
-- [orden-edp](./orden-edp.md)
+- [Ecuación en derivadas parciales](ecu-derivadas-parciales)
+- [Laplaciano](laplaciano)
+- [Orden de una EDP](orden-edp)
 

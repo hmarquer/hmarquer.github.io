@@ -30,8 +30,8 @@ tags:
 ![[norma-lp-debil.pdf]]
 
 ## Referencias
-- [esp-medida](./esp-medida.md)
-- [fn-distribucion](./fn-distribucion.md)
-- [norma-lp](./norma-lp.md)
-- [relacion-orden](./relacion-orden.md)
+- [Espacio de medida](esp-medida)
+- [Fn distribucion](fn-distribucion)
+- [Norma $\mathcal{L}^p$](norma-lp)
+- [Relación de orden](relacion-orden)
 
