@@ -2,7 +2,7 @@
 title: 'Dual topológico'
 filename: 'dual-topologico'
 created: '2025-10-29 00:00:00'
-last_edit_date: '2026-12-09T12:02:40.800320226+00:00'
+last_edit_date: '2026-12-11T17:41:45.381227493+00:00'
 last_build_date_pdf: '2026-12-12T04:11:23.929431370+00:00'
 labels:
   - defn:dual-topologico

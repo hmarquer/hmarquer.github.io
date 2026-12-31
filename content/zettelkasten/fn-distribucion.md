@@ -2,7 +2,7 @@
 title: 'Fn distribucion'
 filename: 'fn-distribucion'
 created: '2026-09-27T07:06:41.479788751+00:00'
-last_edit_date: '2026-11-30T11:18:36.653866494+00:00'
+last_edit_date: '2026-11-27T23:48:43.543122698+00:00'
 last_build_date_pdf: '2026-11-30T19:21:28.809805165+00:00'
 labels:
   - defn:fn-distribucion

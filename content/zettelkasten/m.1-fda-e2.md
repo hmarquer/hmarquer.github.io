@@ -2,7 +2,7 @@
 title: 'Fundamentos de análisis: Entrega 2'
 filename: 'm.1-fda-e2'
 created: '2026-11-01T13:06:16.553653223+00:00'
-last_edit_date: '2026-11-25T11:51:21.972636914+00:00'
+last_edit_date: '2026-11-25T03:46:56.096306756+00:00'
 last_build_date_pdf: '2026-11-25T17:50:42.857933588+00:00'
 labels:
   - h2e10

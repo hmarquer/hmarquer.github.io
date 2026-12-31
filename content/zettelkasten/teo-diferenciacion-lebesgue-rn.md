@@ -2,7 +2,7 @@
 title: 'Teorema de diferenciación de Lebesgue en $\R^n$'
 filename: 'teo-diferenciacion-lebesgue-rn'
 created: '2026-12-09T17:56:50.396221062+00:00'
-last_edit_date: '2026-12-09T18:05:00.944880711+00:00'
+last_edit_date: '2026-12-11T17:41:45.382396348+00:00'
 last_build_date_pdf: '2026-12-12T04:10:50.188842563+00:00'
 labels:
   - dem:diferenciacion-lebesgue-rn:caso-l1-compleja

@@ -2,7 +2,7 @@
 title: 'Modular'
 filename: 'modular'
 created: '2026-12-22T18:37:04.737979474+00:00'
-last_edit_date: '2026-12-22T18:37:04.745927486+00:00'
+last_edit_date: '2026-12-23T16:40:13.827811126+00:00'
 last_build_date_pdf: '2026-12-23T17:22:22.335757531+00:00'
 labels:
   - defn:modular

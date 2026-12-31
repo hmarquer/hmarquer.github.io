@@ -2,7 +2,7 @@
 title: 'Prop operador maximal tipo debil iff propiedad vq'
 filename: 'prop-operador-maximal-tipo-debil-iff-propiedad-vq'
 created: '2026-11-05T02:48:12.212862489+00:00'
-last_edit_date: '2026-12-22T11:37:50.866750530+00:00'
+last_edit_date: '2026-12-23T16:40:13.828810984+00:00'
 last_build_date_pdf: '2026-12-23T18:42:33.506309328+00:00'
 labels:
   - prop:operador-maximal-tipo-debil-iff-propiedad-vq

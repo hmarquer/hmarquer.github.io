@@ -2,7 +2,7 @@
 title: 'Filtración tiempo continuo'
 filename: 'filtracion-tiempo-continuo'
 created: '2026-12-09T13:48:46.656410070+00:00'
-last_edit_date: '2026-12-09T13:31:05.560033362+00:00'
+last_edit_date: '2026-12-06T10:54:29.359258261+00:00'
 last_build_date_pdf: '2026-12-09T15:58:20.522802029+00:00'
 labels:
   - defn:filtracion-tiempo-continuo

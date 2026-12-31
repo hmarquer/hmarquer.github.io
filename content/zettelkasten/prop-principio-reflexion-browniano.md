@@ -2,7 +2,7 @@
 title: 'Principio de reflexión del movimiento browniano'
 filename: 'prop-principio-reflexion-browniano'
 created: '2026-12-16T17:19:57.887872154+00:00'
-last_edit_date: '2026-12-16T17:20:27.025536987+00:00'
+last_edit_date: '2026-12-16T22:26:42.687257856+00:00'
 last_build_date_pdf: '2026-12-17T00:15:13.565368515+00:00'
 labels:
   - prop:principio-reflexion-browniano

@@ -2,7 +2,7 @@
 title: 'Teo convergencia operadores maximal tipo debil'
 filename: 'teo-convergencia-operadores-maximal-tipo-debil'
 created: '2026-12-09T19:02:33.823919934+00:00'
-last_edit_date: '2026-12-10T13:37:27.718777447+00:00'
+last_edit_date: '2026-12-11T17:41:45.382331622+00:00'
 last_build_date_pdf: '2026-12-12T04:10:49.940358415+00:00'
 labels:
   - teo:convergencia-operadores-maximal-tipo-debil
